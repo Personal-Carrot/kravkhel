@@ -27,7 +27,7 @@ pensado para escribas, oficiales y administradores del reino.
 | [`referencia/GLOSARIO_KRAVENOR.md`](referencia/GLOSARIO_KRAVENOR.md) | Glosario español → kravkhel por temas (títulos, instituciones, milicia, calendario). |
 | [`referencia/TEXTO7_Informe_de_campo.md`](referencia/TEXTO7_Informe_de_campo.md) | Texto de muestra: informe de campo. |
 | [`referencia/TEXTO8_En_el_puesto.md`](referencia/TEXTO8_En_el_puesto.md) | Texto de muestra: en el puesto. |
-| `glifos/` | 111 glifos de raíz, 24 marcas de banda y el registro de nombres asignados. |
+| `glifos/` | 136 glifos de raíz, 31 marcas de banda y el registro de nombres asignados. |
 | `laminas/` | Láminas en PNG/SVG: atlas, nombres, números, banda, sellos y textos con puntuación. |
 | `herramientas/` | Scripts en Python: validadores, sello, dibujo en piel «estampa», transcriptor, generador del diccionario y escritura cursiva. |
 | `cambios/` | Registro de cambios de la v3.48 a la v3.130. |

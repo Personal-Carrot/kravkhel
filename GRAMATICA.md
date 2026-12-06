@@ -1,6 +1,6 @@
 # Gramática del Kravkhel
 ### Lengua institucional del Reino de Kravenor
-_Registro del Archivo Central de Threlvar, Sección de Lengua y Documentación Institucional. Documento de referencia consolidado para escribas, oficiales de comunicación y personal administrativo de alto rango. Integra el Sistema Base (§1–11) con las expansiones oficiales §12 (Subordinación, Comparación, Evidencialidad, Pluralidad, Cópula e Irrealis), §13 (Orden Sintáctico), §14 (Sistema Numérico), §15 (Vocabulario Base de raíces semánticas), §16 (Expansión Estructural), §17 (Fonología: Inventario Fonémico y Fonotaxis), §18 (Estado Funcional, Subordinación Temporal y Sufijos Nominales Institucionales), §19 (Vocabulario Cromático), §20 (Parentesco y Relaciones Sociales), §21 (Vocabulario Alimentario), §22 (Cuerpo, Salud y Estado Corporal), §23 (Emociones y Estados Internos), §24 (Direcciones Cardinales y Orientación Militar) §25 (Nombres Propios), §26 (Habla, Transferencia y Pertenencia), §27 (Día, Noche y sus Tránsitos), §28 (Clima y Estado del Aire) §29 (Adjetivos: inventario por dimensión) §30 (Nacer, inconsciencia y sueño) §31 (Saber, pensar, recordar y fuego) §32 (Intercambio y comercio) §33 (Muerte y sepultura) §34 (Tejido, juego y vida cotidiana) y §35 (Flora y fauna) §36 (Silabario fonético) §37 (Prueba de conversación) §38 (Cultura material) §39 (Designación técnica de armas) §40 (Calendario, sistema horario y era) §41 (Escritura cursiva), §42 (Días señalados del año) y §43 (Formato de documento y sello de casa) y §44 (Períodos de la cronología). Todas las formas aquí descritas tienen el mismo estatus normativo. Las correcciones registradas en §10 y en las notas de corrección de cada sección tienen efecto retroactivo sobre el contenido de las secciones anteriores y ya se reflejan en este documento._
+_Registro del Archivo Central de Threlvar, Sección de Lengua y Documentación Institucional. Documento de referencia consolidado para escribas, oficiales de comunicación y personal administrativo de alto rango. Todas las secciones tienen el mismo estatus normativo; las correcciones registradas en §10 y en las notas de corrección de cada sección tienen efecto retroactivo y ya están incorporadas a este documento._
 
 **Versión:** v3.130 · **Fecha de revisión:** 2026-12-06
 
@@ -50,6 +50,27 @@ _Registro del Archivo Central de Threlvar, Sección de Lengua y Documentación I
 - §42. Días señalados del año
 - §43. Formato de documento y sello de casa
 - §44. Períodos de la cronología
+- §45. Nobleza, cargos y regencia
+- §46. Servicio militar y rangos
+- §47. Sucesión por confirmación
+- §48. Instituciones del reino
+- §49. Monturas del reino
+- §50. Matices regionales de las estaciones
+- §51. Informar (raíz thresk)
+- §52. Verbos cotidianos y oficios (por composición)
+- §53. Casa, saber, viaje y salud (por derivación)
+- §54. Geografía de Kravenor
+- §55. Delito, culpa y castigo (capa general)
+- §56. Lo divino y el culto (capa general)
+- §57. Formación de palabras (resumen consolidado)
+- §58. Tiempo relativo
+- §59. Conflicto: combate, victoria, rendición (capa general)
+- §60. Verdad, vida, limpieza y riqueza
+- §61. Arte: música, imagen y estilos
+- §62. Verbos físicos básicos (por derivación)
+- §63. Personas: edad, ánimo, estado y condición (por derivación)
+- §64. Asentamientos por nivel (por derivación)
+- §65. Cueva, mapa y cerradura (por frase)
 
 ---
 

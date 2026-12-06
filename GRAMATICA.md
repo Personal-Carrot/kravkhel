@@ -4976,7 +4976,7 @@ Las dos formas se pronuncian como siempre (*thasrath*, *irath*); lo que cambia e
 - *ek-nalk-r-m* («no lo sé») funciona como la respuesta de ignorancia habitual; no hace falta fórmula nueva.
 - **Sin otras lagunas.** El resto de las líneas se escribe con las formas existentes.
 
-Láminas: *texto8.png* y *texto8.svg*. Tabla con traducción: *Kravkhel_Texto8_En_el_puesto.md*.
+Láminas: *texto8.png* y *texto8.svg*. Tabla con traducción: *referencia/TEXTO8_En_el_puesto.md*.
 
 ---
 

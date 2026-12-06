@@ -6,8 +6,9 @@
 
 Este repositorio reúne la documentación normativa del **Kravkhel**, una lengua construida
 (*conlang*) con fonología, morfología, sintaxis y un sistema de escritura cuadrantal propio.
-El material está concebido como el registro del *Archivo Central de Threlvar, Sección de
-Lengua y Documentación Institucional*: un corpus ficticio, pero internamente coherente,
+El documento central es **[`GRAMATICA.md`](GRAMATICA.md)**; el resto del material lo acompaña
+y lo ilustra. El corpus está concebido como el registro del *Archivo Central de Threlvar,
+Sección de Lengua y Documentación Institucional*: ficticio, pero internamente coherente,
 pensado para escribas, oficiales y administradores del reino.
 
 - **Versión:** v3.130
@@ -21,11 +22,11 @@ pensado para escribas, oficiales y administradores del reino.
 
 | Archivo / carpeta | Descripción |
 |---|---|
-| [`Kravkhel_Gramatica_Completa_v3.130.md`](Kravkhel_Gramatica_Completa_v3.130.md) | Gramática completa (§1–§65): fonología, morfología, sintaxis, léxico, escritura, calendario, instituciones y cultura material. |
-| [`Kravkhel_Diccionario.md`](Kravkhel_Diccionario.md) | Índice alfabético de formas con glifo y remisión a la sección correspondiente. |
-| [`Kravkhel_Glosario_Kravenor.md`](Kravkhel_Glosario_Kravenor.md) | Glosario español → kravkhel por temas (títulos, instituciones, milicia, calendario). |
-| [`Kravkhel_Texto7_Informe_de_campo.md`](Kravkhel_Texto7_Informe_de_campo.md) | Texto de muestra: informe de campo. |
-| [`Kravkhel_Texto8_En_el_puesto.md`](Kravkhel_Texto8_En_el_puesto.md) | Texto de muestra: en el puesto. |
+| **[`GRAMATICA.md`](GRAMATICA.md)** | **Documento principal.** Gramática completa (§1–§65): fonología, morfología, sintaxis, léxico, escritura, calendario, instituciones y cultura material. |
+| [`referencia/DICCIONARIO.md`](referencia/DICCIONARIO.md) | Índice alfabético de formas con glifo y remisión a la sección correspondiente. |
+| [`referencia/GLOSARIO_KRAVENOR.md`](referencia/GLOSARIO_KRAVENOR.md) | Glosario español → kravkhel por temas (títulos, instituciones, milicia, calendario). |
+| [`referencia/TEXTO7_Informe_de_campo.md`](referencia/TEXTO7_Informe_de_campo.md) | Texto de muestra: informe de campo. |
+| [`referencia/TEXTO8_En_el_puesto.md`](referencia/TEXTO8_En_el_puesto.md) | Texto de muestra: en el puesto. |
 | `glifos/` | 111 glifos de raíz, 24 marcas de banda y el registro de nombres asignados. |
 | `laminas/` | Láminas en PNG/SVG: atlas, nombres, números, banda, sellos y textos con puntuación. |
 | `herramientas/` | Scripts en Python: validadores, sello, dibujo en piel «estampa», transcriptor, generador del diccionario y escritura cursiva. |
@@ -34,8 +35,8 @@ pensado para escribas, oficiales y administradores del reino.
 
 ## Por dónde empezar
 
-1. Lee la **gramática**; el índice de secciones está al principio del documento.
-2. Consulta el **diccionario** para localizar una forma y su glifo.
+1. Lee **[`GRAMATICA.md`](GRAMATICA.md)**; el índice de secciones está al principio del documento.
+2. Consulta el **[diccionario](referencia/DICCIONARIO.md)** para localizar una forma y su glifo.
 3. Para el sistema de escritura, revisa §9 (escritura cuadrantal), §14.7 y §41 (cursiva),
    y las láminas correspondientes en `laminas/`.
 4. El historial de decisiones y correcciones está en `cambios/`; la v3.130 es la más reciente.
@@ -65,7 +66,7 @@ funcionan desde cualquier directorio. Los validadores usan por defecto los archi
 ```bash
 python3 herramientas/kravkhel_glifos_validar.py
 python3 herramientas/kravkhel_banda_validar.py
-python3 herramientas/kravkhel_diccionario3.py   # regenera Kravkhel_Diccionario.md
+python3 herramientas/kravkhel_diccionario3.py   # regenera referencia/DICCIONARIO.md
 ```
 
 También puedes indicar archivos concretos:

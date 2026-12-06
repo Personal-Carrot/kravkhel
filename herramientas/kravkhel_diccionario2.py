@@ -23,7 +23,7 @@ for k in list(E):
     if len(k)<2 or all(g.startswith('[') for _,_,g,_ in E[k]): del E[k]
 MANUAL={'sil':('partícula','Prefijo interrogativo polar (§6)'),'unidad':('numeral','Unidad (bloque numérico, §14.7)'),'vrek5':('numeral','Cinco (§14.2)'),'skolv':('numeral','25 (§14.3)'),'thurk':('numeral','125 (§14.3)'),'dralesk':('numeral','625 (§14.3)')}
 for k,(c,g) in MANUAL.items(): E[k].append(('',c,g,1))
-out=[f'# Diccionario Kravkhel — versión legacy v2 (generada desde {R.GRAMATICA.stem.rsplit("_",1)[-1]})','',f'Generado de la gramática. Formas: {len(E)}. Entre corchetes, el código de glifo de raíz (§9); «—» = forma derivada o sin glifo propio. Las remisiones §N indican la sección donde se define.','']
+out=[f'# Diccionario Kravkhel — versión legacy v2 (generada desde {R.VERSION or R.GRAMATICA.stem})','',f'Generado de la gramática. Formas: {len(E)}. Entre corchetes, el código de glifo de raíz (§9); «—» = forma derivada o sin glifo propio. Las remisiones §N indican la sección donde se define.','']
 letters=collections.defaultdict(list)
 for k in sorted(E,key=lambda s:(s.replace('th','t~').replace('kh','k~'))):
     letters[k[0].upper()].append(k)
@@ -39,6 +39,6 @@ for L in sorted(letters):
         sens='; '.join((f'{g} (§{s})' if s else g)+(f' [{c}]' if c else '') for s,c,g,f in seen[:4])
         out.append(f'- **{k}** [{gl}] — {sens}')
     out.append('')
-open(str(R.RAIZ / 'Kravkhel_Diccionario_legacy_v2.md'),'w').write('\n'.join(out))
+open(str(R.REFERENCIA / 'DICCIONARIO_legacy_v2.md'),'w').write('\n'.join(out))
 print(len(E),'entradas')
 nog=[k for k in E if k not in glifos]; print('sin glifo',len(nog))

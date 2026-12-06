@@ -1,0 +1,47 @@
+ek-thol-or nrath lask-e-thurk Kravenor, Dravaskor Kravenor thosk-tha-s-v.
+  ek-                  550504 sello=3
+  thol+or              123100 sello=1
+  nrath                340110 sello=6
+  e-thurk              204444 sello=2
+  Kravenor             050325 sello=6
+  Dravaskor            051135 sello=6
+  Kravenor             050325 sello=6
+  thosk·tha·s          120410 sello=5
+  -v                   553300 sello=5
+sern-or nrath lask-e-thurk Kravenor-silk, Dravaskor Threlvar-el vel-tha-s-v.
+  sern+or              201111 sello=5
+  nrath                340110 sello=6
+  e-thurk              204444 sello=2
+  Kravenor+silk        050325 sello=4
+  Dravaskor            051135 sello=6
+  threl+var            120012 sello=0
+  -el                  000000 sello=6
+  vel·tha·s            230203 sello=6
+  -v                   553300 sello=5
+sern-a-skolv-en-dok-vrek-dok-or nrath lask-e-thurk Kravenor-silk, Kalthen Threlvar-an thak-tha-s-v.
+  a-skolv              203333 sello=2
+  vrek                 202222 sello=4
+  dok+or               201111 sello=4
+  nrath                340110 sello=6
+  e-thurk              204444 sello=2
+  Kravenor+silk        050325 sello=4
+  Kalthen              051012 sello=2
+  threl+var            120012 sello=0
+  -an                  000000 sello=2
+  thak·tha·s           121003 sello=5
+  -v                   553300 sello=5
+dok-vrek-dok-or nrath lask-e-thurk Kravenor, sern-or nrath a-skolv, vrek-lask-or nrath, Dravaskor thosk-s-v.
+  vrek                 202222 sello=4
+  dok+or               201111 sello=4
+  nrath                340110 sello=6
+  e-thurk              204444 sello=2
+  Kravenor             050325 sello=6
+  sern+or              201111 sello=5
+  nrath                340110 sello=6
+  a-skolv              203333 sello=4
+  vrek                 202222 sello=0
+  lask+or              201111 sello=1
+  nrath                340110 sello=6
+  Dravaskor            051135 sello=6
+  thosk·s              120410 sello=1
+  -v                   553300 sello=5

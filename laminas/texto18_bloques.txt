@@ -1,0 +1,34 @@
+vreknel — Threleth
+  vrek+nel             110001 sello=0
+  threl+eth            120012 sello=0
+thakethrel thar-s. dravik thakethrel ek-tek.
+  thak+eth             121003 sello=4
+  -rel                 000000 sello=1
+  thar·s               120550 sello=4
+  dravik               444040 sello=2
+  thak+eth             121003 sello=4
+  -rel                 000000 sello=1
+  ek-                  550504 sello=3
+  tek                  355020 sello=3
+vrakh dravik vrek-s-v. dravik mek-s: threl-s-t.
+  vrakh                112010 sello=0
+  dravik               444040 sello=2
+  vrek·s               202222 sello=3
+  -v                   553300 sello=5
+  dravik               444040 sello=2
+  mek·s                140310 sello=1
+  threl·s              120012 sello=4
+  -t                   552200 sello=5
+vrakh dravik vrek-s-v. dravik groth-s. drethval Varkhan tek-r. krolv ek-tek.
+  vrakh                112010 sello=0
+  dravik               444040 sello=2
+  vrek·s               202222 sello=3
+  -v                   553300 sello=5
+  dravik               444040 sello=2
+  groth·s              132004 sello=5
+  dreth+val            442000 sello=0
+  Varkhan              050341 sello=6
+  tek·r                355020 sello=2
+  krolv                220010 sello=4
+  ek-                  550504 sello=3
+  tek                  355020 sello=3

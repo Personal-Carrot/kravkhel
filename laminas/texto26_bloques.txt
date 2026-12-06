@@ -1,0 +1,87 @@
+krolv vel.
+  krolv                220010 sello=4
+  vel                  230203 sello=6
+dravun krath vel-s-vr. nrathvorl tek-s. krumk keth tek-r.
+  dravun               441010 sello=6
+  krath                220055 sello=5
+  vel·s                230203 sello=2
+  -vr                  553344 sello=0
+  nrath                340110 sello=6
+  vorl                 230102 sello=3
+  tek·s                355020 sello=6
+  krumk                220241 sello=5
+  keth                 250202 sello=4
+  tek·r                355020 sello=2
+krath drilveth-an, drilveth vralv. krolv vel-an, drilveth keth.
+  krath                220055 sello=5
+  drilv+eth            440051 sello=0
+  -an                  000000 sello=2
+  drilv+eth            440051 sello=0
+  vralv                111400 sello=1
+  krolv                220010 sello=4
+  vel+an               230203 sello=1
+  drilv+eth            440051 sello=0
+  keth                 250202 sello=4
+krath krolv thar-r. mekorn krath drilv-s-vr.
+  krath                220055 sello=5
+  krolv                220010 sello=4
+  thar·r               120550 sello=0
+  mek+orn              140310 sello=6
+  krath                220055 sello=5
+  drilv·s              440051 sello=4
+  -vr                  553344 sello=0
+drilveth drilv-s-mr. krolvorn krumk tek-r.
+  drilv+eth            440051 sello=0
+  drilv·s              440051 sello=4
+  -mr                  551144 sello=0
+  krolv+orn            220010 sello=5
+  krumk                220241 sello=5
+  tek·r                355020 sello=2
+dravik dran. krarn thakval tek-r.
+  dravik               444040 sello=2
+  dran                 440013 sello=0
+  krarn                222000 sello=5
+  thak+val             121003 sello=1
+  tek·r                355020 sello=2
+nathrekav dravik nath-r-v. dravik groth.
+  nathrek+av           340040 sello=6
+  dravik               444040 sello=2
+  nath·r               340504 sello=5
+  -v                   553300 sello=5
+  dravik               444040 sello=2
+  groth                132004 sello=2
+nalkav thoskorn drilv-s-v. threlnak keth tek.
+  nalk+av              343355 sello=6
+  thosk+orn            120410 sello=6
+  drilv·s              440051 sello=4
+  -v                   553300 sello=5
+  threl+nak            120012 sello=0
+  keth                 250202 sello=4
+  tek                  355020 sello=3
+nalkisath threlnak keth nath-r-v. thrast-r-v.
+  nalk+is+ath          343355 sello=3
+  threl+nak            120012 sello=0
+  keth                 250202 sello=4
+  nath·r               340504 sello=5
+  -v                   553300 sello=5
+  thrast·r             122051 sello=6
+  -v                   553300 sello=5
+nalkav nalkisath nalk-s-v-ev.
+  nalk+av              343355 sello=6
+  nalk+is+ath          343355 sello=3
+  nalk·s               343355 sello=6
+  -v                   553300 sello=5
+  -ev                  553300 sello=2
+krath nath thar-s. dravik mek.
+  krath                220055 sello=5
+  nath                 340504 sello=6
+  thar·s               120550 sello=4
+  dravik               444040 sello=2
+  mek                  140310 sello=5
+nrathnath-silk tek-s. krath vel-s-vr.
+  nrath                340110 sello=6
+  nath+silk            340504 sello=4
+  tek·s                355020 sello=6
+  krath                220055 sello=5
+  vel·s                230203 sello=2
+  -vr                  553344 sello=0

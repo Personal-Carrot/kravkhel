@@ -1,0 +1,37 @@
+khomorv — khomnel.
+  khom+orv             153134 sello=5
+  khom+nel             153134 sello=5
+nrathnath-silk. khomorv-an khomnel tek-s.
+  nrath                340110 sello=6
+  nath+silk            340504 sello=4
+  khom+orv             153134 sello=5
+  -an                  000000 sello=2
+  khom+nel             153134 sello=5
+  tek·s                355020 sello=6
+khomav khom-el thosk-r-v.
+  khom+av              153134 sello=3
+  khom+el              153134 sello=6
+  thosk·r              120410 sello=4
+  -v                   553300 sello=5
+maskav drilv-s-v vros khom-el.
+  mask+av              144242 sello=1
+  drilv·s              440051 sello=4
+  -v                   553300 sello=5
+  vros                 115100 sello=1
+  khom+el              153134 sello=6
+khom tek-r. nalk-r-vor-m.
+  khom                 153134 sello=0
+  tek·r                355020 sello=2
+  nalk·r               343355 sello=2
+  -vor-                230102 sello=3
+  -m                   551100 sello=5
+khom drol tek-r. ek-nalk-r-m.
+  khom                 153134 sello=0
+  drol                 440034 sello=2
+  tek·r                355020 sello=2
+  ek-                  550504 sello=3
+  nalk·r               343355 sello=2
+  -m                   551100 sello=5
+khomnel thar-s.
+  khom+nel             153134 sello=5
+  thar·s               120550 sello=4

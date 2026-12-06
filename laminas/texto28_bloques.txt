@@ -1,0 +1,70 @@
+threlnak — kranethnel.
+  threl+nak            120012 sello=0
+  kraneth+nel          220300 sello=2
+kranethav kranethnel krevan-s-v.
+  kraneth+av           220300 sello=0
+  kraneth+nel          220300 sello=2
+  krevan·s             223040 sello=3
+  -v                   553300 sello=5
+kraneth emk tek-s. kraneth emk vralv.
+  kraneth              220300 sello=4
+  emk                  550050 sello=5
+  tek·s                355020 sello=6
+  kraneth              220300 sello=4
+  emk                  550050 sello=5
+  vralv                111400 sello=1
+emkav dran. nathav kranethav-el thresk-s-v.
+  emk+av               550050 sello=1
+  dran                 440013 sello=0
+  nath+av              340504 sello=2
+  kraneth+av           220300 sello=0
+  -el                  000000 sello=6
+  thresk·s             122402 sello=0
+  -v                   553300 sello=5
+nathorn threl-s-ev. emkav dranorv-an dran-s-ev.
+  nath+orn             340504 sello=0
+  threl·s              120012 sello=4
+  -ev                  553300 sello=2
+  emk+av               550050 sello=1
+  dran+orv             440013 sello=5
+  -an                  000000 sello=2
+  dran·s               440013 sello=3
+  -ev                  553300 sello=2
+kranethav emkav mek-s-v.
+  kraneth+av           220300 sello=0
+  emk+av               550050 sello=1
+  mek·s                140310 sello=1
+  -v                   553300 sello=5
+skruneth kranethis tek. drilveth emk keth.
+  skrun+eth            330530 sello=1
+  kraneth+is           220300 sello=2
+  tek                  355020 sello=3
+  drilv+eth            440051 sello=0
+  emk                  550050 sello=5
+  keth                 250202 sello=4
+emkav drilveth drilv-s-v. drilveth thar-s.
+  emk+av               550050 sello=1
+  drilv+eth            440051 sello=0
+  drilv·s              440051 sello=4
+  -v                   553300 sello=5
+  drilv+eth            440051 sello=0
+  thar·s               120550 sello=4
+emkav dran-sk vel-s.
+  emk+av               550050 sello=1
+  dran+sk              440013 sello=4
+  vel·s                230203 sello=2
+drilvav ek-emkav: kranethav ek-emkav mek-s-v.
+  drilv+av             440051 sello=4
+  ek-                  550504 sello=3
+  emk+av               550050 sello=1
+  kraneth+av           220300 sello=0
+  ek-                  550504 sello=3
+  emk+av               550050 sello=1
+  mek·s                140310 sello=1
+  -v                   553300 sello=5
+threlnak kranethnel thar-s. mekorn tek.
+  threl+nak            120012 sello=0
+  kraneth+nel          220300 sello=2
+  thar·s               120550 sello=4
+  mek+orn              140310 sello=6
+  tek                  355020 sello=3

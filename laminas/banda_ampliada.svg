@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="560" viewBox="0 0 1300 560">
+<defs><filter id="rough" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.05" numOctaves="2" seed="3" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2"/></filter></defs>
+<rect width="100%" height="100%" fill="#d9cba8"/>
+<g filter="url(#rough)">
+<rect x="70" y="90" width="60" height="60" fill="#e6d9bb" stroke="#1f1710" stroke-width="1.8"/>
+<rect x="220" y="90" width="60" height="60" fill="#e6d9bb" stroke="#1f1710" stroke-width="1.8"/>
+<circle cx="250" cy="120" r="13.0" fill="#1f1710"/>
+<rect x="370" y="90" width="60" height="60" fill="#e6d9bb" stroke="#1f1710" stroke-width="1.8"/>
+<path d="M380 120H420M400 100V140" stroke="#1f1710" stroke-width="4.199999999999999" fill="none"/>
+<rect x="520" y="90" width="60" height="60" fill="#e6d9bb" stroke="#1f1710" stroke-width="1.8"/>
+<polygon points="550,100 570,136.0 530,136.0" fill="none" stroke="#1f1710" stroke-width="3.3000000000000003"/>
+<rect x="670" y="90" width="60" height="60" fill="#e6d9bb" stroke="#1f1710" stroke-width="1.8"/>
+<rect x="684.0" y="104.0" width="32.0" height="32.0" fill="none" stroke="#1f1710" stroke-width="3.3000000000000003"/>
+<rect x="820" y="90" width="60" height="60" fill="#e6d9bb" stroke="#1f1710" stroke-width="1.8"/>
+<path d="M831.0 109.0A19.0 19.0 0 0 0 869.0 109.0" fill="none" stroke="#1f1710" stroke-width="3.9000000000000004" stroke-linecap="round"/>
+<rect x="970" y="90" width="60" height="60" fill="#e6d9bb" stroke="#1f1710" stroke-width="1.8"/>
+<polygon points="1000,98.0 1022.0,120 1000,142.0 978.0,120" fill="none" stroke="#1f1710" stroke-width="3.3000000000000003"/>
+<rect x="82" y="302" width="56" height="56" fill="#e6d9bb" stroke="#1f1710" stroke-width="1.8"/>
+<rect x="146" y="302" width="56" height="56" fill="#e6d9bb" stroke="#1f1710" stroke-width="1.8"/>
+<path d="M156.9 320.1A17.099999999999998 17.099999999999998 0 0 0 191.1 320.1" fill="none" stroke="#1f1710" stroke-width="3.9000000000000004" stroke-linecap="round"/>
+<rect x="210" y="302" width="56" height="56" fill="#e6d9bb" stroke="#1f1710" stroke-width="1.8"/>
+<path d="M220.9 320.1A17.099999999999998 17.099999999999998 0 0 0 255.1 320.1" fill="none" stroke="#1f1710" stroke-width="3.9000000000000004" stroke-linecap="round"/>
+<rect x="372" y="302" width="56" height="56" fill="#e6d9bb" stroke="#1f1710" stroke-width="1.8"/>
+<rect x="436" y="302" width="56" height="56" fill="#e6d9bb" stroke="#1f1710" stroke-width="1.8"/>
+<polygon points="464,310.2 483.8,330 464,349.8 444.2,330" fill="none" stroke="#1f1710" stroke-width="3.3000000000000003"/>
+<rect x="500" y="302" width="56" height="56" fill="#e6d9bb" stroke="#1f1710" stroke-width="1.8"/>
+<polygon points="528,310.2 547.8,330 528,349.8 508.2,330" fill="none" stroke="#1f1710" stroke-width="3.3000000000000003"/>
+<rect x="662" y="302" width="56" height="56" fill="#e6d9bb" stroke="#1f1710" stroke-width="1.8"/>
+<circle cx="690" cy="330" r="11.700000000000001" fill="#1f1710"/>
+<rect x="726" y="302" width="56" height="56" fill="#e6d9bb" stroke="#1f1710" stroke-width="1.8"/>
+<path d="M736.9 320.1A17.099999999999998 17.099999999999998 0 0 0 771.1 320.1" fill="none" stroke="#1f1710" stroke-width="3.9000000000000004" stroke-linecap="round"/>
+<rect x="790" y="302" width="56" height="56" fill="#e6d9bb" stroke="#1f1710" stroke-width="1.8"/>
+<polygon points="818,310.2 837.8,330 818,349.8 798.2,330" fill="none" stroke="#1f1710" stroke-width="3.3000000000000003"/>
+<rect x="952" y="302" width="56" height="56" fill="#e6d9bb" stroke="#1f1710" stroke-width="1.8"/>
+<path d="M962.9 320.1A17.099999999999998 17.099999999999998 0 0 0 997.1 320.1" fill="none" stroke="#1f1710" stroke-width="3.9000000000000004" stroke-linecap="round"/>
+<rect x="1016" y="302" width="56" height="56" fill="#e6d9bb" stroke="#1f1710" stroke-width="1.8"/>
+<rect x="1080" y="302" width="56" height="56" fill="#e6d9bb" stroke="#1f1710" stroke-width="1.8"/>
+<path d="M1090.9 320.1A17.099999999999998 17.099999999999998 0 0 0 1125.1 320.1" fill="none" stroke="#1f1710" stroke-width="3.9000000000000004" stroke-linecap="round"/>
+<rect x="82" y="452" width="56" height="56" fill="#e6d9bb" stroke="#1f1710" stroke-width="1.8"/>
+<polygon points="110,460.2 129.8,480 110,499.8 90.2,480" fill="none" stroke="#1f1710" stroke-width="3.3000000000000003"/>
+<rect x="146" y="452" width="56" height="56" fill="#e6d9bb" stroke="#1f1710" stroke-width="1.8"/>
+<rect x="210" y="452" width="56" height="56" fill="#e6d9bb" stroke="#1f1710" stroke-width="1.8"/>
+<polygon points="238,460.2 257.8,480 238,499.8 218.2,480" fill="none" stroke="#1f1710" stroke-width="3.3000000000000003"/>
+<rect x="372" y="452" width="56" height="56" fill="#e6d9bb" stroke="#1f1710" stroke-width="1.8"/>
+<polygon points="400,460.2 419.8,480 400,499.8 380.2,480" fill="none" stroke="#1f1710" stroke-width="3.3000000000000003"/>
+<rect x="436" y="452" width="56" height="56" fill="#e6d9bb" stroke="#1f1710" stroke-width="1.8"/>
+<path d="M446.9 470.1A17.099999999999998 17.099999999999998 0 0 0 481.1 470.1" fill="none" stroke="#1f1710" stroke-width="3.9000000000000004" stroke-linecap="round"/>
+<rect x="500" y="452" width="56" height="56" fill="#e6d9bb" stroke="#1f1710" stroke-width="1.8"/>
+<rect x="513.6" y="465.6" width="28.8" height="28.8" fill="none" stroke="#1f1710" stroke-width="3.3000000000000003"/>
+<rect x="662" y="452" width="56" height="56" fill="#e6d9bb" stroke="#1f1710" stroke-width="1.8"/>
+<polygon points="690,460.2 709.8,480 690,499.8 670.2,480" fill="none" stroke="#1f1710" stroke-width="3.3000000000000003"/>
+<rect x="726" y="452" width="56" height="56" fill="#e6d9bb" stroke="#1f1710" stroke-width="1.8"/>
+<polygon points="754,460.2 773.8,480 754,499.8 734.2,480" fill="none" stroke="#1f1710" stroke-width="3.3000000000000003"/>
+<rect x="790" y="452" width="56" height="56" fill="#e6d9bb" stroke="#1f1710" stroke-width="1.8"/>
+<path d="M800.9 470.1A17.099999999999998 17.099999999999998 0 0 0 835.1 470.1" fill="none" stroke="#1f1710" stroke-width="3.9000000000000004" stroke-linecap="round"/>
+</g>
+<text x="30" y="40" fill="#1f1710" font-size="24" text-anchor="start" font-family="Georgia,serif">Banda ampliada: seis formas y siete códigos reservados</text>
+<text x="100" y="176" fill="#1f1710" font-size="15" text-anchor="middle" font-family="Georgia,serif">0 vacía</text>
+<text x="250" y="176" fill="#1f1710" font-size="15" text-anchor="middle" font-family="Georgia,serif">1 punto</text>
+<text x="400" y="176" fill="#1f1710" font-size="15" text-anchor="middle" font-family="Georgia,serif">2 cruz</text>
+<text x="550" y="176" fill="#1f1710" font-size="15" text-anchor="middle" font-family="Georgia,serif">3 triángulo</text>
+<text x="700" y="176" fill="#1f1710" font-size="15" text-anchor="middle" font-family="Georgia,serif">4 cuadrado</text>
+<text x="850" y="176" fill="#1f1710" font-size="15" text-anchor="middle" font-family="Georgia,serif">5 arco</text>
+<text x="1000" y="176" fill="#1f1710" font-size="15" text-anchor="middle" font-family="Georgia,serif">6 rombo</text>
+<text x="30" y="235" fill="#1f1710" font-size="16" text-anchor="start" font-family="Georgia,serif">Marcas con arco (5) o rombo (6): b3 = (b1 + b2) mod 7. Las 24 marcas con formas 0 a 4 conservan b3 = (b1 + b2) mod 5.</text>
+<text x="174" y="388" fill="#1f1710" font-size="15" text-anchor="middle" font-family="Georgia,serif">R1 · 055 · β 2</text>
+<text x="464" y="388" fill="#1f1710" font-size="15" text-anchor="middle" font-family="Georgia,serif">R2 · 066 · β 3</text>
+<text x="754" y="388" fill="#1f1710" font-size="15" text-anchor="middle" font-family="Georgia,serif">R3 · 156 · β 6</text>
+<text x="1044" y="388" fill="#1f1710" font-size="15" text-anchor="middle" font-family="Georgia,serif">R4 · 505 · β 5</text>
+<text x="174" y="538" fill="#1f1710" font-size="15" text-anchor="middle" font-family="Georgia,serif">R5 · 606 · β 2</text>
+<text x="464" y="538" fill="#1f1710" font-size="15" text-anchor="middle" font-family="Georgia,serif">R6 · 654 · β 5</text>
+<text x="754" y="538" fill="#1f1710" font-size="15" text-anchor="middle" font-family="Georgia,serif">R7 · 665 · β 1</text>
+</svg>

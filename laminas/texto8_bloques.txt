@@ -1,0 +1,100 @@
+krunav, mek-r-mr. krath krun-nna-s-v?
+  krun+av              225050 sello=0
+  mek·r                140310 sello=4
+  -mr                  551144 sello=0
+  krath                220055 sello=5
+  krun·nna·s           225050 sello=6
+  -v                   553300 sello=5
+thakav, skrath-s-tr gromk vruth.
+  thak+av              121003 sello=1
+  skrath·s             331003 sello=5
+  -tr                  552244 sello=0
+  gromk                132450 sello=5
+  vruth                113500 sello=4
+krunav, skrath-tha-s-mr gromk vruth maskorn vruth-an.
+  krun+av              225050 sello=0
+  skrath·tha·s         331003 sello=2
+  -mr                  551144 sello=0
+  gromk                132450 sello=5
+  vruth                113500 sello=4
+  mask+orn             144242 sello=6
+  vruth+an             113500 sello=6
+irath thakav gromk vruth skrath-tha-s-vr?
+  -ir                  000000 sello=3
+  krath                220055 sello=5
+  thak+av              121003 sello=1
+  gromk                132450 sello=5
+  vruth                113500 sello=4
+  skrath·tha·s         331003 sello=2
+  -vr                  553344 sello=0
+krunav, skorn-ir skrath-tha-s-mr.
+  krun+av              225050 sello=0
+  skorn+ir             330100 sello=2
+  skrath·tha·s         331003 sello=2
+  -mr                  551144 sello=0
+lask gromk sil-tek-r?
+  lask                 201111 sello=4
+  gromk                132450 sello=5
+  sil-                 455000 sello=1
+  tek·r                355020 sello=2
+ek-av. dok gromk tek-r.
+  ek-+av               550504 sello=6
+  dok                  201111 sello=0
+  gromk                132450 sello=5
+  tek·r                355020 sello=2
+nrath gromk dravel-tha-s-v?
+  nrath                340110 sello=6
+  gromk                132450 sello=5
+  dravel·tha·s         441001 sello=0
+  -v                   553300 sello=5
+nrathvorl-an gromk dravel-tha-s-v.
+  nrath                340110 sello=6
+  vorl+an              230102 sello=5
+  gromk                132450 sello=5
+  dravel·tha·s         441001 sello=0
+  -v                   553300 sello=5
+thasrath gromk dravel-tha-s-v?
+  thas                 125040 sello=5
+  krath                220055 sello=5
+  gromk                132450 sello=5
+  dravel·tha·s         441001 sello=0
+  -v                   553300 sello=5
+krunav, ek-nalk-r-m. gromk emk-el dravel-tha-s-vor-v.
+  krun+av              225050 sello=0
+  ek-                  550504 sello=3
+  nalk·r               343355 sello=2
+  -m                   551100 sello=5
+  gromk                132450 sello=5
+  emk+el               550050 sello=4
+  dravel·tha·s         441001 sello=0
+  -vor-                230102 sello=3
+  -v                   553300 sello=5
+ek-vel-r-tr maskorn vruth-el.
+  ek-                  550504 sello=3
+  vel·r                230203 sello=5
+  -tr                  552244 sello=0
+  mask+orn             144242 sello=6
+  vruth+el             113500 sello=3
+thakav, thak-r-tr thakis.
+  thak+av              121003 sello=1
+  thak·r               121003 sello=4
+  -tr                  552244 sello=0
+  thak+is              121003 sello=3
+nath-s-m.
+  nath·s               340504 sello=2
+  -m                   551100 sello=5
+nathrekav thosk-tha-s-v: Mervakh krork tek.
+  nathrek+av           340040 sello=6
+  thosk·tha·s          120410 sello=5
+  -v                   553300 sello=5
+  Mervakh              051023 sello=6
+  krork                220024 sello=5
+  tek                  355020 sello=3
+threl-s-t. vath.
+  threl·s              120012 sello=4
+  -t                   552200 sello=5
+  vath                 233300 sello=1
+threl-s-m. vath.
+  threl·s              120012 sello=4
+  -m                   551100 sello=5
+  vath                 233300 sello=1

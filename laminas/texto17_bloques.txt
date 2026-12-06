@@ -1,0 +1,48 @@
+thaketh Kravenor-an.
+  thak+eth             121003 sello=4
+  Kravenor+an          050325 sello=1
+thol thakethis tek-s, thaketh-an. thaketh thar-s: thakethsilk tek-s.
+  thol                 123100 sello=4
+  thak+eth             121003 sello=4
+  -is                  000000 sello=5
+  tek·s                355020 sello=6
+  thak+eth             121003 sello=4
+  -an                  000000 sello=2
+  thak+eth             121003 sello=4
+  thar·s               120550 sello=4
+  thak+eth             121003 sello=4
+  -silk                000000 sello=5
+  tek·s                355020 sello=6
+thakav ek-thakethis tek.
+  thak+av              121003 sello=1
+  ek-                  550504 sello=3
+  thak+eth             121003 sello=4
+  -is                  000000 sello=5
+  tek                  355020 sello=3
+vrekav vrek thakav krun. skolvav skolv thakav krun.
+  vrek+av              110001 sello=5
+  vrek                 202222 sello=0
+  thak+av              121003 sello=1
+  krun                 225050 sello=4
+  skolv+av             203333 sello=3
+  skolv                203333 sello=0
+  thak+av              121003 sello=1
+  krun                 225050 sello=4
+thurkav thurk thakav krun. draleskav dralesk thakav krun.
+  thurk+av             204444 sello=0
+  thurk                204444 sello=4
+  thak+av              121003 sello=1
+  krun                 225050 sello=4
+  dralesk+av           205555 sello=4
+  dralesk              205555 sello=1
+  thak+av              121003 sello=1
+  krun                 225050 sello=4
+torm draleskav krun. thakethrel ek-thaketh tek.
+  torm                 354001 sello=3
+  dralesk+av           205555 sello=4
+  krun                 225050 sello=4
+  thak+eth             121003 sello=4
+  -rel                 000000 sello=1
+  ek-                  550504 sello=3
+  thak+eth             121003 sello=4
+  tek                  355020 sello=3

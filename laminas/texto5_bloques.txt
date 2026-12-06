@@ -1,0 +1,48 @@
+Threleth:
+  threl+eth            120012 sello=0
+il-or: emr-ath evnath-an ek-skev-eth-s-v.
+  il+or                201111 sello=0
+  emr+ath              551144 sello=5
+  ev                   553300 sello=1
+  nath+an              340504 sello=1
+  ek-                  550504 sello=3
+  skev·eth·s           330022 sello=5
+  -v                   553300 sello=5
+dok-or: evvorl-an thakav tharn-s vros drilv-eth-s-v.
+  dok+or               201111 sello=4
+  ev                   553300 sello=1
+  vorl+an              230102 sello=5
+  thak+av              121003 sello=1
+  tharn·s              120033 sello=6
+  vros                 115100 sello=1
+  drilv·eth·s          440051 sello=3
+  -v                   553300 sello=5
+lask-or: ek-skrask-av tek skrask mek.
+  lask+or              201111 sello=1
+  ek-                  550504 sello=3
+  skrask+av            330004 sello=1
+  tek                  355020 sello=3
+  skrask               330004 sello=5
+  mek                  140310 sello=5
+sern-or: vros krork ek-thrun-s-v. tharn-s vros, ek-tharn-s vros-an.
+  sern+or              201111 sello=5
+  vros                 115100 sello=1
+  krork                220024 sello=5
+  ek-                  550504 sello=3
+  thrun·s              120140 sello=4
+  -v                   553300 sello=5
+  tharn·s              120033 sello=6
+  vros                 115100 sello=1
+  ek-                  550504 sello=3
+  tharn·s              120033 sello=6
+  vros+an              115100 sello=3
+vrek-or: thar-orn threl-eth-s-v threlnak-an, nrathnath thol.
+  vrek+or              202222 sello=4
+  thar+orn             120550 sello=2
+  threl·eth·s          120012 sello=3
+  -v                   553300 sello=5
+  threl+nak            120012 sello=0
+  -an                  000000 sello=2
+  nrath                340110 sello=6
+  nath                 340504 sello=6
+  thol                 123100 sello=4

@@ -1,0 +1,52 @@
+nrath krevan-silk, nrath vorl tek-tha-r.
+  nrath                340110 sello=6
+  krevan+silk          223040 sello=5
+  nrath                340110 sello=6
+  vorl                 230102 sello=3
+  tek·tha·r            355020 sello=6
+sern-a-skolv-en-dok-vrek-dok-or nrath lask-e-thurk Kravenor-silk, nrath krevan tek-s.
+  a-skolv              203333 sello=2
+  vrek                 202222 sello=4
+  dok+or               201111 sello=4
+  nrath                340110 sello=6
+  e-thurk              204444 sello=2
+  Kravenor+silk        050325 sello=4
+  nrath                340110 sello=6
+  krevan               223040 sello=0
+  tek·s                355020 sello=6
+a-skolv-en-vrek-lask-or nrath lask-e-thurk Kravenor-silk, nrath dran tek-s.
+  a-skolv              203333 sello=4
+  vrek                 202222 sello=0
+  lask+or              201111 sello=1
+  nrath                340110 sello=6
+  e-thurk              204444 sello=2
+  Kravenor+silk        050325 sello=4
+  nrath                340110 sello=6
+  dran                 440013 sello=0
+  tek·s                355020 sello=6
+vrek-lask-or nrath lask-e-thurk Kravenor-silk, nrath emk tek-s.
+  vrek                 202222 sello=0
+  lask+or              201111 sello=1
+  nrath                340110 sello=6
+  e-thurk              204444 sello=2
+  Kravenor+silk        050325 sello=4
+  nrath                340110 sello=6
+  emk                  550050 sello=5
+  tek·s                355020 sello=6
+sern-or nrath lask-e-thurk Kravenor-silk, nrath vralv tek-s.
+  sern+or              201111 sello=5
+  nrath                340110 sello=6
+  e-thurk              204444 sello=2
+  Kravenor+silk        050325 sello=4
+  nrath                340110 sello=6
+  vralv                111400 sello=1
+  tek·s                355020 sello=6
+ek-thol-or nrath lask-e-thurk Kravenor, nrath Kravenor tek-s.
+  ek-                  550504 sello=3
+  thol+or              123100 sello=1
+  nrath                340110 sello=6
+  e-thurk              204444 sello=2
+  Kravenor             050325 sello=6
+  nrath                340110 sello=6
+  Kravenor             050325 sello=6
+  tek·s                355020 sello=6

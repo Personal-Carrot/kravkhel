@@ -1,0 +1,12 @@
+# Kravkhel — gramática, léxico y sistema de logogramas (v3.130)
+- Kravkhel_Gramatica_Completa_v3.130.md — gramática completa (escritura en §9 y §14.7; léxico nuevo en §30 a §33).
+- Kravkhel_Diccionario.md — índice alfabético de 193 formas con glifo y remisión de sección.
+- Kravkhel_Glosario_Kravenor.md — glosario español → kravkhel por temas (títulos, instituciones, milicia, calendario)
+- glifos/ — 111 glifos de raíz, 24 marcas de banda y registro de 30 nombres asignados.
+- laminas/ — atlas por lote (incluye v3.65), nombres, números, banda, informe y textos 2 a 6 con puntuación y la lámina de marcas.
+- herramientas/ — validadores, sello, dibujo en piel estampa, transcriptor, registro de nombres y generador del diccionario.
+  Las rutas se resuelven desde la raíz del repositorio mediante kravkhel_rutas.py; funcionan desde cualquier directorio.
+  Uso: python3 kravkhel_glifos_validar.py [tabla.txt] ; python3 kravkhel_banda_validar.py [banda_derivacion.txt] [banda_reservas.txt]
+- cambios/ — registro de cambios v3.48 a v3.130.
+
+Cursiva (v3.130): laminas/cursiva*.png; herramienta herramientas/kravkhel_cursiva.py

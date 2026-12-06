@@ -1,0 +1,45 @@
+stoth skrath-an krath vruth-an tek-r.
+  stoth                453530 sello=2
+  skrath+an            331003 sello=4
+  krath                220055 sello=5
+  vruth+an             113500 sello=6
+  tek·r                355020 sello=2
+evkrath stoth skrath nath-s-v.
+  ev                   553300 sello=1
+  krath                220055 sello=5
+  stoth                453530 sello=2
+  skrath               331003 sello=2
+  nath·s               340504 sello=2
+  -v                   553300 sello=5
+evkrath krath vruth-an vel-s-v.
+  ev                   553300 sello=1
+  krath                220055 sello=5
+  krath                220055 sello=5
+  vruth+an             113500 sello=6
+  vel·s                230203 sello=2
+  -v                   553300 sello=5
+krath krolv thar-s.
+  krath                220055 sello=5
+  krolv                220010 sello=4
+  thar·s               120550 sello=4
+thar krath tek-r. mekorn krath tek-r.
+  thar                 120550 sello=1
+  krath                220055 sello=5
+  tek·r                355020 sello=2
+  mek+orn              140310 sello=6
+  krath                220055 sello=5
+  tek·r                355020 sello=2
+evkrath thar krath mekorn krath-ir krath-s-v-ev.
+  ev                   553300 sello=1
+  krath                220055 sello=5
+  thar                 120550 sello=1
+  krath                220055 sello=5
+  mek+orn              140310 sello=6
+  krath+ir             220055 sello=1
+  krath·s              220055 sello=1
+  -v                   553300 sello=5
+  -ev                  553300 sello=2
+krath vruth-an vorl.
+  krath                220055 sello=5
+  vruth+an             113500 sello=6
+  vorl                 230102 sello=3

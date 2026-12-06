@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="640" viewBox="0 0 1500 640">
+<defs><filter id="rough" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.05" numOctaves="2" seed="3" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2"/></filter></defs>
+<rect width="100%" height="100%" fill="#d9cba8"/>
+<g filter="url(#rough)">
+<path d="M30 110H90" stroke="#1f1710" stroke-width="2.4"/>
+<path d="M51.8 89.5H68.2" stroke="#1f1710" stroke-width="4.9" stroke-linecap="round"/>
+<path d="M160 110H220" stroke="#1f1710" stroke-width="2.4"/>
+<path d="M190.0 89.5V130.5" stroke="#1f1710" stroke-width="4.9" stroke-linecap="round"/>
+<path d="M290 110H350" stroke="#1f1710" stroke-width="2.4"/>
+<path d="M311.3 129.2L328.7 90.8" stroke="#1f1710" stroke-width="4.9" stroke-linecap="round"/>
+<path d="M420 110H480" stroke="#1f1710" stroke-width="2.4"/>
+<path d="M441.3 90.8L458.7 129.2" stroke="#1f1710" stroke-width="4.9" stroke-linecap="round"/>
+<path d="M550 110H610" stroke="#1f1710" stroke-width="2.4"/>
+<path d="M570.8 130.5H589.2" stroke="#1f1710" stroke-width="9.7" stroke-linecap="round"/>
+<path d="M120.0 360.0H393.6" stroke="#1f1710" stroke-width="4.6" stroke-linecap="round"/>
+<path d="M168.0 335.7H187.5" stroke="#1f1710" stroke-width="5.8" stroke-linecap="round"/>
+<path d="M197.8 382.8L218.5 337.2" stroke="#1f1710" stroke-width="5.8" stroke-linecap="round"/>
+<path d="M258.6 337.2L279.3 382.8" stroke="#1f1710" stroke-width="5.8" stroke-linecap="round"/>
+<path d="M288.4 384.3H310.3" stroke="#1f1710" stroke-width="11.6" stroke-linecap="round"/>
+<path d="M329.8 335.7V384.3" stroke="#1f1710" stroke-width="5.8" stroke-linecap="round"/>
+<path d="M129.1 335.7H147.4V384.3" fill="none" stroke="#1f1710" stroke-width="5.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M357.1 332.6l1.2 -6" stroke="#1f1710" stroke-width="5.8" stroke-linecap="round"/>
+<path d="M366.2 332.6l1.2 -6" stroke="#1f1710" stroke-width="5.8" stroke-linecap="round"/>
+<circle cx="357.1" cy="390.4" r="5.5" fill="#1f1710"/>
+<circle cx="369.3" cy="390.4" r="5.5" fill="#1f1710"/>
+<path d="M378.4 360.0q12.2 -27.4 27.4 -18.2" fill="none" stroke="#1f1710" stroke-width="5.8" stroke-linecap="round"/>
+<rect x="184.9344" y="424.93440000000004" width="16.0512" height="16.0512" fill="none" stroke="#1f1710" stroke-width="3.3000000000000003"/>
+<rect x="257.8944" y="424.93440000000004" width="16.0512" height="16.0512" fill="none" stroke="#1f1710" stroke-width="3.3000000000000003"/>
+<path d="M60.0 540.0H168.0" stroke="#1f1710" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M63.6 530.4H70.8V549.6" fill="none" stroke="#1f1710" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M200.0 540.0H308.0" stroke="#1f1710" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M203.6 530.4V549.6H210.8" fill="none" stroke="#1f1710" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M340.0 540.0H448.0" stroke="#1f1710" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M343.6 530.4V549.6M343.6 540.0H350.8" fill="none" stroke="#1f1710" stroke-width="2.3" stroke-linecap="round"/>
+<path d="M480.0 540.0H588.0" stroke="#1f1710" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M481.2 540.0A6.0 7.2 0 0 1 493.2 540.0" fill="none" stroke="#1f1710" stroke-width="3.1" stroke-linecap="round"/>
+<path d="M620.0 540.0H728.0" stroke="#1f1710" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M722.0 540.0q4.8 -10.8 10.8 -7.2" fill="none" stroke="#1f1710" stroke-width="2.3" stroke-linecap="round"/>
+<path d="M760.0 540.0H868.0" stroke="#1f1710" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M862.0 540.0q4.8 10.8 10.8 7.2" fill="none" stroke="#1f1710" stroke-width="2.3" stroke-linecap="round"/>
+<path d="M900.0 540.0H1008.0" stroke="#1f1710" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M922.8 530.4V549.6" stroke="#1f1710" stroke-width="2.3" stroke-linecap="round"/>
+<path d="M943.0 530.4H950.6" stroke="#1f1710" stroke-width="2.3" stroke-linecap="round"/>
+<path d="M955.0 530.4H962.6" stroke="#1f1710" stroke-width="2.3" stroke-linecap="round"/>
+<path d="M967.0 530.4H974.6" stroke="#1f1710" stroke-width="2.3" stroke-linecap="round"/>
+<path d="M979.0 530.4H986.6" stroke="#1f1710" stroke-width="2.3" stroke-linecap="round"/>
+<circle cx="907.2" cy="550.8" r="2.3" fill="#1f1710"/>
+<circle cx="913.2" cy="550.8" r="2.3" fill="#1f1710"/>
+<circle cx="907.2" cy="556.8" r="2.3" fill="#1f1710"/>
+<path d="M1070.0 540.0H1178.0" stroke="#1f1710" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M1163.6 529.2l1.2 -6" stroke="#1f1710" stroke-width="2.3" stroke-linecap="round"/>
+<path d="M1167.2 529.2l1.2 -6" stroke="#1f1710" stroke-width="2.3" stroke-linecap="round"/>
+<path d="M1170.8 529.2l1.2 -6" stroke="#1f1710" stroke-width="2.3" stroke-linecap="round"/>
+<circle cx="1163.6" cy="552.0" r="2.2" fill="#1f1710"/>
+<circle cx="1168.4" cy="552.0" r="2.2" fill="#1f1710"/>
+<circle cx="1173.2" cy="552.0" r="2.2" fill="#1f1710"/>
+<circle cx="1178.0" cy="552.0" r="2.2" fill="#1f1710"/>
+</g>
+<text x="20" y="30" fill="#1f1710" font-size="22" font-family="Georgia,serif">Clave de la cursiva: un bloque en una fila (sin sello)</text>
+<text x="60" y="160" fill="#1f1710" font-size="15" text-anchor="middle" font-family="Georgia,serif">1 raya alta</text>
+<text x="190" y="160" fill="#1f1710" font-size="15" text-anchor="middle" font-family="Georgia,serif">2 vertical</text>
+<text x="320" y="160" fill="#1f1710" font-size="15" text-anchor="middle" font-family="Georgia,serif">3 /</text>
+<text x="450" y="160" fill="#1f1710" font-size="15" text-anchor="middle" font-family="Georgia,serif">4 \</text>
+<text x="580" y="160" fill="#1f1710" font-size="15" text-anchor="middle" font-family="Georgia,serif">5 gruesa baja</text>
+<text x="52" y="70" fill="#1f1710" font-size="17" text-anchor="start" font-family="Georgia,serif">Marcas de ranura (6 por bloque, cada una a su ancho fijo sobre el hilo; hueco = 0)</text>
+<text x="138.24" y="250" fill="#1f1710" font-size="14" text-anchor="middle" font-family="Georgia,serif">entrada (rol o multiplicador)</text>
+<text x="253.76" y="280" fill="#1f1710" font-size="14" text-anchor="middle" font-family="Georgia,serif">seis ranuras r1…r6</text>
+<text x="375.36" y="250" fill="#1f1710" font-size="14" text-anchor="middle" font-family="Georgia,serif">cola: tiempo arriba, modal abajo</text>
+<text x="383.6" y="455" fill="#1f1710" font-size="14" text-anchor="middle" font-family="Georgia,serif">salida = aspecto</text>
+<text x="229.44" y="455" fill="#1f1710" font-size="14" text-anchor="middle" font-family="Georgia,serif">banda de derivación</text>
+<text x="90" y="580" fill="#1f1710" font-size="15" text-anchor="middle" font-family="Georgia,serif">Γ agente</text>
+<text x="230" y="580" fill="#1f1710" font-size="15" text-anchor="middle" font-family="Georgia,serif">L paciente</text>
+<text x="370" y="580" fill="#1f1710" font-size="15" text-anchor="middle" font-family="Georgia,serif">⊢ otro</text>
+<text x="510" y="580" fill="#1f1710" font-size="15" text-anchor="middle" font-family="Georgia,serif">∩ posesión</text>
+<text x="650" y="580" fill="#1f1710" font-size="15" text-anchor="middle" font-family="Georgia,serif">salida ↑ = -s</text>
+<text x="790" y="580" fill="#1f1710" font-size="15" text-anchor="middle" font-family="Georgia,serif">salida ↓ = -r</text>
+<text x="930" y="580" fill="#1f1710" font-size="15" text-anchor="middle" font-family="Georgia,serif">numeral: 3 puntos</text>
+<text x="1100" y="580" fill="#1f1710" font-size="15" text-anchor="middle" font-family="Georgia,serif">3 rayas ↑ tiempo</text>
+<text x="1100" y="600" fill="#1f1710" font-size="15" text-anchor="middle" font-family="Georgia,serif">4 puntos ↓ modal</text>
+</svg>

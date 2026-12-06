@@ -1,0 +1,15 @@
+skokthelk skisk tek. vrurnthelk vrurn tek.
+  skok                 330031 sello=2
+  thelk                124131 sello=0
+  skisk                330201 sello=2
+  tek                  355020 sello=3
+  vrurn                110503 sello=6
+  thelk                124131 sello=0
+  vrurn                110503 sello=6
+  tek                  355020 sello=3
+krumkthelk vruth-r, ek-thar-r.
+  krumk                220241 sello=5
+  thelk                124131 sello=0
+  vruth·r              113500 sello=3
+  ek-                  550504 sello=3
+  thar·r               120550 sello=0

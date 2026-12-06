@@ -1,0 +1,22 @@
+vreknel — Threleth
+  vrek+nel             110001 sello=0
+  threl+eth            120012 sello=0
+lask vreknel tek: mek, threl, tolveth.
+  lask                 201111 sello=4
+  vrek+nel             110001 sello=0
+  tek                  355020 sello=3
+  mek                  140310 sello=5
+  threl                120012 sello=1
+  tolv+eth             350402 sello=5
+vrakh vrek-r-t.
+  vrakh                112010 sello=0
+  vrek·r               202222 sello=6
+  -t                   552200 sello=5
+thakethrel thar-s. krolv vrakh-el drilv-s-t.
+  thak+eth             121003 sello=4
+  -rel                 000000 sello=1
+  thar·s               120550 sello=4
+  krolv                220010 sello=4
+  vrakh+el             112010 sello=6
+  drilv·s              440051 sello=4
+  -t                   552200 sello=5

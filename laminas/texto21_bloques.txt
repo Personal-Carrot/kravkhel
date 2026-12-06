@@ -1,0 +1,34 @@
+threlnakav threlnak nath-r.
+  threl+nak            120012 sello=0
+  -av                  000000 sello=3
+  threl+nak            120012 sello=0
+  nath·r               340504 sello=5
+skulnath meknathav nath-r.
+  skuln                335101 sello=6
+  nath                 340504 sello=6
+  mek                  140310 sello=5
+  nath+av              340504 sello=2
+  nath·r               340504 sello=5
+vrakh vruthisath nath-r. vreknel vralv mek-s.
+  vrakh                112010 sello=0
+  vruth+is+ath         113500 sello=4
+  nath·r               340504 sello=5
+  vrek+nel             110001 sello=0
+  vralv                111400 sello=1
+  mek·s                140310 sello=1
+tolvalath thak, tolvalath graskon, tolvalath kraneth, tolvalath thrulk.
+  tolv+val+ath         350402 sello=4
+  thak                 121003 sello=5
+  tolv+val+ath         350402 sello=4
+  grask+orn            130300 sello=6
+  tolv+val+ath         350402 sello=4
+  kraneth              220300 sello=4
+  tolv+val+ath         350402 sello=4
+  thrulk               124304 sello=4
+stomk thosk, stomk vrek, stomk mekorn.
+  stomk                451512 sello=5
+  thosk                120410 sello=5
+  stomk                451512 sello=5
+  vrek                 202222 sello=0
+  stomk                451512 sello=5
+  mek+orn              140310 sello=6

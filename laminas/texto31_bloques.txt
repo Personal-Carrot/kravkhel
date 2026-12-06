@@ -1,0 +1,63 @@
+skevnel — thak.
+  skev+nel             330022 sello=1
+  thak                 121003 sello=5
+nrath tolv, krorkav tral-sk skev-r-vr thakorn-el.
+  nrath                340110 sello=6
+  tolv                 350402 sello=6
+  krork+av             220024 sello=1
+  tral+sk              242030 sello=0
+  skev·r               330022 sello=2
+  -vr                  553344 sello=0
+  thak+orn             121003 sello=6
+  -el                  000000 sello=6
+thakav thak-r-vr. skevnel vralv tek-r.
+  thak+av              121003 sello=1
+  thak·r               121003 sello=4
+  -vr                  553344 sello=0
+  skev+nel             330022 sello=1
+  vralv                111400 sello=1
+  tek·r                355020 sello=2
+krorkav thak nrak-s-v-ev.
+  krork+av             220024 sello=1
+  thak                 121003 sello=5
+  nrak·s               340002 sello=5
+  -v                   553300 sello=5
+  -ev                  553300 sello=2
+thakav dravel-s-vr.
+  thak+av              121003 sello=1
+  dravel·s             441001 sello=3
+  -vr                  553344 sello=0
+krorkav thakav-sk skok-s-vr.
+  krork+av             220024 sello=1
+  thak+av              121003 sello=1
+  -sk                  000000 sello=4
+  skok·s               330031 sello=5
+  -vr                  553344 sello=0
+krorkav thol drilv-s-v-ev thakav-el.
+  krork+av             220024 sello=1
+  thol                 123100 sello=4
+  drilv·s              440051 sello=4
+  -v                   553300 sello=5
+  -ev                  553300 sello=2
+  thak+av              121003 sello=1
+  -el                  000000 sello=6
+thakav krorkav dran-s-vr-evr. skevnel mek.
+  thak+av              121003 sello=1
+  krork+av             220024 sello=1
+  dran·s               440013 sello=3
+  -vr                  553344 sello=0
+  -evr                 553344 sello=4
+  skev+nel             330022 sello=1
+  mek                  140310 sello=5
+ek-skevnel. nrath tolv vrark, evnath-thak tral-el vel-nna-s-vr.
+  ek-                  550504 sello=3
+  skev+nel             330022 sello=1
+  nrath                340110 sello=6
+  tolv                 350402 sello=6
+  vrark                110055 sello=2
+  ev                   553300 sello=1
+  nath                 340504 sello=6
+  thak                 121003 sello=5
+  tral+el              242030 sello=2
+  vel·nna·s            230203 sello=1
+  -vr                  553344 sello=0

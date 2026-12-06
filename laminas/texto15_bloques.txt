@@ -1,0 +1,37 @@
+Kalthen Threlvar-an thak-tha-s-v.
+  Kalthen              051012 sello=2
+  threl+var            120012 sello=0
+  -an                  000000 sello=2
+  thak·tha·s           121003 sello=5
+  -v                   553300 sello=5
+Davron Kalthen-ath dravik.
+  Davron               053120 sello=5
+  Kalthen+ath          051012 sello=4
+  dravik               444040 sello=2
+Karvon Davron-ath dravik.
+  Karvon               051151 sello=6
+  Davron+ath           053120 sello=0
+  dravik               444040 sello=2
+Dravaskor Kravenor-an krunav.
+  Dravaskor            051135 sello=6
+  Kravenor+an          050325 sello=1
+  krun+av              225050 sello=0
+Vrelik Threskan Threlvar-an thak-tha-s-v.
+  Vrelik               051203 sello=4
+  thresk+an            122402 sello=6
+  threl+var            120012 sello=0
+  -an                  000000 sello=2
+  thak·tha·s           121003 sello=5
+  -v                   553300 sello=5
+Athvaron Thakvel Skrelthak-an thak-tha-r-v.
+  a                    010010 sello=0
+  th                   012301 sello=5
+  va                   011310 sello=1
+  ro                   015140 sello=6
+  n                    012201 sello=1
+  thak                 121003 sello=5
+  vel                  230203 sello=6
+  skrel                335200 sello=4
+  thak+an              121003 sello=0
+  thak·tha·r           121003 sello=1
+  -v                   553300 sello=5

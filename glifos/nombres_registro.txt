@@ -1,0 +1,39 @@
+# nombre glifo registro (familia 05; r6 = (r3+r4+r5) mod 6 ; distancia efectiva >= 2)
+Skoveth 052141 común fonético
+Threnok 052253 común fonético
+Vrelosk 051001 común fonético
+Karnel 051225 común fonético
+Dravosk 054301 común fonético
+Mirthek 053115 común fonético
+Solkav 053423 común fonético
+Renthal 051410 común fonético
+Kelis 051113 común fonético
+Ostrev 053041 común fonético
+Malkorn 052321 común fonético
+Silrath 052343 común fonético
+Vrelkin 052152 común fonético
+Kelvosk 052035 común fonético
+Marnek 054440 común fonético
+Soltrek 055515 común fonético
+Kranvel 053104 común fonético
+Ithresk 053221 común fonético
+Vandrel 055100 común fonético
+Throkos 051241 común fonético
+Skalveth 050303 común fonético
+Norvek 053513 común fonético
+Kharvel 051405 dinástico
+Skarnoth 053502 dinástico
+Threlmor 050011 dinástico
+Morvath 055201 dinástico
+Threskan 050134 dinástico
+Dravan 055010 común fonético
+Kraven 050235 glosónimo (opaco)
+Varkhan 050341 dinástico
+Kravenor 050325 reino (de Kraven)
+Dravaskor 051135 rey
+Kalthen 051012 dinástico
+Mervakh 051023 
+Vruthon 053025 
+Davron 053120 dinástico
+Karvon 051151 común fonético
+Vrelik 051203 común fonético

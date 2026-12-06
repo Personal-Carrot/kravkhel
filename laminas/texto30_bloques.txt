@@ -1,0 +1,68 @@
+nrath tolv — thak-nel.
+  nrath                340110 sello=6
+  tolv                 350402 sello=6
+  thak+nel             121003 sello=3
+dok nrath tolv thist, krorkav tral-an nath-tha-s-m.
+  dok                  201111 sello=0
+  nrath                340110 sello=6
+  tolv                 350402 sello=6
+  thist                120401 sello=6
+  krork+av             220024 sello=1
+  tral+an              242030 sello=5
+  nath·tha·s           340504 sello=6
+  -m                   551100 sello=5
+nrath tolv thist, thakav tral-el vel-tha-s-v.
+  nrath                340110 sello=6
+  tolv                 350402 sello=6
+  thist                120401 sello=6
+  thak+av              121003 sello=1
+  tral+el              242030 sello=2
+  vel·tha·s            230203 sello=6
+  -v                   553300 sello=5
+nrath tolv, thakav tral-an thak-r-v.
+  nrath                340110 sello=6
+  tolv                 350402 sello=6
+  thak+av              121003 sello=1
+  tral+an              242030 sello=5
+  thak·r               121003 sello=4
+  -v                   553300 sello=5
+ek-vath krorkav dravel-s.
+  ek-                  550504 sello=3
+  vath                 233300 sello=1
+  krork+av             220024 sello=1
+  dravel·s             441001 sello=3
+nrath tolv vrark, thakav trulv-el dravel-nna-s-v.
+  nrath                340110 sello=6
+  tolv                 350402 sello=6
+  vrark                110055 sello=2
+  thak+av              121003 sello=1
+  trulv+el             242203 sello=6
+  dravel·nna·s         441001 sello=2
+  -v                   553300 sello=5
+nrath vrek tolv vrark, drim thakav tral-an krevan-nna-s-v.
+  nrath                340110 sello=6
+  vrek                 202222 sello=0
+  tolv                 350402 sello=6
+  vrark                110055 sello=2
+  drim                 440405 sello=2
+  thak+av              121003 sello=1
+  tral+an              242030 sello=5
+  krevan·nna·s         223040 sello=2
+  -v                   553300 sello=5
+muth nruv, krorkav nath-r-mr. thol nruv, thakav tek-r.
+  muth                 140230 sello=4
+  nruv                 343031 sello=6
+  krork+av             220024 sello=1
+  nath·r               340504 sello=5
+  -mr                  551144 sello=0
+  thol                 123100 sello=4
+  nruv                 343031 sello=6
+  thak+av              121003 sello=1
+  tek·r                355020 sello=2
+ek-thol nruv, krorkav tolv-an tek-r.
+  ek-                  550504 sello=3
+  thol                 123100 sello=4
+  nruv                 343031 sello=6
+  krork+av             220024 sello=1
+  tolv+an              350402 sello=1
+  tek·r                355020 sello=2

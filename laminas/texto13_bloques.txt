@@ -1,0 +1,54 @@
+il-or nrath a-skolv, il-or nrath: nrath Kravenor krevan.
+  il+or                201111 sello=0
+  nrath                340110 sello=6
+  a-skolv              203333 sello=4
+  il+or                201111 sello=0
+  nrath                340110 sello=6
+  nrath                340110 sello=6
+  Kravenor             050325 sello=6
+  krevan               223040 sello=0
+vrek-or nrath vrek, vrek-dok-or nrath a-skolv: nrath vros-om vralv.
+  vrek+or              202222 sello=4
+  nrath                340110 sello=6
+  vrek                 202222 sello=0
+  vrek                 202222 sello=0
+  dok+or               201111 sello=4
+  nrath                340110 sello=6
+  a-skolv              203333 sello=4
+  nrath                340110 sello=6
+  vros+om              115100 sello=6
+  vralv                111400 sello=1
+dok-vrek-il-or nrath a-skolv, a-skolv-or nrath: nrathvorl thar thrast.
+  vrek                 202222 sello=4
+  il+or                201111 sello=0
+  nrath                340110 sello=6
+  a-skolv              203333 sello=4
+  a-skolv+or           203333 sello=1
+  nrath                340110 sello=6
+  nrath                340110 sello=6
+  vorl                 230102 sello=3
+  thar                 120550 sello=1
+  thrast               122051 sello=0
+nrathvorl thar thrast, threlkav tharthrel thosk-r-vr.
+  nrath                340110 sello=6
+  vorl                 230102 sello=3
+  thar                 120550 sello=1
+  thrast               122051 sello=0
+  threl+av             120012 sello=4
+  thar                 120550 sello=1
+  threl                120012 sello=1
+  thosk·r              120410 sello=4
+  -vr                  553344 sello=0
+sern-or nrath lask-e-thurk Kravenor-silk, nrath vros-om vralv, Dravaskor Threlvar-el vel-tha-s-v.
+  sern+or              201111 sello=5
+  nrath                340110 sello=6
+  e-thurk              204444 sello=2
+  Kravenor+silk        050325 sello=4
+  nrath                340110 sello=6
+  vros+om              115100 sello=6
+  vralv                111400 sello=1
+  Dravaskor            051135 sello=6
+  threl+var            120012 sello=0
+  -el                  000000 sello=6
+  vel·tha·s            230203 sello=6
+  -v                   553300 sello=5

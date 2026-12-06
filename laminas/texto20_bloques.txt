@@ -1,0 +1,17 @@
+tolval — Threleth
+  tolv+val             350402 sello=2
+  threl+eth            120012 sello=0
+tolval vrakh-el tolv-s. tolval ek-krun.
+  tolv+val             350402 sello=2
+  vrakh+el             112010 sello=6
+  tolv·s               350402 sello=2
+  tolv+val             350402 sello=2
+  ek-                  550504 sello=3
+  krun                 225050 sello=4
+vrakh krun-s-v. tolval vrakh-el threl-s.
+  vrakh                112010 sello=0
+  krun·s               225050 sello=0
+  -v                   553300 sello=5
+  tolv+val             350402 sello=2
+  vrakh+el             112010 sello=6
+  threl·s              120012 sello=4

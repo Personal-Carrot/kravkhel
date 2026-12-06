@@ -1,0 +1,17 @@
+Krunstomk, skethakh skev grilk stomk sern-or.
+  krun                 225050 sello=4
+  stomk                451512 sello=5
+  sketh+akh            335005 sello=0
+  skev                 330022 sello=3
+  grilk                133314 sello=1
+  stomk                451512 sello=5
+  sern+or              201111 sello=5
+trelk tharn-sk. dok Krunstomk thakis-an tek.
+  trelk                245152 sello=3
+  tharn+sk             120033 sello=0
+  dok                  201111 sello=0
+  krun                 225050 sello=4
+  stomk                451512 sello=5
+  thak+is              121003 sello=3
+  -an                  000000 sello=2
+  tek                  355020 sello=3

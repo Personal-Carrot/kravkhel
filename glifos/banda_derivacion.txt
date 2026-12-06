@@ -1,0 +1,25 @@
+# Banda de derivación (v3.52): sufijo codigo(b1 b2 b3) beta. Formas: 0 vacía 1 punto 2 cruz 3 triángulo 4 cuadrado hueco; b3=(b1+b2) mod 5
+nel 101 1
+av 112 2
+rel 123 3
+eth 134 4
+or 140 5
+orn 202 3
+is 213 1
+val 224 2
+akh 230 6
+nak 241 4
+var 303 4
+thak 314 3
+orv 320 1
+krath 331 2
+an 404 6
+el 410 4
+sk 421 5
+om 432 1
+ir 443 2
+ur 011 6
+tev 022 4
+thelk 033 5
+silk 044 1
+ev 342 6

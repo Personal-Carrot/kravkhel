@@ -1,0 +1,51 @@
+thosk mek. thosk dran. thosk groth.
+  thosk                120410 sello=5
+  mek                  140310 sello=5
+  thosk                120410 sello=5
+  dran                 440013 sello=0
+  thosk                120410 sello=5
+  groth                132004 sello=2
+drilvav thosk-s-v: stulkorn mek.
+  drilv+av             440051 sello=4
+  thosk·s              120410 sello=1
+  -v                   553300 sello=5
+  stulk+orn            451324 sello=1
+  mek                  140310 sello=5
+em nath-s-m: stulkorn dran.
+  em                   551100 sello=1
+  nath·s               340504 sello=2
+  -m                   551100 sello=5
+  stulk+orn            451324 sello=1
+  dran                 440013 sello=0
+drilvav groth thosk-s-v. em nalk-r-m.
+  drilv+av             440051 sello=4
+  groth                132004 sello=2
+  thosk·s              120410 sello=1
+  -v                   553300 sello=5
+  em                   551100 sello=1
+  nalk·r               343355 sello=2
+  -m                   551100 sello=5
+drilvav graskon vralv. maskav graskon keth.
+  drilv+av             440051 sello=4
+  grask+orn            130300 sello=6
+  vralv                111400 sello=1
+  mask+av              144242 sello=1
+  grask+orn            130300 sello=6
+  keth                 250202 sello=4
+maskav ek-thar-r. drilveth keth.
+  mask+av              144242 sello=1
+  ek-                  550504 sello=3
+  thar·r               120550 sello=0
+  drilv+eth            440051 sello=0
+  keth                 250202 sello=4
+thosketh drilv-nna-s-m et-el.
+  thosk+eth            120410 sello=4
+  drilv·nna·s          440051 sello=3
+  -m                   551100 sello=5
+  et+el                552200 sello=0
+stulkorn vel-ir mek-nna-s-m-ev.
+  stulk+orn            451324 sello=1
+  vel+ir               230203 sello=2
+  mek·nna·s            140310 sello=0
+  -m                   551100 sello=5
+  -ev                  553300 sello=2

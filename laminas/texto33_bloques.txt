@@ -1,0 +1,57 @@
+strelv — nrathvorl.
+  strelv               450401 sello=1
+  nrath                340110 sello=6
+  vorl                 230102 sello=3
+nrathvorl tolv, strelvav strelvorn-ir strelv-r-v.
+  nrath                340110 sello=6
+  vorl                 230102 sello=3
+  tolv                 350402 sello=6
+  strelv+av            450401 sello=4
+  strelv+orn           450401 sello=2
+  -ir                  000000 sello=3
+  strelv·r             450401 sello=0
+  -v                   553300 sello=5
+strelv ek-skruneth vorl. strelv nrath vralv.
+  strelv               450401 sello=1
+  ek-                  550504 sello=3
+  skrun+eth            330530 sello=1
+  vorl                 230102 sello=3
+  strelv               450401 sello=1
+  nrath                340110 sello=6
+  vralv                111400 sello=1
+stirnav strelv-ir stirn-r-vr.
+  stirn+av             453152 sello=4
+  strelv+ir            450401 sello=4
+  stirn·r              453152 sello=0
+  -vr                  553344 sello=0
+em strelv-ir thosk-r-m.
+  em                   551100 sello=1
+  strelv+ir            450401 sello=4
+  thosk·r              120410 sello=4
+  -m                   551100 sello=5
+thakav strelveth Kravenor strelv-r-vr.
+  thak+av              121003 sello=1
+  strelv+eth           450401 sello=0
+  Kravenor             050325 sello=6
+  strelv·r             450401 sello=0
+  -vr                  553344 sello=0
+stothav krunav stoth-s-v-ev. stothorn tek.
+  stoth+av             453530 sello=5
+  krun+av              225050 sello=0
+  stoth·s              453530 sello=5
+  -v                   553300 sello=5
+  -ev                  553300 sello=2
+  stoth+orn            453530 sello=3
+  tek                  355020 sello=3
+stulkorn stoth tral-an tek-r. stoth threskorn tolv-an tek-r.
+  stulk+orn            451324 sello=1
+  stoth                453530 sello=2
+  tral+an              242030 sello=5
+  tek·r                355020 sello=2
+  stoth                453530 sello=2
+  thresk+orn           122402 sello=5
+  tolv+an              350402 sello=1
+  tek·r                355020 sello=2
+threskorn dran.
+  thresk+orn           122402 sello=5
+  dran                 440013 sello=0

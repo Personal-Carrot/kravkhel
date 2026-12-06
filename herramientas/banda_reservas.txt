@@ -1,0 +1,10 @@
+# Banda ampliada (v3.88): 7 códigos reservados sin sufijo. Formas 5 = anillo, 6 = rombo.
+# Regla de b3: si algún dígito es 5 o 6, b3=(b1+b2) mod 7; si todos son 0-4, b3=(b1+b2) mod 5.
+# columnas: nombre código β
+R1 055 2
+R2 066 3
+R3 156 6
+R4 505 5
+R5 606 2
+R6 654 5
+R7 665 1

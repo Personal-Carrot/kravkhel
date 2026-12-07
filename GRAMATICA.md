@@ -932,34 +932,16 @@ La ausencia del checksum no invalida el contenido pero señala que el documento 
 
 **Ampliación de esta sección.** La clasificación ideográfico-funcional de los componentes del sistema cuadrantal se desarrolla en §18.6.
 
-### Auditoría del plan de logogramas (v3.61)
+### Cierres de la escritura
 
-Cierre del plan de logogramas con las comprobaciones siguientes, todas pasadas:
+Reglas de composición y sufijación cerradas:
 
-| Comprobación | Resultado |
-|---|---|
-| Validador de glifos de raíz (*kravkhel_glifos_validar.py*): distancia ≥ 2, ≥ 3 en pares de riesgo y a un segmento, distancia efectiva, reservadas | 107 glifos, sin errores |
-| Validador de banda (*kravkhel_banda_validar.py*): b₃, distancia ≥ 2, β distinto a distancia 2, cambios de una celda | 24 marcas, sin errores |
-| Sello (*kravkhel_sello.py --verificar*): detección de todo cambio de un solo campo | 0 fallos |
-| Tabla de sellos numéricos (20 combinaciones) y ejemplos de §9 recalculados | coinciden |
-| Cobertura del léxico: las 127 entradas léxicas de la gramática se escriben (raíz con glifo, o raíz + marca de banda) | 100 % tras los cierres de abajo |
-| Cinco textos de ejemplo escritos en glifos | 282 bloques, sin palabras sin resolver |
-| Cifras y descripciones obsoletas (104/106 glifos, llenado horario, ligadura alta/baja) | corregidas o marcadas como historia |
-
-**Cierres de esta auditoría**
-- **Compuestos con raíz truncada:** *emkthrav* (*emk* + *thravek*) y *threldrav* (*threl* + *dravik*) usan el glifo de la raíz completa de la que toman el tema; no se crean glifos de tema. Misma regla para los compuestos con elisión (*vruthar*, §9, v3.59).
-- **Alomorfos de banda:** *-kav* usa la marca de *-av* y *-on* la de *-orn* (ya constaba en la tabla de la banda).
+- **Compuestos con raíz truncada:** *emkthrav* (*emk* + *thravek*) y *threldrav* (*threl* + *dravik*) usan el glifo de la raíz completa de la que toman el tema; no se crean glifos de tema.
+- **Alomorfos de banda:** *-kav* usa la marca de *-av* y *-on* la de *-orn*.
 - **Doble sufijo sin guion** (*krunethval, thakethrel*): raíz con la primera marca y bloque de sufijo para la segunda.
 - ***emkkrunath*:** *emk* + *krun* con la cúpula de *-ath* en SW del último bloque.
 
-**Límites declarados**
-- La banda de 24 marcas está llena; la banda ampliada (v3.88) reserva siete códigos más, y pasar de 31 exigiría recalcular las marcas actuales.
-- Los nombres propios opacos usan el registro de la familia 05 (ver «Registro de nombres asignados»), que está lleno con 38 nombres (v3.92); el silabario fonético de pronunciables nuevos queda como subsistema futuro.
-- La regla de tamaño (*B* ≥ *d*/27) es una cifra de agudeza visual; la cifra de pantalla tiene una medición con un solo lector (v3.70) y falta confirmarla con más.
-- *-kel* tras sustantivo asume rol de agente salvo marca expresa.
-- Puntuación: cinco marcas definidas en v3.69 (ver «Puntuación dibujada»); falta probarlas con lectores.
-
-**Entregable congelado (v3.61):** gramática, tabla de 107 glifos (*glifos_todos.txt*), tabla de banda (*banda_derivacion.txt*), validadores, escribano, módulos de dibujo en piel estampa y las láminas.
+**Límites del sistema.** La banda de 24 marcas está llena; la banda ampliada reserva siete códigos y pasar de 31 obligaría a recalcular las marcas actuales. El registro de nombres opacos está lleno, de modo que los nombres nuevos se escriben con el silabario fonético (§36). La regla de tamaño de esta sección es una cifra de agudeza visual pendiente de confirmar con más lectores, y la puntuación dibujada aún no se ha probado con lectores.
 
 ### Registro de nombres asignados (v3.62)
 
@@ -1057,7 +1039,7 @@ Hasta v3.68 las fronteras de frase eran el hueco de palabra y el cambio de líne
 
 **Uso en el texto.** La romanización conserva sus signos (. , ; : ?) y cada uno pasa a su marca. Cada texto cierra con la marca de fin de documento. Las rayas de diálogo no tienen marca; la firma de la carta (texto 4) queda separada por el fin de frase que cierra *vath*. Una marca nunca abre una fila: si la frase llena la fila, la marca queda al final de ella.
 
-**Lámina de prueba:** *puntuacion_marcas.png*, con las cinco marcas y su giro de 180°; *texto2.png* a *texto6.png*, los cinco textos ya con puntuación (23, 17, 15, 15 y 22 marcas), e *informe.png* (14 marcas; 62 bloques). La puntuación del informe la asigné yo a partir de la estructura de oraciones y cláusulas, porque el original romanizado no se conservó con signos. Herramientas: *kravkhel_puntua.py*, *textos_punt_render.py* y *kravkhel_informe_punt.py*.
+**Lámina de prueba:** *puntuacion_marcas.png*, con las cinco marcas y su giro de 180°; *texto2.png* a *texto6.png*, los cinco textos ya con puntuación (23, 17, 15, 15 y 22 marcas), e *informe.png* (14 marcas; 62 bloques). La puntuación del informe se asignó a partir de la estructura de oraciones y cláusulas, porque el original romanizado no se conservó con signos. Herramientas: *kravkhel_puntua.py*, *textos_punt_render.py* y *kravkhel_informe_punt.py*.
 
 ### Tamaño de lectura (v3.60)
 
@@ -1076,7 +1058,6 @@ Las láminas hasta v3.59 medían 120 a 144 px de bloque y, a tamaño normal de p
 
 **Ajustes de dibujo aplicados con esta regla** (el rasgo pequeño, no el bloque): celdas de la banda de 24 a 30 unidades de un bloque de 192; contorno de sus formas ×1,5; líneas de relleno de aspecto de 2 a 2,6; puntos del sello algo mayores.
 
-**Primera medición con un lector (v3.70).** Con las láminas de v3.69 (*B* = 180 px) vistas al 50 % en un panel lateral, es decir *B* ≈ 95 px y la romanización a unos 8 pt, el lector (el autor) vio los logogramas **sin pérdida de detalle**, pero dijo que **no habría lectura cómoda** con un tamaño menor. Se toma ese punto como el límite inferior medido: unos **95 px**. La pantalla del lector mide 344 × 194 mm con 1920 × 1080 px (5,58 px/mm, unos 142 ppi), así que 95 px son **17 mm**. Eso cae dentro de la cifra impresa de 15 mm (20 mm en formales), y la cifra de pantalla de v3.60 (180 px, unos 32 mm) estaba sobreestimada. A una distancia de lectura de portátil de unos 55 cm, 17 mm equivale a *B* ≈ *d* / 32: algo más holgado que el *d* / 27 de la regla general, que se mantiene como margen. **La romanización no pasó la prueba:** a ese mismo tamaño (cuerpo de unos 8 px, 1,4 mm en esa pantalla) al lector le resultó difícil de leer: tuvo que acercarse y forzar la vista. La cifra de romanización se fija entonces en el doble, 2,8 mm, y las láminas desde v3.71 dibujan la romanización a *B*/6 (antes *B*/11) y la transcripción de cada línea a *B*/7. **Segunda medición (v3.72).** Las láminas de v3.71 pegadas a ancho de página en un procesador de texto dejaron los bloques en unos 15 mm físicos y la romanización en unos 2,3 mm (9,7 pt en unidades de página, junto a un texto de 12 pt). El lector dijo que se lee, que no es tan cómodo como el texto de 12 pt, pero que no necesita acercarse. Por eso 2,3 mm queda como mínimo medido y 2,8 mm como cifra recomendada. Alcance de la medición: un lector, una pantalla, un tamaño. El lector declara miopía y astigmatismo, así que la cifra es orientativa; falta contrastarla con más lectores. Las marcas de puntuación no se probaron por separado.
 
 ### Formato de página (v3.73)
 
@@ -1108,21 +1089,15 @@ Cifras para maquetar documentos del Archivo en página impresa o de procesador d
 
 **Estado del código.** Las láminas de los textos 2 a 6 (*kravkhel_puntua.py*, función de maquetación) ya aplican las reglas 2, 3 y 4 con 8 bloques por fila. Las demás son criterios de página que aún no están automatizados.
 
-### Pruebas con los otros cuatro textos de ejemplo (v3.59)
+### Decisiones de transcripción
 
-Los textos 2 a 5 (transmisión de campo, mandato, carta, Threleth) se pasaron a bloques con *kravkhel_escribano.py*, un transcriptor automático que aplica las reglas de este apartado y avisa de lo que no sabe escribir (láminas *texto2* a *texto5*, con su tabla de bloques y sellos). Suman 220 bloques (53, 62, 63 y 42) y dejaron cuatro hallazgos y tres decisiones de transcripción:
-
-**Hallazgos**
-1. **Prefijo polar *sil-* sin glifo.** Se añade *sil* 455000 (familia s-, 45); se escribe como *ek-*: bloque antes del verbo, ligadura de cadena.
-2. **Compuestos con elisión.** *vruthar* es *vruth + thar* con la *h* compartida: no se segmenta por forma sino por su etimología (§23.3), y se escribe como dos bloques con ligadura de palabra. Misma regla para cualquier compuesto con letra compartida: se declara en el léxico.
-3. ***emketh* = *emk* + *eth*** (raíz *emk* y banda *-eth*), no *em* + *keth*: la segmentación prefiere la raíz más larga.
-4. **Orden de infijos en *nrak-nna-tek*** (texto 3): el tiempo va entre el sustantivo y *tek*, a diferencia de *ek-tek-nna* (texto 5). **Resuelto (v3.60):** forma regular *nrak tek-nna*: el tiempo, como todo infijo, va en el verbo y después de él. El texto de ejemplo se corrige.
-
-**Decisiones de transcripción**
-- *Varkhan* y *Dravan* no descomponen en raíces + banda: reciben nombre asignado del registro (*Varkhan* 050341, *Dravan* 055010).
-- *-kel* tras sustantivo lleva Γ por defecto; si el actante relativizado es paciente, hay que marcarlo (L).
-- **Sufijos dobles:** en los cinco textos y el informe, el segundo sufijo exigió bloque propio en 9 de 282 bloques (3 %): el coste es bajo y se mantiene el bloque de sufijo, sin ampliar la banda.
-- Los signos de puntuación no se dibujaron en los textos de esta prueba (v3.57–v3.68). Desde v3.69 existen cinco marcas (ver «Puntuación dibujada») y los textos 2 a 6 y el informe en glifos se reescribieron con ellas.
+- **Prefijo polar *sil-*:** tiene glifo propio (*sil* 455000, familia s-) y se escribe como *ek-*: bloque antepuesto al verbo y ligadura de cadena.
+- **Compuestos con elisión:** *vruthar* es *vruth + thar* con la *h* compartida; se segmenta por etimología (§23.3) y se escribe como dos bloques con ligadura de palabra. La regla vale para cualquier compuesto con letra compartida y se declara en el léxico.
+- ***emketh* = *emk* + *-eth*:** la segmentación prefiere la raíz más larga.
+- **Orden de infijos:** el tiempo va en el verbo y después de él: *nrak tek-nna*, no *nrak-nna-tek*.
+- **Nombres opacos:** *Varkhan* (050341) y *Dravan* (055010) no se descomponen; llevan nombre asignado del registro.
+- ***-kel* tras sustantivo:** asume rol de agente (Γ) salvo marca expresa; si el actante relativizado es paciente, se marca (L).
+- **Sufijos dobles:** el segundo sufijo exige bloque propio; el coste medido en los textos es bajo y se mantiene el bloque de sufijo, sin ampliar la banda.
 
 ### Escritura por estampado
 
@@ -3015,19 +2990,6 @@ El sistema es por tanto de tipo **logograma + semagramas funcionales**, análogo
 - El núcleo central (checksum) se calcula sobre los trazos de contenido de los cuatro cuadrantes, ponderados por cuadrante (§9), y actúa como verificador de integridad del bloque completo.
 
 Esta decisión no requiere que todos los logogramas de raíz estén diseñados antes de que el sistema funcione. El sistema de escritura puede operar con un subconjunto de logogramas ya diseñados — los de las raíces más frecuentes — mientras el resto se desarrolla. Los cuadrantes funcionales son operativos desde el principio porque su repertorio de trazos ya está definido.
-
----
-
-### 18.7 Resumen de cambios de esta sección con efecto sobre el documento
-
-| Sección afectada | Remisión | Estado |
-|---|---|---|
-| §3 Morfología nominal | §18.4: sufijos -rel y -eth institucionales | Aplicada (v3.18) |
-| §3 Morfología nominal | §18.5: nominalización de cualidades con -nel y -orn | Aplicada (v3.18) |
-| §7 Partículas y palabras funcionales | §18.1: modificadores de estado funcional mek/dran/groth | Aplicada (v3.8; filas de §7 con remisión) |
-| §9 Sistema de escritura cuadrantal | §18.6: clasificación ideográfico-funcional | Aplicada (v3.18) |
-| §13.1 Orden sintáctico | §18.3: nrath como subordinante temporal | Aplicada (v3.18) |
-| §16.2 Negación extendida | §18.2: negación desaconsejada sobre modificadores de estado | Aplicada (v3.18) |
 
 ---
 
@@ -5257,7 +5219,7 @@ Los textos 2 a 12 se dibujaron en cursiva con una herramienta que parte de los m
 
 - Con el tamaño de marca de las láminas de prueba, la altura de fila baja de 380 a 123 px y la lámina ocupa unas 2,4 veces menos superficie (texto 11: 6,0 → 2,5 megapíxeles; texto 8: 13,2 → 5,7). A esa escala caben casi los mismos bloques por fila que en estampa (unos 8 a 9): lo que se gana es altura, no anchura.
 - Con la romanización por palabra bajo cada bloque, los textos se leen en fila como una línea de texto.
-- **Medido solo con el autor (v3.90).** Las láminas de cursiva se leen con facilidad incluso sin lentes; no hay todavía una regla de tamaño mínimo para la cursiva. Mientras tanto vale la de §9: no escribir con el trazo más fino que se vea cómodo (las marcas de ranura miden unos 22 px en las láminas de prueba, y las rayitas de tiempo y los puntos de modal son lo más pequeño).
+- **Tamaño de la cursiva.** No hay todavía una regla mínima propia para la cursiva: rige la de §9 (no escribir con el trazo más fino que se vea cómodo).
 - **Riesgo conocido.** El rol ⊢ de entrada y la barra vertical de la primera ranura se parecen; los separa la posición (la entrada va antes del ancho de las ranuras).
 
 Láminas: *cursiva_clave.png* (clave), *cursiva2.png* a *cursiva12.png* (textos) y sus SVG.
@@ -5369,12 +5331,11 @@ _Registro del Archivo Central de Threlvar, Sección de Lengua y Documentación I
 
 La página de muestra (*pagina_demo.png*) compone en una sola página: título con el sello Varkhan, dos cabeceras, dos párrafos con sangrado, fin de documento y número de página (*il*, página 1). Cabe todo en 8 bloques por fila; las reglas de rayo se leen bien frente a los bloques.
 
-- **Lectura del autor (v3.90):** el autor probó la página de muestra y las demás láminas en pantalla: se leen con facilidad incluso sin lentes, y se mantienen el sello, las reglas, la cursiva y la banda ampliada tal como están. Es un único lector.
 - **Pendiente por documento real:** cómo se numeran los documentos de varias secciones largas (por ejemplo, numeración por sección) se resolverá cuando haya uno.
 
 ### 43.7 Qué falta
 
-- **Regla de tamaño con más lectores.** Las cifras de pantalla (§9, regla de tamaño), las de la cursiva (§41) y las de §43 están medidas solo con el autor.
+- **Regla de tamaño con más lectores.** Las cifras de pantalla (§9), las de la cursiva (§41) y las de esta sección son provisionales hasta confirmarlas con más lectores.
 - **Sellos de las otras casas.** Se componen con la regla de §43.5 cuando haga falta una.
 
 ---

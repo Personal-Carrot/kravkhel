@@ -30,7 +30,7 @@ pensado para escribas, oficiales y administradores del reino.
 | `glifos/` | 136 glifos de raíz, 31 marcas de banda y el registro de nombres asignados. |
 | `laminas/` | Láminas en PNG/SVG: atlas, nombres, números, banda, sellos y textos con puntuación. |
 | `herramientas/` | Scripts en Python: validadores, sello, dibujo en piel «estampa», transcriptor, generador del diccionario y escritura cursiva. |
-| `cambios/` | Registro de cambios de la v3.48 a la v3.130 y [`DECISIONES.md`](cambios/DECISIONES.md), historial consolidado de conflictos y enmiendas. |
+| `cambios/` | Registro de cambios de la v3.48 a la v3.130 y [`DECISIONES.md`](cambios/DECISIONES.md), historial consolidado de conflictos, enmiendas y aparato de revisión. |
 | [`LEEME.md`](LEEME.md) | Notas originales del paquete de distribución. |
 
 ## Por dónde empezar

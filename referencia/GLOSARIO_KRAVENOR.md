@@ -136,7 +136,7 @@ Caballería pesada = *thelkath* sobre *vrurnthelk*; caballería ligera = *thelka
 | Matar / herir | *thar-s-v-ev* / *emk-s-v-ev* | causativos |
 | Ayudar | *[beneficiario]-om thak* | «defender para él» |
 | Vestirse | *stulkorn krevan* | |
-| Gritar / susurrar | *grelv* / *stis* | raíces propias (§52.5) |
+| Gritar / susurrar | *grelv* / *stis* | raíces propias (§52.4) |
 | Decir en voz alta / baja | *thosk vralv* / *thosk keth* | gradador pospuesto al verbo (regla nueva, §52.1) |
 
 Sin forma: lavar, llorar, préstamo, cazador, artesano en general.

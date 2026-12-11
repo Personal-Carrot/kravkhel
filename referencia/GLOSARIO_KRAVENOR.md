@@ -1,6 +1,6 @@
 # Glosario español → kravkhel (Kravenor)
 
-Versión de la gramática: v3.130 · 2026-12-06. Glosario temático de los términos del reino. La fuente de verdad es la gramática (entre paréntesis, la sección). Si un término del vault no aparece aquí, **no tiene forma en el idioma todavía**: no se inventa.
+Versión de la gramática: v3.138 · 2026-12-11. Glosario temático de los términos del reino. La fuente de verdad es la gramática (entre paréntesis, la sección). Si un término del vault no aparece aquí, **no tiene forma en el idioma todavía**: no se inventa.
 
 Reglas de lectura rápida:
 - `-av` = cargo con autoridad o agente (*krunav*, *thakav*). `-ath` = «el/la de» (*krun-ath*). `-val` = cuerpo o conjunto que se despliega (*tolval*, *drethval*). `-is` = general, de todos. `-eth` = obligación materializada. `-silk` = lo anterior. `-nel` = proceso.

@@ -2,7 +2,7 @@
 ### Lengua institucional del Reino de Kravenor
 _Registro del Archivo Central de Threlvar, Sección de Lengua y Documentación Institucional. Documento de referencia consolidado para escribas, oficiales de comunicación y personal administrativo de alto rango. Todas las secciones tienen el mismo estatus normativo; las enmiendas del estándar (§10) y las notas de corrección de cada sección tienen efecto retroactivo y ya están incorporadas a este documento._
 
-**Versión:** v3.130 · **Fecha de revisión:** 2026-12-06
+**Versión:** v3.138 · **Fecha de revisión:** 2026-12-11
 
 **Índice de secciones**
 

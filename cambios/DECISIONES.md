@@ -4,7 +4,7 @@ Registro consolidado de las enmiendas del estándar kravkhel. Cada entrada docum
 
 Este archivo es el historial editorial de [`GRAMATICA.md`](../GRAMATICA.md): §10 y §11 remiten aquí. **La forma vigente es siempre la resuelta**; las entradas se conservan para explicar el cambio, no para autorizar las formas sustituidas. Al final se reúne el aparato de revisión extraído de la gramática (auditorías, pruebas y mediciones).
 
-- **Versión del estándar:** v3.130
+- **Versión del estándar:** v3.138
 - **Conflictos resueltos:** 69
 - **Origen:** tabla de §10 y lista de §11 de la gramática, más el aparato de revisión de §9, §18, §41 y §43, trasladados sin cambios en lo sustantivo.
 

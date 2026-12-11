@@ -11,8 +11,8 @@ y lo ilustra. El corpus está concebido como el registro del *Archivo Central de
 Sección de Lengua y Documentación Institucional*: ficticio, pero internamente coherente,
 pensado para escribas, oficiales y administradores del reino.
 
-- **Versión:** v3.130
-- **Fecha de revisión:** 2026-12-06
+- **Versión:** v3.138
+- **Fecha de revisión:** 2026-12-11
 - **Autor:** Personal-Carrot (alias VDcaldran · JustAWriter)
 - **Estado:** documento consolidado; todas las secciones tienen el mismo estatus normativo.
 
@@ -30,7 +30,7 @@ pensado para escribas, oficiales y administradores del reino.
 | `glifos/` | 136 glifos de raíz, 31 marcas de banda y el registro de nombres asignados. |
 | `laminas/` | Láminas en PNG/SVG: atlas, nombres, números, banda, sellos y textos con puntuación. |
 | `herramientas/` | Scripts en Python: validadores, sello, dibujo en piel «estampa», transcriptor, generador del diccionario y escritura cursiva. |
-| `cambios/` | Registro de cambios de la v3.48 a la v3.130 y [`DECISIONES.md`](cambios/DECISIONES.md), historial consolidado de conflictos, enmiendas y aparato de revisión. |
+| `cambios/` | Registro de cambios de la v3.48 a la v3.138 y [`DECISIONES.md`](cambios/DECISIONES.md), historial consolidado de conflictos, enmiendas y aparato de revisión. |
 | [`LEEME.md`](LEEME.md) | Notas originales del paquete de distribución. |
 
 ## Por dónde empezar
@@ -39,10 +39,11 @@ pensado para escribas, oficiales y administradores del reino.
 2. Consulta el **[diccionario](referencia/DICCIONARIO.md)** para localizar una forma y su glifo.
 3. Para el sistema de escritura, revisa §9 (escritura cuadrantal), §14.7 y §41 (cursiva),
    y las láminas correspondientes en `laminas/`.
-4. El historial de decisiones y correcciones está en `cambios/`; la v3.130 es la más reciente.
+4. El historial de decisiones y correcciones está en `cambios/`; la v3.138 es la más reciente.
 
 ### Últimos cambios
 
+- **v3.138** — Actualización de versión y reestructuración de herramientas (v3.138).
 - **v3.130** — Cueva, mapa y cerradura (§65); Texto 37, «La cueva del viajero».
 - **v3.129** — Asentamientos por nivel (§64); Texto 36, «Del Registro a la frontera».
 - **v3.128** — Corrección de *traidor* (§63) y actualización del Texto 35.
@@ -91,7 +92,7 @@ Puedes compartir y adaptar el material, incluso con fines comerciales, siempre q
 El texto legal completo está en [`LICENSE`](LICENSE).
 
 > **Atribución sugerida:** «Kravkhel, lengua institucional del Reino de Kravenor,
-> v3.130, por Personal-Carrot (VDcaldran / JustAWriter) — publicado bajo CC BY-SA 4.0».
+> v3.138, por Personal-Carrot (VDcaldran / JustAWriter) — publicado bajo CC BY-SA 4.0».
 
 ---
 

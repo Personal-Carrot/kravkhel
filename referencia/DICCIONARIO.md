@@ -1,4 +1,4 @@
-# Diccionario Kravkhel — consolidado desde la gramática v3.130
+# Diccionario Kravkhel — consolidado desde la gramática v3.138
 
 Generado de la gramática. Formas: 301. Entre corchetes, el código de glifo de raíz (§9); «—» = forma derivada o sin glifo propio. Las remisiones §N indican la sección donde se define.
 

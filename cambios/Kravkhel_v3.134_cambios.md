@@ -1,0 +1,3 @@
+# Kravkhel v3.134 — Oficio, método y alquimia (§69)
+
+Procesos de oficio por la plantilla medida-registro-verificación (cazar = *khorn drak*, cupo = *vrekon drak*), vocabulario de método (ponderar, ingenierizar, estandarizar, calibrar, optimizar, ensayo, laboratorio) y alquimia como magia medida (*thrulk vrek*, frente a la cruda *thrulk ek-vrek*). Tres derivados nuevos (*krevanav*, *meknathorv*, *evthrulk*), ninguna raíz. Confirmada por el autor la regla de §68.3 (*-vor-* para el sentido de *thrulk*); la magia medida usa el directo. *nathnek* no se puede escribir (su *-nek* no tiene marca de banda); ensayo y laboratorio usan *meknath*. Texto 41, «El taller del reino». Diccionario: 315 entradas.

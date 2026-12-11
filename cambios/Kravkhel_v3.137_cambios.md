@@ -1,0 +1,3 @@
+# Kravkhel v3.137 — Exónimos: los otros reinos (§72)
+
+Nombres funcionales para los vecinos, con raíces existentes y sin raíces nuevas: Thamunar = *Graskvar* («ciudad del mineral/moneda»; *Graskvar vorl* cuando no hay sello), Taur Vahn = *Velkrath* (ya existía como «paso del flujo»; su gente, *velav*), Ngülyïmi (antes Frostspire) = *Skornthulv* («la altura fría»), Liavar = *Khomvros* («la ración sagrada»), La Torre = *Thrulkorv* («la instalación de la magia») y las tierras de nadie = *ek-krolv*. Gentilicio *[Nombre]-ath*, origen con *-sk*. Todos pasan la fonotaxis de §17 y se escriben con glifos de raíz. Corregidas las referencias de §20.9 y §59 a Velkrath y Liavar. Texto 44, «Los vecinos del Registro». Diccionario: 323 entradas.

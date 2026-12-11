@@ -1,6 +1,6 @@
 # Gramática del Kravkhel
 ### Lengua institucional del Reino de Kravenor
-_Registro del Archivo Central de Threlvar, Sección de Lengua y Documentación Institucional. Documento de referencia consolidado para escribas, oficiales de comunicación y personal administrativo de alto rango. Todas las secciones tienen el mismo estatus normativo; las enmiendas del estándar (§10) y las notas de corrección de cada sección tienen efecto retroactivo y ya están incorporadas a este documento._
+_Registro del Archivo Central de Threlvar, Sección de Lengua y Documentación Institucional. Documento de referencia consolidado para escribas, oficiales de comunicación y personal administrativo de alto rango. Integra el Sistema Base (§1–11) con las expansiones oficiales §12 (Subordinación, Comparación, Evidencialidad, Pluralidad, Cópula e Irrealis), §13 (Orden Sintáctico), §14 (Sistema Numérico), §15 (Vocabulario Base de raíces semánticas), §16 (Expansión Estructural), §17 (Fonología: Inventario Fonémico y Fonotaxis), §18 (Estado Funcional, Subordinación Temporal y Sufijos Nominales Institucionales), §19 (Vocabulario Cromático), §20 (Parentesco y Relaciones Sociales), §21 (Vocabulario Alimentario), §22 (Cuerpo, Salud y Estado Corporal), §23 (Emociones y Estados Internos), §24 (Direcciones Cardinales y Orientación Militar) §25 (Nombres Propios), §26 (Habla, Transferencia y Pertenencia), §27 (Día, Noche y sus Tránsitos), §28 (Clima y Estado del Aire) §29 (Adjetivos: inventario por dimensión) §30 (Nacer, inconsciencia y sueño) §31 (Saber, pensar, recordar y fuego) §32 (Intercambio y comercio) §33 (Muerte y sepultura) §34 (Tejido, juego y vida cotidiana) y §35 (Flora y fauna) §36 (Silabario fonético) §37 (Prueba de conversación) §38 (Cultura material) §39 (Designación técnica de armas) §40 (Calendario, sistema horario y era) §41 (Escritura cursiva), §42 (Días señalados del año) y §43 (Formato de documento y sello de casa) §44 (Períodos de la cronología) y las expansiones §45–73 (nobleza, milicia, instituciones, delito y culto, arte, náutica, percepción, oficio, diplomacia, medida, exónimos y relato). Todas las formas aquí descritas tienen el mismo estatus normativo. Las correcciones registradas en §10 y en las notas de corrección de cada sección tienen efecto retroactivo sobre el contenido de las secciones anteriores y ya se reflejan en este documento._
 
 **Versión:** v3.138 · **Fecha de revisión:** 2026-12-11
 
@@ -71,6 +71,14 @@ _Registro del Archivo Central de Threlvar, Sección de Lengua y Documentación I
 - §63. Personas: edad, ánimo, estado y condición (por derivación)
 - §64. Asentamientos por nivel (por derivación)
 - §65. Cueva, mapa y cerradura (por frase)
+- §66. Conceptos náuticos básicos (por derivación)
+- §67. Plebeyo, siervo y esclavo (por derivación)
+- §68. Percepción y sentidos
+- §69. Oficio, método y alquimia
+- §70. Diplomacia
+- §71. Forma y medida: el Patrón del Registro
+- §72. Exónimos: cómo nombra Kravenor a los otros reinos
+- §73. Relato: lo que se dice y se guarda
 
 ---
 
@@ -207,7 +215,7 @@ Los nombres de lugar llevan sufijos que indican su función territorial. No son 
 |---|---|---|
 | No verificado | *vorl-* + sufijo de clase (§7, §15.3) | *Vorlvar* «ciudad no verificada»; *Vorlkhel* «habla no verificada», es decir, lengua extranjera o específica; *Vorlan* (§25.6) |
 | Verificado | *nath-* + sufijo de clase | *Nathvar* «ciudad verificada» (legible y clara; el nombre lleva un matiz de condescendencia del Archivo) |
-| Funcional | Descripción de lo que el lugar hace | *Kethorv* «instalación menor, puestos dispersos»; *Nathrekorv* «instalación de auditoría»; *Velkrath* «paso del flujo», reino de las rutas marítimas |
+| Funcional | Descripción de lo que el lugar hace | *Kethorv* «instalación menor, puestos dispersos»; *Nathrekorv* «instalación de auditoría»; *Velkrath* «paso del flujo», reino de las rutas marítimas (es Taur Vahn, §72) |
 
 *-khel* sirve de sufijo de clase para lenguas igual que *-var* para ciudades: *[nombre]-khel* es «la lengua de [nombre]». *Nathrekorv* usa *nathrek* (auditoría, §15.2) en lugar de *Nathorv*, que quedaba a un segmento de *nathorn* («documento validado»), un sustantivo común de significado vecino.
 
@@ -823,7 +831,7 @@ Inventario real: el léxico vigente tiene unas 70 raíces de contenido y partíc
 
 **Nombres de flora y fauna.** Los nombres con marca [E] (*Vruthon, Kalvorn, Krorkax, Mervakh, Silnek, Nokvel*) son nombres propios: se escriben como nombre transparente (bloques de sus raíces bajo un arco) o con glifo de nombre asignado (familia 05), según el caso. No llevan glifo de raíz propio.
 
-**Formas derivadas lexicalizadas.** *thakorn, krunav, skruneth, vrekon, vruthis, vruthar, emketh, threlnel…* usan el glifo de su raíz más la marca de derivación: ninguna recibe glifo propio. El informe de auditoría (§9, «Informe en glifos») mostró que *nathrek* (§15.2) no es raíz + marca de la banda (*-rek* no es sufijo) y que *vrek* necesita glifo ordinario: ambos reciben glifo propio. Inventario: **107 glifos** (37 piloto, 5 numéricos, 32 + 22 + 8 de los lotes, *vrek* 110001, *nathrek* 340040 y *sil* 455000, este último añadido al escribir la carta).
+**Formas derivadas lexicalizadas.** *thakorn, krunav, skruneth, vrekon, vruthis, vruthar, emketh, threlnel…* usan el glifo de su raíz más la marca de derivación: ninguna recibe glifo propio. El informe de auditoría (§9, «Informe en glifos») mostró que *nathrek* (§15.2) no es raíz + marca de la banda (*-rek* no es sufijo) y que *vrek* necesita glifo ordinario: ambos reciben glifo propio. Inventario: **107 glifos** (37 piloto, 5 numéricos, 32 + 22 + 8 de los lotes, *vrek* 110001, *nathrek* 340040 y *sil* 455000, este último añadido al escribir la carta, v3.59).
 
 #### Banda de derivación — conjunto cerrado
 
@@ -858,9 +866,9 @@ La marca de derivación (§9, «Derivación») es una banda de **tres celdas** b
 | | -thelk desaturación | 033 | 5 |
 | | -silk tránsito | 044 | 1 |
 
-Las variantes alomórficas (-av/-kav, -on/-orn, -val/-vel, -ak/-akh, -nak/-nek) comparten marca. El conjunto está lleno: con **24 marcas** (la 24.ª, *-ev*, ocupa el último código libre, 342, con β = 6), no queda código libre. *-on* no necesita marca propia: es alomorfo de *-orn* y comparte la 202. Si hace falta más, rige la **banda ampliada**: ver más abajo. Un bloque lleva **una** marca; una cadena de sufijos (*krun-eth-val*) se escribe con una marca por bloque en una cadena de bloques, y cada bloque calcula su sello con su propio β.
+Las variantes alomórficas (-av/-kav, -on/-orn, -val/-vel, -ak/-akh, -nak/-nek) comparten marca. El conjunto está lleno: con **24 marcas** (la 24.ª, *-ev*, ocupa el último código libre, 342, con β = 6), no queda código libre. *-on* no necesita marca propia: es alomorfo de *-orn* y comparte la 202. Si hace falta más, rige la **banda ampliada** (v3.88): ver más abajo. Un bloque lleva **una** marca; una cadena de sufijos (*krun-eth-val*) se escribe con una marca por bloque en una cadena de bloques, y cada bloque calcula su sello con su propio β.
 
-**Banda ampliada.** Se añaden dos formas a las cuatro de la banda: **arco** (5, un semicírculo abierto en forma de copa) y **rombo** (6). La regla de comprobación depende de las formas del código: si ningún dígito es 5 o 6, b₃ = (b₁ + b₂) mod 5, como hasta ahora; si algún dígito es 5 o 6, b₃ = (b₁ + b₂) mod 7. Así **las 24 marcas actuales no cambian** (ni su código ni su β). De las 24 combinaciones posibles con una forma nueva, solo siete cumplen a la vez la distancia ≥ 2 con todas las marcas vigentes y un β distinto a distancia 2 sin tocar los β actuales. Se reservan, sin sufijo asignado:
+**Banda ampliada (v3.88).** Se añaden dos formas a las cuatro de la banda: **arco** (5, un semicírculo abierto en forma de copa) y **rombo** (6). La regla de comprobación depende de las formas del código: si ningún dígito es 5 o 6, b₃ = (b₁ + b₂) mod 5, como hasta ahora; si algún dígito es 5 o 6, b₃ = (b₁ + b₂) mod 7. Así **las 24 marcas actuales no cambian** (ni su código ni su β). De las 24 combinaciones posibles con una forma nueva, solo siete cumplen a la vez la distancia ≥ 2 con todas las marcas vigentes y un β distinto a distancia 2 sin tocar los β actuales. Se reservan, sin sufijo asignado:
 
 | Reserva | Código | β |
 |---|---|---|
@@ -874,7 +882,7 @@ Las variantes alomórficas (-av/-kav, -on/-orn, -val/-vel, -ak/-akh, -nak/-nek) 
 
 - Capacidad total: 24 + 7 = **31 marcas**. Para pasar de ahí habría que recalcular las marcas actuales.
 - El validador (*kravkhel_banda_validar.py*) acepta las dos reglas y comprueba distancia, β y alteraciones de una celda con siete estados: 24 marcas, sin errores; 31 marcas con las reservas, sin errores.
-- **Cambio de forma:** la forma 5 era un anillo cerrado y a tamaño pequeño se confundía con el rombo. Pasa a ser un **arco abierto**, que ya no es una figura cerrada. Queda el riesgo de que el rombo (6) se parezca al cuadrado (4), que se distinguen solo por el giro. No hay todavía medición con lectores.
+- **Cambio de forma (v3.89):** la forma 5 era un anillo cerrado y a tamaño pequeño se confundía con el rombo (observación del autor). Pasa a ser un **arco abierto**, que ya no es una figura cerrada. Queda el riesgo de que el rombo (6) se parezca al cuadrado (4), que se distinguen solo por el giro. No hay todavía medición con lectores.
 - Una marca reservada no se asigna hasta que un sufijo la pida; entonces se anota en la tabla y deja de ser reserva. Lámina: *banda_ampliada.png*.
 
 **Ejemplo.** *thakav* (guerrero): raíz *thak* 121003 (NW′ = 1·1 + 2·2 + 3·1 + 6·3 = 26; 26 mod 7 = 5), con -av (β = 2); sustantivo agente, NE vacío (presente), SW agente = 1, SE vacío: Glifo = (26 + 4·1 + 5·2) mod 7 = 40 mod 7 = **5**. Si se pierde la banda, el lector calcula (26 + 4) mod 7 = 2 y ve que no coincide con el 5 del anillo.
@@ -913,7 +921,7 @@ Hay siete glifos posibles (0–6). Sin marca de derivación ni modal, β = 0 y M
 
 **Diseño gráfico de los siete glifos.** Los glifos ocupan la celda del núcleo (C), independiente de los cuatro cuadrantes, de modo que no alteran la lectura de ningún otro. El valor se lee **contando**, no por siete formas arbitrarias: un **sello sólido** con de 0 a 6 **puntos en cara de dado** (ver «Escritura por estampado»).
 
-- **Posiciones fijas.** Los puntos forman la **cara de un dado** dentro de un aro: 1 centro; 2 y 3 en diagonal; 4 en las cuatro esquinas; 5 esquinas más centro; 6 en dos columnas de tres. Sustituye al llenado horario anterior: la posición permite distinguir 5 de 6 de un vistazo y el patrón se reconoce sin contar.
+- **Posiciones fijas (v3.58).** Los puntos forman la **cara de un dado** dentro de un aro: 1 centro; 2 y 3 en diagonal; 4 en las cuatro esquinas; 5 esquinas más centro; 6 en dos columnas de tres. Sustituye al llenado horario de v3.57: la posición permite distinguir 5 de 6 de un vistazo y el patrón se reconoce sin contar.
 - **Valor 0.** Aro sin puntos, sobre el sello sólido. No es una celda vacía: la celda vacía sigue significando «sin checksum» (documento no verificado).
 - **Valor 6.** Dos columnas de tres puntos.
 - **Sello.** Un disco sólido de tinta roja, con el aro y los puntos en el color del papel (reservado). El sello es el único elemento en rojo del bloque, junto con la ligadura de cadena.
@@ -932,25 +940,43 @@ La ausencia del checksum no invalida el contenido pero señala que el documento 
 
 **Ampliación de esta sección.** La clasificación ideográfico-funcional de los componentes del sistema cuadrantal se desarrolla en §18.6.
 
-### Cierres de la escritura
+### Auditoría del plan de logogramas (v3.61)
 
-Reglas de composición y sufijación cerradas:
+Cierre del plan de logogramas con las comprobaciones siguientes, todas pasadas:
 
-- **Compuestos con raíz truncada:** *emkthrav* (*emk* + *thravek*) y *threldrav* (*threl* + *dravik*) usan el glifo de la raíz completa de la que toman el tema; no se crean glifos de tema.
-- **Alomorfos de banda:** *-kav* usa la marca de *-av* y *-on* la de *-orn*.
+| Comprobación | Resultado |
+|---|---|
+| Validador de glifos de raíz (*kravkhel_glifos_validar.py*): distancia ≥ 2, ≥ 3 en pares de riesgo y a un segmento, distancia efectiva, reservadas | 107 glifos, sin errores |
+| Validador de banda (*kravkhel_banda_validar.py*): b₃, distancia ≥ 2, β distinto a distancia 2, cambios de una celda | 24 marcas, sin errores |
+| Sello (*kravkhel_sello.py --verificar*): detección de todo cambio de un solo campo | 0 fallos |
+| Tabla de sellos numéricos (20 combinaciones) y ejemplos de §9 recalculados | coinciden |
+| Cobertura del léxico: las 127 entradas léxicas de la gramática se escriben (raíz con glifo, o raíz + marca de banda) | 100 % tras los cierres de abajo |
+| Cinco textos de ejemplo escritos en glifos | 282 bloques, sin palabras sin resolver |
+| Cifras y descripciones obsoletas (104/106 glifos, llenado horario, ligadura alta/baja) | corregidas o marcadas como historia |
+
+**Cierres de esta auditoría**
+- **Compuestos con raíz truncada:** *emkthrav* (*emk* + *thravek*) y *threldrav* (*threl* + *dravik*) usan el glifo de la raíz completa de la que toman el tema; no se crean glifos de tema. Misma regla para los compuestos con elisión (*vruthar*, §9, v3.59).
+- **Alomorfos de banda:** *-kav* usa la marca de *-av* y *-on* la de *-orn* (ya constaba en la tabla de la banda).
 - **Doble sufijo sin guion** (*krunethval, thakethrel*): raíz con la primera marca y bloque de sufijo para la segunda.
 - ***emkkrunath*:** *emk* + *krun* con la cúpula de *-ath* en SW del último bloque.
 
-**Límites del sistema.** La banda de 24 marcas está llena; la banda ampliada reserva siete códigos y pasar de 31 obligaría a recalcular las marcas actuales. El registro de nombres opacos está lleno, de modo que los nombres nuevos se escriben con el silabario fonético (§36). La regla de tamaño de esta sección es una cifra de agudeza visual pendiente de confirmar con más lectores, y la puntuación dibujada aún no se ha probado con lectores.
+**Límites declarados**
+- La banda de 24 marcas está llena; la banda ampliada (v3.88) reserva siete códigos más, y pasar de 31 exigiría recalcular las marcas actuales.
+- Los nombres propios opacos usan el registro de la familia 05 (ver «Registro de nombres asignados»), que está lleno con 38 nombres (v3.92); el silabario fonético de pronunciables nuevos queda como subsistema futuro.
+- La regla de tamaño (*B* ≥ *d*/27) es una cifra de agudeza visual; la cifra de pantalla tiene una medición con un solo lector (v3.70) y falta confirmarla con más.
+- *-kel* tras sustantivo asume rol de agente salvo marca expresa.
+- Puntuación: cinco marcas definidas en v3.69 (ver «Puntuación dibujada»); falta probarlas con lectores.
 
-### Registro de nombres asignados
+**Entregable congelado (v3.61):** gramática, tabla de 107 glifos (*glifos_todos.txt*), tabla de banda (*banda_derivacion.txt*), validadores, escribano, módulos de dibujo en piel estampa y las láminas.
+
+### Registro de nombres asignados (v3.62)
 
 Los nombres propios que no descomponen en raíces + banda (apellidos arcaicos, topónimos opacos, nombres fonéticos) se escriben con un **glifo asignado** de la familia 05, en un bloque normal cuyo NW es ese glifo. Los nombres transparentes siguen escribiéndose con raíz + banda.
 
 **Reglas**
 - Código: `05 r3 r4 r5 r6`, con r3, r4, r5 en 0–5 y **r6 = (r3 + r4 + r5) mod 6** (paridad). Se excluye el todo-ceros.
 - Distancia: Hamming ≥ 2 entre nombres (la paridad la garantiza) y distancia efectiva ≥ 2 frente a **todos** los nombres y **todos** los glifos de raíz, de modo que un nombre nunca se lee como una raíz.
-- Capacidad: 6³ = 216 códigos teóricos, pero la distancia efectiva frente a las raíces deja 174 utilizables y la distancia entre nombres lo reduce más: **con 38 nombres el registro está lleno** (ningún código libre compatible). Los nombres nuevos se escriben con el silabario fonético (§36), que tiene 680 bloques. Si hiciera falta ampliar el registro, se reserva la familia 50 con la misma regla.
+- Capacidad: 6³ = 216 códigos teóricos, pero la distancia efectiva frente a las raíces deja 174 utilizables y la distancia entre nombres lo reduce más: **con 38 nombres el registro está lleno** (v3.92; ningún código libre compatible). Los nombres nuevos se escriben con el silabario fonético (§36), que tiene 680 bloques. Si hiciera falta ampliar el registro, se reserva la familia 50 con la misma regla.
 - El sello se calcula como en cualquier bloque (NW′ = Σ i·rᵢ). Los nombres llevan el arco rojo sobre el bloque, como los transparentes.
 - Cada entrada del registro lleva: nombre, glifo, tipo (común fonético, dinástico, glosónimo opaco) y, cuando exista, casa y fecha de alta. El Archivo asigna; no se reasignan códigos.
 - Los apellidos dinásticos pueden llevar un sello de casa (§43.5); un silabario fonético para nombres nuevos o extranjeros queda como subsistema futuro.
@@ -959,36 +985,21 @@ Los nombres propios que no descomponen en raíces + banda (apellidos arcaicos, t
 
 | Nombre | Glifo | Tipo |
 |---|---|---|
-| *Skoveth* | 052141 | común fonético
- |
-| *Threnok* | 052253 | común fonético
- |
-| *Vrelosk* | 051001 | común fonético
- |
-| *Karnel* | 051225 | común fonético
- |
-| *Dravosk* | 054301 | común fonético
- |
-| *Mirthek* | 053115 | común fonético
- |
-| *Solkav* | 053423 | común fonético
- |
-| *Renthal* | 051410 | común fonético
- |
-| *Kelis* | 051113 | común fonético
- |
-| *Ostrev* | 053041 | común fonético
- |
-| *Malkorn* | 052321 | común fonético
- |
-| *Silrath* | 052343 | común fonético
- |
-| *Vrelkin* | 052152 | común fonético
- |
-| *Kelvosk* | 052035 | común fonético
- |
-| *Marnek* | 054440 | común fonético
- |
+| *Skoveth* | 052141 | común fonético |
+| *Threnok* | 052253 | común fonético |
+| *Vrelosk* | 051001 | común fonético |
+| *Karnel* | 051225 | común fonético |
+| *Dravosk* | 054301 | común fonético |
+| *Mirthek* | 053115 | común fonético |
+| *Solkav* | 053423 | común fonético |
+| *Renthal* | 051410 | común fonético |
+| *Kelis* | 051113 | común fonético |
+| *Ostrev* | 053041 | común fonético |
+| *Malkorn* | 052321 | común fonético |
+| *Silrath* | 052343 | común fonético |
+| *Vrelkin* | 052152 | común fonético |
+| *Kelvosk* | 052035 | común fonético |
+| *Marnek* | 054440 | común fonético |
 | *Soltrek* | 055515 | común fonético |
 | *Kranvel* | 053104 | común fonético |
 | *Ithresk* | 053221 | común fonético |
@@ -1013,13 +1024,13 @@ Los nombres propios que no descomponen en raíces + banda (apellidos arcaicos, t
 | *Karvon* | 051151 | común fonético |
 | *Vrelik* | 051203 | común fonético |
 
-**Corrección.** Cinco códigos añadidos a mano en versiones anteriores incumplían las reglas del registro: *Mervakh*, *Vruthon*, *Kravenor*, *Dravaskor* y *Kalthen*. Los cuatro primeros no cumplían la paridad y *Vruthon* chocaba con *Solkav* y con una raíz. Se reasignaron con el procedimiento del registro (*nombres_asignar.py*); es una corrección, no una reasignación de nombres válidos. Los textos 7 a 15 y las láminas se redibujaron.
+**Corrección (v3.92).** Cinco códigos añadidos a mano en versiones anteriores incumplían las reglas del registro: *Mervakh* y *Vruthon* (v3.77) y *Kravenor*, *Dravaskor* y *Kalthen* (v3.84 y v3.85). Los cuatro primeros no cumplían la paridad y *Vruthon* chocaba con *Solkav* y con una raíz. Se reasignaron con el procedimiento del registro (*nombres_asignar.py*); es una corrección, no una reasignación de nombres válidos. Los textos 7 a 15 y las láminas se redibujaron.
 
 Láminas y herramienta: `atlas_nombres.png`, `kravkhel_nombres.py` (asigna y valida), `nombres_registro.txt`.
 
-### Puntuación dibujada
+### Puntuación dibujada (v3.69)
 
-Antes, las fronteras de frase eran el hueco de palabra y el cambio de línea. Con textos largos eso no basta: no distingue una pregunta de una afirmación, ni dónde acaba una cita. Se añaden **cinco marcas** en tinta negra.
+Hasta v3.68 las fronteras de frase eran el hueco de palabra y el cambio de línea. Con textos largos eso no basta: no distingue una pregunta de una afirmación, ni dónde acaba una cita. Se añaden **cinco marcas** en tinta negra.
 
 | Marca | Forma | Romanizada | Uso |
 |---|---|---|---|
@@ -1032,24 +1043,24 @@ Antes, las fronteras de frase eran el hueco de palabra y el cambio de línea. Co
 **Reglas de dibujo**
 - **Celda propia.** Cada marca ocupa una celda estrecha, de unos 0,46 del ancho de un bloque, entre el último bloque de una frase y el primero de la siguiente. No lleva sello, no entra en ningún cálculo y no se une con ligaduras: la ligadura de palabra y la de cadena no cruzan una marca.
 - **Altura.** Las cinco barras miden el 84 % de la altura del bloque y se centran en ella: todas son de la misma familia de trazo. Lo que las distingue es el adorno del centro: dos remates cortos (pausa), anillo (pregunta), un punto a cada lado (enunciado). Las dos sin adorno central se separan por el grosor y el número de barras (fin de frase: dos gruesas) y por los rombos de los extremos (fin de documento). La pausa lleva los remates cerca del centro, no en los extremos, para no confundirse con el fin de documento.
-- **Simétricas bajo giro de 180°.** Las cinco marcas son idénticas a sí mismas al girarlas, así que un documento boca abajo no se confunde con otro significado, igual que las ligaduras.
+- **Simétricas bajo giro de 180°.** Las cinco marcas son idénticas a sí mismas al girarlas, así que un documento boca abajo no se confunde con otro significado, igual que las ligaduras (v3.58).
 - **Distinción.** No se parecen a nada del sistema: los sellos son discos rojos con puntos; las marcas de banda caben bajo un bloque y son pequeñas; las ligaduras son barras horizontales. Las marcas son siempre verticales, negras y de altura completa.
 - **Dos tintas.** Se sigue estampando con negro y rojo: las marcas van en negro, porque el rojo queda reservado al sello, la ligadura de cadena y el arco de los nombres.
 - **Caja de sellos.** Cinco estampas más: el juego se compone ahora de 111 raíces, 5 magnitudes, los infijos de tiempo y modo, los de aspecto, los de rol y multiplicador, 24 marcas de banda, 7 sellos de control y 5 marcas de puntuación.
 
 **Uso en el texto.** La romanización conserva sus signos (. , ; : ?) y cada uno pasa a su marca. Cada texto cierra con la marca de fin de documento. Las rayas de diálogo no tienen marca; la firma de la carta (texto 4) queda separada por el fin de frase que cierra *vath*. Una marca nunca abre una fila: si la frase llena la fila, la marca queda al final de ella.
 
-**Lámina de prueba:** *puntuacion_marcas.png*, con las cinco marcas y su giro de 180°; *texto2.png* a *texto6.png*, los cinco textos ya con puntuación (23, 17, 15, 15 y 22 marcas), e *informe.png* (14 marcas; 62 bloques). La puntuación del informe se asignó a partir de la estructura de oraciones y cláusulas, porque el original romanizado no se conservó con signos. Herramientas: *kravkhel_puntua.py*, *textos_punt_render.py* y *kravkhel_informe_punt.py*.
+**Lámina de prueba:** *puntuacion_marcas.png*, con las cinco marcas y su giro de 180°; *texto2.png* a *texto6.png*, los cinco textos ya con puntuación (23, 17, 15, 15 y 22 marcas), e *informe.png* (14 marcas; 62 bloques). La puntuación del informe la asigné yo a partir de la estructura de oraciones y cláusulas, porque el original romanizado no se conservó con signos. Herramientas: *kravkhel_puntua.py*, *textos_punt_render.py* y *kravkhel_informe_punt.py*.
 
-### Tamaño de lectura
+### Tamaño de lectura (v3.60)
 
-Las primeras láminas medían 120 a 144 px de bloque y, a tamaño normal de pantalla, había que ampliarlas tres veces para leer el estampado con claridad (y de cuatro a cinco veces para la romanización de 13 px). Se fijan estas medidas.
+Las láminas hasta v3.59 medían 120 a 144 px de bloque y, a tamaño normal de pantalla, había que ampliarlas tres veces para leer el estampado con claridad (y de cuatro a cinco veces para la romanización de 13 px). Se fijan estas medidas.
 
 **Medida de referencia: el lado del bloque, *B*.**
 
 | Uso | Tamaño mínimo de *B* |
 |---|---|
-| Pantalla, lectura normal | **≥ 17 mm físicos** (≈ 100 px a 142 ppi; límite medido: 95 px = 17 mm; los 180 px anteriores eran conservadores) |
+| Pantalla, lectura normal | **≥ 17 mm físicos** (≈ 100 px a 142 ppi; límite medido: 95 px = 17 mm; el 180 px de v3.60 era conservador) |
 | Impreso o estampado, a 40 cm | **15 mm** (recomendado 20 mm en documentos formales) |
 | Cualquier distancia *d* | ***B* ≥ *d* / 27** (puertas, muros, carteles: a 2 m, 75 mm; a 5 m, 185 mm) |
 | Romanización bajo el glifo | **mínimo medido 2,3 mm** de cuerpo en pantalla (legible, sin acercarse; menos cómodo que 12 pt); **recomendado 2,8 mm** (≈ *B*/6); en impreso, 12 pt |
@@ -1058,8 +1069,9 @@ Las primeras láminas medían 120 a 144 px de bloque y, a tamaño normal de pant
 
 **Ajustes de dibujo aplicados con esta regla** (el rasgo pequeño, no el bloque): celdas de la banda de 24 a 30 unidades de un bloque de 192; contorno de sus formas ×1,5; líneas de relleno de aspecto de 2 a 2,6; puntos del sello algo mayores.
 
+**Primera medición con un lector (v3.70).** Con las láminas de v3.69 (*B* = 180 px) vistas al 50 % en un panel lateral, es decir *B* ≈ 95 px y la romanización a unos 8 pt, el lector (el autor) vio los logogramas **sin pérdida de detalle**, pero dijo que **no habría lectura cómoda** con un tamaño menor. Se toma ese punto como el límite inferior medido: unos **95 px**. La pantalla del lector mide 344 × 194 mm con 1920 × 1080 px (5,58 px/mm, unos 142 ppi), así que 95 px son **17 mm**. Eso cae dentro de la cifra impresa de 15 mm (20 mm en formales), y la cifra de pantalla de v3.60 (180 px, unos 32 mm) estaba sobreestimada. A una distancia de lectura de portátil de unos 55 cm, 17 mm equivale a *B* ≈ *d* / 32: algo más holgado que el *d* / 27 de la regla general, que se mantiene como margen. **La romanización no pasó la prueba:** a ese mismo tamaño (cuerpo de unos 8 px, 1,4 mm en esa pantalla) al lector le resultó difícil de leer: tuvo que acercarse y forzar la vista. La cifra de romanización se fija entonces en el doble, 2,8 mm, y las láminas desde v3.71 dibujan la romanización a *B*/6 (antes *B*/11) y la transcripción de cada línea a *B*/7. **Segunda medición (v3.72).** Las láminas de v3.71 pegadas a ancho de página en un procesador de texto dejaron los bloques en unos 15 mm físicos y la romanización en unos 2,3 mm (9,7 pt en unidades de página, junto a un texto de 12 pt). El lector dijo que se lee, que no es tan cómodo como el texto de 12 pt, pero que no necesita acercarse. Por eso 2,3 mm queda como mínimo medido y 2,8 mm como cifra recomendada. Alcance de la medición: un lector, una pantalla, un tamaño. El lector declara miopía y astigmatismo, así que la cifra es orientativa; falta contrastarla con más lectores. Las marcas de puntuación no se probaron por separado.
 
-### Formato de página
+### Formato de página (v3.73)
 
 Cifras para maquetar documentos del Archivo en página impresa o de procesador de texto. Parten de la geometría de las láminas (paso entre bloques = 1,14 *B*; altura de fila con romanización y transcripción = 2,11 *B*) y de la regla de tamaño.
 
@@ -1089,19 +1101,25 @@ Cifras para maquetar documentos del Archivo en página impresa o de procesador d
 
 **Estado del código.** Las láminas de los textos 2 a 6 (*kravkhel_puntua.py*, función de maquetación) ya aplican las reglas 2, 3 y 4 con 8 bloques por fila. Las demás son criterios de página que aún no están automatizados.
 
-### Decisiones de transcripción
+### Pruebas con los otros cuatro textos de ejemplo (v3.59)
 
-- **Prefijo polar *sil-*:** tiene glifo propio (*sil* 455000, familia s-) y se escribe como *ek-*: bloque antepuesto al verbo y ligadura de cadena.
-- **Compuestos con elisión:** *vruthar* es *vruth + thar* con la *h* compartida; se segmenta por etimología (§23.3) y se escribe como dos bloques con ligadura de palabra. La regla vale para cualquier compuesto con letra compartida y se declara en el léxico.
-- ***emketh* = *emk* + *-eth*:** la segmentación prefiere la raíz más larga.
-- **Orden de infijos:** el tiempo va en el verbo y después de él: *nrak tek-nna*, no *nrak-nna-tek*.
-- **Nombres opacos:** *Varkhan* (050341) y *Dravan* (055010) no se descomponen; llevan nombre asignado del registro.
-- ***-kel* tras sustantivo:** asume rol de agente (Γ) salvo marca expresa; si el actante relativizado es paciente, se marca (L).
-- **Sufijos dobles:** el segundo sufijo exige bloque propio; el coste medido en los textos es bajo y se mantiene el bloque de sufijo, sin ampliar la banda.
+Los textos 2 a 5 (transmisión de campo, mandato, carta, Threleth) se pasaron a bloques con *kravkhel_escribano.py*, un transcriptor automático que aplica las reglas de este apartado y avisa de lo que no sabe escribir (láminas *texto2* a *texto5*, con su tabla de bloques y sellos). Suman 220 bloques (53, 62, 63 y 42) y dejaron cuatro hallazgos y tres decisiones de transcripción:
+
+**Hallazgos**
+1. **Prefijo polar *sil-* sin glifo.** Se añade *sil* 455000 (familia s-, 45); se escribe como *ek-*: bloque antes del verbo, ligadura de cadena.
+2. **Compuestos con elisión.** *vruthar* es *vruth + thar* con la *h* compartida: no se segmenta por forma sino por su etimología (§23.3), y se escribe como dos bloques con ligadura de palabra. Misma regla para cualquier compuesto con letra compartida: se declara en el léxico.
+3. ***emketh* = *emk* + *eth*** (raíz *emk* y banda *-eth*), no *em* + *keth*: la segmentación prefiere la raíz más larga.
+4. **Orden de infijos en *nrak-nna-tek*** (texto 3): el tiempo va entre el sustantivo y *tek*, a diferencia de *ek-tek-nna* (texto 5). **Resuelto (v3.60):** forma regular *nrak tek-nna*: el tiempo, como todo infijo, va en el verbo y después de él. El texto de ejemplo se corrige.
+
+**Decisiones de transcripción**
+- *Varkhan* y *Dravan* no descomponen en raíces + banda: reciben nombre asignado del registro (*Varkhan* 050341, *Dravan* 055010).
+- *-kel* tras sustantivo lleva Γ por defecto; si el actante relativizado es paciente, hay que marcarlo (L).
+- **Sufijos dobles:** en los cinco textos y el informe, el segundo sufijo exigió bloque propio en 9 de 282 bloques (3 %): el coste es bajo y se mantiene el bloque de sufijo, sin ampliar la banda.
+- Los signos de puntuación no se dibujaron en los textos de esta prueba (v3.57–v3.68). Desde v3.69 existen cinco marcas (ver «Puntuación dibujada») y los textos 2 a 6 y el informe en glifos se reescribieron con ellas.
 
 ### Escritura por estampado
 
-Los glifos se escriben **estampando**, no dibujando. El sistema ya se compone de piezas finitas y fijas, y eso es lo que pide una caja de sellos:
+Los glifos se escriben **estampando**, no dibujando (v3.58). El sistema ya se compone de piezas finitas y fijas, y eso es lo que pide una caja de sellos:
 
 | Pieza | Cuántas |
 |---|---|
@@ -1129,7 +1147,7 @@ Todo esto es apariencia: la geometría (ranuras, códigos, distancias, sellos) n
 
 ### Cadena verbal escrita
 
-La cadena verbal de §5 y §12.8 (*[Raíz] + [Tiempo] + [Modal] + [Aspecto] + [Evidencial] + [Clíticos Ag/Pat]*, más el prefijo *ek-*) se escribe como una **cadena de bloques unidos por la ligadura de cadena**: una barra roja que **une los sellos** de dos bloques consecutivos por la línea media, distinta de la ligadura de palabra, que va en el borde inferior. Como la de cadena pasa por el centro y la de palabra por el borde, ninguna de las dos depende de qué lado sea «arriba»: un texto leído al revés sigue distinguiendo cadena de palabra. (La de cadena era antes la «ligadura alta», en el borde superior; este texto la llama ahora de cadena, y a la baja, de palabra.) La cadena sigue el orden hablado.
+La cadena verbal de §5 y §12.8 (*[Raíz] + [Tiempo] + [Modal] + [Aspecto] + [Evidencial] + [Clíticos Ag/Pat]*, más el prefijo *ek-*) se escribe como una **cadena de bloques unidos por la ligadura de cadena**: una barra roja que **une los sellos** de dos bloques consecutivos por la línea media, distinta de la ligadura de palabra, que va en el borde inferior. Como la de cadena pasa por el centro y la de palabra por el borde, ninguna de las dos depende de qué lado sea «arriba»: un texto leído al revés sigue distinguiendo cadena de palabra. (En v3.57 y anteriores la de cadena era la «ligadura alta», en el borde superior; este texto la llama ahora de cadena, y a la baja, de palabra.) La cadena sigue el orden hablado.
 
 | Elemento | Dónde se escribe |
 |---|---|
@@ -1200,27 +1218,101 @@ El informe de auditoría del registro formal (texto 1 de los textos de ejemplo) 
 
 **4. Relativizador -kel.** Bloque de *kel* (250320) ligado con la ligadura de palabra y con el **rol del actante relativizado en SW** (Γ en *thakav-kel*, «los que comieron»).
 
-**5. Nombres.** Transparentes (*Threlvar, Vrekis, Skornthak, Krunev*): raíz + banda bajo un arco. *Krunev* = *krun* + marca *-ev* (342, β = 6), añadida; ya no usa glifo de nombre asignado. *-ath* sobre nombre es la cúpula en SW del último bloque.
+**5. Nombres.** Transparentes (*Threlvar, Vrekis, Skornthak, Krunev*): raíz + banda bajo un arco. *Krunev* = *krun* + marca *-ev* (342, β = 6), añadida en v3.57; ya no usa glifo de nombre asignado. *-ath* sobre nombre es la cúpula en SW del último bloque.
 
 **6. Cadenas.** *ek-thol, mer-tron, ek-tek-nna* son cadenas con ligadura de cadena; *nrathnath, skathvel* compuestos con ligadura de palabra.
 
-**7. Texto.** *vros-an* del original pasa a *vros-om* (§21.3). Los signos de puntuación no se dibujaban en esta versión; ver «Puntuación dibujada».
+**7. Texto.** *vros-an* del original pasa a *vros-om* (§21.3). Los signos de puntuación no se dibujaban en esta versión; ver «Puntuación dibujada» (v3.69).
 
 **Pendiente:** la banda ampliada tiene siete códigos reservados (§9, banda ampliada); pasar de 31 marcas exigiría recalcular.
 
 ## 10. Registro de conflictos resueltos
 
-El Archivo no borra las formas que enmienda: las sustituye y deja constancia del conflicto y de la resolución. El registro completo de esas enmiendas —69 entradas acumuladas— se conserva en [`cambios/DECISIONES.md`](cambios/DECISIONES.md).
-
-**Regla normativa:** la forma vigente es siempre la resuelta. Las correcciones tienen efecto retroactivo sobre este documento; las entradas del registro solo explican el cambio y no autorizan a usar las formas sustituidas.
+| Conflicto | Resolución |
+|---|---|
+| thol como interrogativo y cuantificador | thol conserva "todos". Nuevas raíces: skrath (dónde), nrath (cuándo) |
+| vr numérico vs. -vr clítico 3pl | vr = cinco renombrado a vrek |
+| -ath posesión vs. -ath capacidad modal | capacidad modal pasa a -oth |
+| Pronombre 2sg ek vs. negador ek- | pronombre 2sg pasa a et |
+| -ak sufijo de clase vs. -ak posposición de origen | posposición de origen pasa a -sk |
+| adverbio "ahora" nath vs. adjetivo nath | adverbio "ahora" pasa a vran |
+| deíctico "aquel" nath vs. adjetivo nath | deíctico "aquel" pasa a veln |
+| conjunción "y" ak vs. sufijo -ak | conjunción "y" pasa a as |
+| disyunción "o" vel vs. interjección vel! | disyunción pasa a ul |
+| adverbio "rápidamente" krun vs. verbo krun | eliminado, se usa skok en función adverbial |
+| posposición -an vs. terminaciones de sustantivos | guión obligatorio en transliteración: Dravan-an |
+| sufijo topónimo -gol (fonética débil) | reemplazado por -thak, anclado en raíz militar thak |
+| -ir comparativo vs. -ir posposición espacial (§12.2) | -ir queda exclusivamente espacial; el comparativo recibe forma propia -tev |
+| thakethral vs. forma normativa | corregido a thakethrel — sufijo -rel de proceso continuo, no -ral sin definición en el sistema |
+| danathornek (auditoría) vs. forma normativa | reemplazado por nathrek — dana- eliminado por fonética demasiado suave |
+| cópula es vs. homofonía con español | reemplazado por tek — [t̪ek̚], forma fosilizada de emk en uso existencial arcaico; sin homofonía problemática |
+| -thak como topónimo militar (§4) vs. modificador cromático de desaturación (§19.4) vs. sufijo de lugar de consumo (§21.7) | modificador cromático pasa a -thelk; lugar de consumo pasa a -orv; -thak queda exclusivo para topónimo militar |
+| -ur posposición causal (§7) vs. sufijo de línea sucesoria secundaria (§20.2) | línea sucesoria secundaria pasa a -esk |
+| dreth-il (línea sucesoria primaria, §20.2) vs. il = numeral "1" (§8) | línea sucesoria primaria pasa a -ov: dreth-ov |
+| em- listado como grupo de ataque válido en raíz simple (§17.8) vs. restricción de §17.5 (nasal+consonante solo en compuestos, no en raíces simples) | em- declarado excepción lexicalizada y cerrada — ver nota en §17.5 |
+| krev = "Aquí" (Adverbios, §7) vs. krev = "Ese, próximo al oyente" (Deícticos, §7) | entrada de Adverbios eliminada; krev queda exclusivamente deíctico; "aquí" se deriva de thev-an (§24.2) |
+| -nel como sufijo de topónimo "instalación funcional" (§4) vs. nominalizador de proceso/cualidad (§18.5, uso extensivo en §20–§23) | -nel queda exclusivo como nominalizador; la función de topónimo pasa a -orv |
+| §13.1 escribía el tópico temporal como [-tha-] suelto y con -tha- repetido en el verbo vs. §16.1 (tek + infijo temporal como encabezado) | ejemplo de §13.1 reescrito conforme a §16.1: tek-tha. y verbo sin infijo de tiempo |
+| vibrante en grupos de ataque: §17.7 daba la r de Krunav como [r] múltiple, mientras skruneth y threlnak llevaban [ɾ]; §17.3 solo preveía [r] inicial o doble | tras consonante en grupo de ataque la r es siempre simple [ɾ]; §17.3 y §17.7 actualizados |
+| threlnel = "proceso de documentación" (§15.2) vs. threlnel = "lealtad" (§23.3) | threlnel queda lexicalizado como "lealtad"; el proceso de documentación se expresa con el verbo threl |
+| coda de una sola consonante (§17.4) vs. vocabulario con -orn, -sk, -lk, -lv, -mk (thakorn, vrusk, thelk, nelv, emk) y -ks en los cierres preferidos de §2 | la coda admite hasta dos consonantes con sonoridad descendente (líquida > nasal > fricativa > oclusiva), nunca tres; §2 cambia -ks por -sk; transcripción de §17.7 alineada con §17.2–17.3 |
+| mek = "algunos" (§7) vs. mek = confirmar / funcionar / operativo (§15.1, §15.6, §18.1) | mek queda exclusivo con el sentido confirmar/operativo; "algunos" pasa a muth |
+| ek-mek = alarma de degradación sin clasificar (§18.2) vs. ek-mek = "muerte confirmada" (§22.7) | ek-mek queda como no operativo sin clasificar; la muerte se dice thar o thar-orn |
+| krath-vorn = "brecha" (§12) vs. nrak = "brecha" (§15.1) | krath-vorn eliminado; ejemplos de §12 reescritos con nrak |
+| multiplicador máximo por magnitud sin declarar (5 × 25 podía escribirse vrek-a-skun o e-thuv) y "marcadores de cierre numérico" sin definir (§14.6) | multiplicador de 1 a 4 por magnitud, con acarreo a la magnitud superior; el eco de confirmación se separa de la cifra con vath |
+| colisiones del registro operacional: kron/krun, skel/skev, vrel/vrek, krel/krev, stev/thev, skrom/skrun, vrak/vrek, kreth/krath/keth | kron→tron, skel→skok, vrel→drol, krel→tral, stev→trern, skrom→skrask, vrak→vralv (vraknel→vralvnel); kreth eliminado: el cuarto se dice con la forma general il skir kr |
+| sin regla para consonantes en contacto en compuestos (176 uniones consonante + consonante; 24 de ellas n+n; *thakorn-skrel* con cinco consonantes seguidas) | regla de §17.5 en cuatro puntos: geminada conservada (mantiene tharn-nel frente a thar-nel), sin asimilación ni epéntesis, tope de cuatro consonantes con reducción de coda ante *skr-* solo en la pronunciación, oclusiva final no explosiva |
+| numerales 2, 3 y 4 (dr, thr, kr) sin vocal y a un segmento entre sí; thuv a un segmento de thev, skun de skrun, draneth de kraneth y dran; drath/thrath a un segmento entre sí y de krath, nrath, dran | dr→dok, thr→lask, kr→sern; skun→skolv, thuv→thurk, draneth→dralesk; il y vrek se conservan; fracciones nombradas eliminadas (forma general *[num] skir [den]*) |
+| greth / dran / mek glosados como adjetivos en §7 y como clasificadores de estado en §18.1 sin remisión mutua; skorn con dos fichas casi idénticas (§15.1 y §15.3) | cruce explícito en §7 y §18.1 (misma raíz, lectura de estado como extensión institucional); skorn queda en una ficha única en §15.1 con sus dos lecturas y §15.3 remite a ella |
+| emk con dos fichas casi idénticas (§15.1 y §15.3); threvorn = "duración" colgada de threv = "acuífero", dos conceptos distintos con una forma casi igual (y threvorn en dos dominios) | emk queda en ficha única en §15.1 con §15.3 como remisión; threvorn eliminada: la duración ya la cubre nrath (§15.5) y threv queda solo como acuífero. Se descartaron nrathorn (a un segmento de nathorn) y nrathnel (a un segmento de nrath-vel) |
+| greth (crítico, tercer término de la escala mek/dran/greth) a un segmento de vreth y dreth | greth→groth (a dos segmentos de vreth, dreth, krath y nrath); se descartó grorn por pronunciación. Los pares vrek/vreth y vreth/dreth se resolvieron después con vreth→vruth (fila siguiente en esta tabla) |
+| vreth (resistir; negro) a un segmento de vrek y dreth | vreth→vruth (a dos segmentos de vrek, dreth y vrusk), con sus derivados y topónimos (vrethon→vruthon, Vrethon→Vruthon…). Se reservan vrolk y vrulk (mutuamente excluyentes, a un segmento entre sí) y grorn |
+| prefijo em- (fractura) homófono del pronombre em (1sg) y del clítico -em; excepción lexicalizada a la sonoridad de ataque; "em krunath" (yo, heredero) frente a "emkrunath" (desheredado) indistinguibles con cópula cero | prefijo eliminado: la fractura se forma con la raíz emk como primer elemento (emketh, emkdreth, emkdravun, emkthrav, emkkrunath, emketh-dran); desaparece la excepción de §17.5; la geminada de emkkrunath mantiene la distinción oral. El par em / emk, a un segmento, quedó declarado como par tolerado en §17.9 |
+| checksum de §9: suma simple en módulo 6 sin valores para los diacríticos de SW; no detecta trazos movidos o intercambiados entre cuadrantes (100 % sin detectar en simulación); redacción contradictoria («por instancia» y «tipos presentes») | suma ponderada por cuadrante (NW×1, NE×2, SE×3, SW×4) en módulo 7, siete glifos (0–6); valores definidos para rol (1–4) y aspecto (1–2); redacción unificada con ejemplo resuelto |
+| skethav glosado «explorador» (§3) y «tallador» (§15.4); velnel como «desplazamiento» y como «red de acueductos»; threvnak como «captación de acuífero» (§15.3) y como «cantimplora» (§21) | §3 usa skokav (explorador) y deja skethav como tallador; el flujo de agua pasa a velnak y velnel queda solo como desplazamiento; la cantimplora es threv-val keth y threvnak queda como captación; además, regla de omisión del pronombre en registro operacional (§5) |
+| vrusk (Sur) a un segmento de drusk (color) y grusk; grusk a un segmento de vrusk y drusk; threk (brazo) a un segmento de threl (registrar) | vrusk→trulv (completa la familia de cardinales tral / trern / trosk, a tres segmentos de trern y trosk y dos de tral, como ellos entre sí); grusk→grask; threk→throk. Los compuestos y nombres derivados se renombran con ellos (trulv-trosk, trulv-trern, grask-drusk, throk-emk, Grask, Throkos) |
+| pares a un segmento mek/tek, mek/mer y krun/skrun | declarados pares mínimos tolerados (§17.9) con sus condiciones de excepción; *skrun* documentado como derivación lexicalizada de *krun* |
+| deíctico thev ("este", también verbo "identificar") a un segmento de threv (acuífero) y contiguo a él en "este acuífero" (thev threv) | thev→tolv (a tres segmentos de threv, krev, veln y tral), con tolv-el, tolv-an y el verbo tolv; threv no cambia. Se descartaron dolv, thuv y thiv |
+| cinco remisiones de §18.7 sin aplicar; fila de §7 desactualizada; §10 con pendientes ya resueltos; em/emk fuera de los pares tolerados; thar sin remisión entre §15.1 y §15.6; vrek citado como ejemplo de solidez vr- en §17.8 | remisiones añadidas en §3, §9, §13.1 y §16.2 y tabla de §18.7 con estado; fila de §10 corregida; em/emk declarado par tolerado en §17.9; «Ver §15.1» en thar de §15.6; el ejemplo vr- usa vruth, vros, vralv |
+| thar con cinco sentidos, uno de ellos «no cocido» (§21.4), fácilmente confundible con tharn (duro, cocinar) | acepción «no cocido» retirada; «cocinado» = tharn-s y «no cocinado» = ek-tharn-s, sin raíz nueva; thar conserva los sentidos de §15.1, §15.6 y §22.7 |
+| Imperativo sin regla: solo aparecía en ejemplos, ambiguo frente al declarativo de 2.ª persona | §16.6: agente 2.ª sin tiempo ni pronombre; -s puntual y -r continuo; formal con -eth-; prohibición con ek-; sin morfemas nuevos |
+| Tratamiento, cortesía y fórmulas sociales sin regla; solo existían títulos en -av y modales sueltos | §16.7 (deferencia por título + 3.ª persona; pedir órdenes y reportar estado, sin petición suavizada) y §16.8 (fórmulas con mek, vath, groth, threl, nath, krath; sin raíces nuevas) |
+| §16.6–16.8 (imperativo, cortesía, fórmulas) quedaron colocadas al final del documento, después de §25, en vez de dentro de §16 | movidas a su lugar, tras §16.5 y antes de §17 |
+| Entonación sin regla: solo se mencionaba para el vocativo y para la pausa tras tek-tha. | §17.10: tres contornos (descendente, nivel, ascendente); foco como acento nuclear; ninguna distinción depende solo de la entonación |
+| Nombre del idioma sin glosa («raíz territorial y sufijo de clase técnica» sin raíces que lo respaldaran); sin patrón para exónimos | Kraven (base opaca) + -khel (arcaico, sufijo de glosónimos); doble forma Kravenkhel (oficial) / Kravkhel (contraída); exónimos vorl-/nath-/funcionales en §4; par -khel/kel tolerado en §17.9 |
+| Huecos de léxico: decir, dar/recibir y hogar; agradecimiento y bienvenida forzados en §16.8 | §26: thosk (decir), drilv (dar y recibir), krolv (lugar de pertenencia); agradecimiento con un solo verbo (*drilv-s-m et-sk*) y bienvenida con hogar |
+| Izquierda y derecha sin términos; con dos solos términos el ancla («mi izquierda» o «tu izquierda») queda al contexto | §24.7: cuatro términos con ancla obligatoria (skalk/skest del hablante; drirn/drost del oyente), a tres segmentos o más entre sí, con eco de dirección y cardinales cuando no hay ancla compartida |
+| Adelante, atrás y diagonales sin términos; cuatro raíces fusionadas no cabían a la distancia mínima de §17.9 | §24.8: dos raíces de eje (vrark, thist) con ancla deíctica tolv/krev; diagonales por composición eje + lado con la misma ancla; vrark/thist solos = frente y retaguardia del dispositivo |
+| Día y noche sin términos; el léxico ya no admitía raíces nuevas a la distancia mínima | §27: nrathnath (día) y nrathvorl (noche) por composición con nrath + nath/vorl; amanecer y anochecer con -silk (sin par inverso) |
+| Amigo y extranjero sin términos; no hay palabra de persona base, y -av designa cargos con autoridad (§3) | §20.9: evnath y evvorl, por ev + nath / vorl; lectura epistémica activa; tres estados de una persona (evnath, evvorl, vornav) |
+| Cuantificadores incompletos: «cada uno», «alcanza / escasea», «ninguno» sin fundamento declarado | §12.10: distribución por número del clítico con thol; suficiencia con mek/dran/groth; ek-thol declarado lexicalizado; tabla de lo que no existe y su resolución |
+| El idioma no tenía vocabulario de clima | §28: skerk (viento), thulv (frío), krarn (calor); lluvia, niebla, hielo por composición; clima informado por efecto con mek/dran/groth |
+| vorn (amenaza) a un segmento de vorl (incierto), contiguos en el uso («amenaza no verificada») | vorn→krork, con sus derivados y el cardo (vornav→krorkav, vornnel→krorknel, Vornax→Krorkax). Elección de Veldarion. *krork* queda a tres segmentos de *vorl* y a dos o más de todo el léxico. Se probó antes *kork* (a un segmento de *nork*); se descartó y *nork* se conserva |
+| Pares a un segmento heredados sin declarar en §17.9 | §17.9: tabla por condición (a), (b), (c), (d) y un grupo por dominio bajo vigilancia; se añade la condición (d), familias diseñadas. Ninguna forma cambia |
+| Sin glifos asignados a ninguna raíz | §9, «Piloto de glifos»: 37 logogramas críticos con código de seis dígitos, que cumplen la distancia y pasan el validador; ejes y espejos como convenciones en cardinales y en izquierda-derecha |
+| Marcas de familia, código de glifo y distancia entre glifos sin definir | §9, «Marcas de familia» y «Distancia entre glifos»: 15 familias con marca de dos trazos (cinco con trazos iguales, ningún par en espejo), dos reservadas (05 nombres, 20 numéricos), distancia mínima 2 y 3 en pares de riesgo, código de seis dígitos y validador |
+| Estructura de NW sin definir; el checksum no detectaba un trazo movido dentro de NW; compuestos, sufijos y nombres opacos sin forma de escribirse | §9, «Geometría de NW»: seis ranuras fijas (familia r₁–r₂, diferenciador r₃–r₆), NW′ ponderado por ranura (1 a 6, módulo 7), marca de derivación para sufijos, cadena de bloques con ligadura para compuestos, nombres opacos con glifo asignado y registro. Ideas de Veldarion: ranura fija, marcador de compuestos |
+| Glifos de rol y relleno de aspecto sin diseño definido; el agente y el paciente se parecían a la quebrada de NW y la posesión al glifo 0 | §9: familia de tallo con gancho (arriba, abajo, lateral) y cúpula cerrada para posesión; relleno de SE como cuatro líneas finas en marco biselado, contado como una unidad; sello cuadrado en el núcleo. Elección de Veldarion sobre una propuesta suya |
+| Índice sin §29 tras la auditoría de v3.39 | Índice completo hasta §29; auditoría: referencias cruzadas sin rotos, ejemplos sin palabras inexistentes, nombres antiguos solo en el registro histórico |
+| Diseño gráfico de los siete glifos del checksum pendiente | §9: anillo con 0 a 6 marcas en seis posiciones fijas, llenado horario desde arriba (sustituido en v3.58 por el sello sólido con cara de dado; se mantiene que el 0 es el aro sin puntos, no una celda vacía) |
+| Ciudades del reino con nombres ingleses o con raíces ya renombradas (Vrethvar, Krelthak, Vruskthak, Stevthak); ciudad y anillo con el mismo nombre (Threlvar) | §25.8: nombres kravkhel por composición para las ocho ciudades; anillos y puertas actualizados a las raíces vigentes; el anillo Threlvar pasa a Threlskorn |
+| Inventario de adjetivos de ocho formas, sin mismo/otro, nuevo/viejo ni pesado/ligero | §29: seis raíces nuevas (kralk, drim, nork, thut, vrurn, skisk) a cuatro segmentos o más entre sí y a dos o más del léxico; el resto de cualidades se cubre con raíces existentes y medida |
+| Recíproco («entre sí») sin resolver en §13.4 y §12.10 | §16.3, «Verbos recíprocos»: clíticos coincidentes plurales = recíproco; reflexivo distributivo con *thol* + singular; forma explícita *thol* + Ag singular + Pat plural. Sin morfema nuevo; §13.4 y §12.10 actualizados |
+| Nombre propio y «llamarse» sin regla; derivados de tolv con la forma antigua (thevnel, thevnak) tras el renombre thev→tolv | §25.7: nombrar con tolv (ya verbo «identificar»), nombre como función nominal, presentación con cópula cero, pregunta con krath; derivados corregidos a tolvnel y tolvnak |
 
 ---
 
 ## 11. Pendientes declarados
 
-Los pendientes —resueltos y abiertos— se llevan en el mismo registro de decisiones ([`cambios/DECISIONES.md`](cambios/DECISIONES.md)), para no mezclar el estándar vigente con su historial.
+> **Nota de consolidación:** varios de los pendientes listados originalmente aquí ya fueron resueltos por §12, §13 y §14, y se marcan como tal. El resto sigue abierto, junto con las áreas que §13.4 deja explícitamente pendientes de resolución por uso.
 
-Quedan abiertas, por principio de emergencia, las áreas que §13.4 detalla: posesión predicativa más allá de -ath, profundidad de incorporación nominal, reduplicación y numerales ordinales más allá del sistema derivado en §14.9. Se resuelven por uso y, cuando se fijan, entran por §10.
+- ~~Vocabulario de raíces semánticas fundamentales~~ — **resuelto.** Ver Vocabulario Base del Kravkhel, integrado a este documento.
+- ~~Renombrado de ciudades y topónimos del reino~~ — **resuelto** con la lista de ciudades vigente. Ver §25.8. Las ciudades futuras se nombran con la misma regla.
+- ~~Expansión del inventario de adjetivos~~ — **resuelto.** Ver §29.
+- ~~Indicador formal de números (sistema de prefijo numérico)~~ — **resuelto.** Ver §14.
+- ~~Morfología de derivación productiva (más allá de -nel y -av)~~ — **resuelto parcialmente.** Ver especialización instrumental de clases semánticas en §3. La banda de derivación de §9 es ahora un conjunto cerrado de 23 sufijos; un sufijo nuevo necesita un código libre de la banda (queda uno: 342) o la ampliación a siete formas.
+- ~~Diseño visual del sistema cuadrantal~~ — **resuelto en lo estructural.** Núcleo, geometría de NW, marcas de familia, distancia, 107 glifos de raíz, numerales (§14.7), banda de derivación (24 marcas), cadena verbal, ejemplo de frase, escritura por estampado, tamaño de lectura y los cinco textos de ejemplo están en §9. **Cerrado en v3.61** (auditoría final, §9 «Auditoría del plan de logogramas»); el repaso estético de v3.58 (sello de dado, rayo, ligaduras) lo sustituyó.
+- Áreas adicionales dejadas abiertas deliberadamente por principio de emergencia: posesión predicativa más allá de -ath, profundidad de incorporación nominal, reduplicación, numerales ordinales más allá del sistema ya derivado en §14.9 (ver §13.4 para el detalle completo de cada punto; el vocativo quedó resuelto allí: tópico inicial sin marca). La distinción alienable/inalienable, antes listada aquí como pendiente, quedó resuelta — ver §13.4.
 
 ---
 
@@ -2298,7 +2390,7 @@ Algunos verbos describen eventos donde el sujeto gramatical recibe la acción si
 *thakorn groth-s-ev* — "la muralla falló" (ev = paciente 3sg, sin agente)
 *krath emk-r-ev* — "el paso se está fracturando" (ev = paciente 3sg, sin agente)
 
-**Criterio de uso.** La lista no se limita a *groth*, *nrak* y *emk*. Se aplica a cualquier verbo cuyo sujeto sea una cosa o un estado que sufre el evento, no alguien que actúa: *mek-r-ev* («el hogar funciona»), *vruth-r-ev* («la muralla resiste»), *thar-s-ev* («cesó»), *krosvorl-s-ev* («perdió el conocimiento»). El mismo verbo con una persona que actúa lleva Agente: *mek-r-mr* («estamos operativos»), *vel-s-v* («avanzó»). Los verbos de estado o de ciclo sin agente identificable pueden ir sin clítico (*dran-s*, *tharn-s*, *tek-s*), como los de fenómenos del tiempo (§28).
+**Criterio de uso (v3.68).** La lista no se limita a *groth*, *nrak* y *emk*. Se aplica a cualquier verbo cuyo sujeto sea una cosa o un estado que sufre el evento, no alguien que actúa: *mek-r-ev* («el hogar funciona»), *vruth-r-ev* («la muralla resiste»), *thar-s-ev* («cesó»), *krosvorl-s-ev* («perdió el conocimiento»). El mismo verbo con una persona que actúa lleva Agente: *mek-r-mr* («estamos operativos»), *vel-s-v* («avanzó»). Los verbos de estado o de ciclo sin agente identificable pueden ir sin clítico (*dran-s*, *tharn-s*, *tek-s*), como los de fenómenos del tiempo (§28).
 
 Cuando sí existe un Agente causante y es relevante comunicarlo, el verbo admite ambos clíticos y se lee como transitivo causativo:
 
@@ -2793,7 +2885,7 @@ _Documento relacionado: Gramática del Kravkhel — Sistema Base (§1–11) · E
 - *-khel / kel*: sufijo arcaico de glosónimos (*Kravkhel*, *Vorlkhel*), solo ligado a un nombre, frente a la conjunción y el relativizador *kel* (§7, §12.1). Condición (b): posiciones distintas. El aspirado [kʰ] (§17.3) los separa; *-khel* nunca aparece como palabra libre.
 - *krun / skrun*: orden verbal en campo frente a orden escrita; *skrun* es la versión institucional de *krun* (§15.2), una derivación lexicalizada.
 
-**Pares heredados, revisados.** Quedaban a un segmento sin declarar. Se registran con su condición; ninguno cambia de forma.
+**Pares heredados, revisados en la auditoría de v3.43.** Quedaban a un segmento sin declarar. Se registran con su condición; ninguno cambia de forma.
 
 | Condición | Pares |
 |---|---|
@@ -2810,7 +2902,7 @@ El último grupo no cumple del todo ninguna condición: se toleran porque perten
 
 Si un par tolerado se reporta confuso en el uso real, se revisa. Todo par nuevo a un segmento debe entrar en esta lista con su justificación o renombrarse.
 
-**Formas libres reservadas.** Verificadas a dos o más segmentos de todo el léxico vigente, y no son léxico: *grorn*, *vrolk*, *vrulk*. *vrolk* y *vrulk* quedan a un segmento entre sí, de modo que solo puede usarse una. Toda reserva se vuelve a verificar antes de usarse.
+**Formas libres reservadas.** Verificadas a la v3.11 a dos o más segmentos de todo el léxico vigente, y no son léxico: *grorn*, *vrolk*, *vrulk*. *vrolk* y *vrulk* quedan a un segmento entre sí, de modo que solo puede usarse una. Toda reserva se vuelve a verificar antes de usarse.
 
 ## 18. Expansión: Estado Funcional, Subordinación Temporal, Sufijos Nominales Institucionales y Sistema de Escritura
 
@@ -2870,7 +2962,7 @@ La forma preferida para cualquier estado no operativo es la clasificación expl�
 
 La negación ek- sobre modificadores de estado puede aparecer en registro operacional cuando la urgencia impide la clasificación completa — un soldado en campo puede reportar *ek-mek* como señal de alarma sin especificar el nivel. En ese caso, el receptor interpreta el reporte como indicador de degradación no especificada que requiere verificación inmediata, no como clasificación de nivel.
 
-**Aplicación.** Ninguna forma léxica nueva o lexicalizada niega *mek*, *dran* o *groth*. Las que lo hacían se reclasificaron con la escala o con otra construcción: hijo no confirmado *dravik groth-s* (§47.2), mentir *groth thosk* (§31.2), enfermo *dran* (§53.4), robar *grist* (raíz nueva) y liberar *dran-sk vel-s-v-ev* (§55), vida *tek-r* (§60.2). *ek-mek* sigue existiendo, solo como la alarma sin clasificar de este apartado.
+**Aplicación (v3.124).** Ninguna forma léxica nueva o lexicalizada niega *mek*, *dran* o *groth*. Las que lo hacían se reclasificaron con la escala o con otra construcción: hijo no confirmado *dravik groth-s* (§47.2), mentir *groth thosk* (§31.2), enfermo *dran* (§53.4), robar *grist* (raíz nueva) y liberar *dran-sk vel-s-v-ev* (§55), vida *tek-r* (§60.2). *ek-mek* sigue existiendo, solo como la alarma sin clasificar de este apartado.
 
 ---
 
@@ -2990,6 +3082,19 @@ El sistema es por tanto de tipo **logograma + semagramas funcionales**, análogo
 - El núcleo central (checksum) se calcula sobre los trazos de contenido de los cuatro cuadrantes, ponderados por cuadrante (§9), y actúa como verificador de integridad del bloque completo.
 
 Esta decisión no requiere que todos los logogramas de raíz estén diseñados antes de que el sistema funcione. El sistema de escritura puede operar con un subconjunto de logogramas ya diseñados — los de las raíces más frecuentes — mientras el resto se desarrolla. Los cuadrantes funcionales son operativos desde el principio porque su repertorio de trazos ya está definido.
+
+---
+
+### 18.7 Resumen de cambios de esta sección con efecto sobre el documento
+
+| Sección afectada | Remisión | Estado |
+|---|---|---|
+| §3 Morfología nominal | §18.4: sufijos -rel y -eth institucionales | Aplicada (v3.18) |
+| §3 Morfología nominal | §18.5: nominalización de cualidades con -nel y -orn | Aplicada (v3.18) |
+| §7 Partículas y palabras funcionales | §18.1: modificadores de estado funcional mek/dran/groth | Aplicada (v3.8; filas de §7 con remisión) |
+| §9 Sistema de escritura cuadrantal | §18.6: clasificación ideográfico-funcional | Aplicada (v3.18) |
+| §13.1 Orden sintáctico | §18.3: nrath como subordinante temporal | Aplicada (v3.18) |
+| §16.2 Negación extendida | §18.2: negación desaconsejada sobre modificadores de estado | Aplicada (v3.18) |
 
 ---
 
@@ -3234,12 +3339,12 @@ Este subdominio conecta directamente con la cultura del Archivo: el linaje en Kr
 - Uso: *drethval Varkhan* — "el linaje Varkhan", "la estirpe Varkhan".
 
 **threlval** | _sustantivo_ | Dinastía — el linaje formalmente registrado por el Estado
-- threl (registrar, §15.2) + -val (se despliega). No todo drethval es threlval: una dinastía es un linaje cuyo nombre consta en el Archivo. El registro del linaje **no da derecho de sucesión** (§47): da el nombre y la posibilidad de ser medido y confirmado.
+- threl (registrar, §15.2) + -val (se despliega). No todo drethval es threlval: una dinastía es un linaje cuyo nombre consta en el Archivo. Desde la v3.97 el registro del linaje **no da derecho de sucesión** (§47): da el nombre y la posibilidad de ser medido y confirmado.
 - Distinción de registro: drethval puede usarse en habla cotidiana sobre cualquier familia; threlval es exclusivamente institucional y solo se aplica a linajes con reconocimiento formal en el Archivo (no a un derecho de sucesión: §47).
 
 **krun-ath** | _sustantivo_ | Heredero/a
 - No es raíz nueva. Es krun (ordenar, mandar, §15.1) + -ath (posesivo, §3), el mismo patrón que em-ath ("mío"), aplicado a la autoridad de mando en vez de a un pronombre.
-- *krun-ath* = literalmente "el/la del mando" — quien se presenta a la sucesión del mando, no todavía en ejercicio de él. No hereda (§47): es el candidato que la Corona mide y confirma.
+- *krun-ath* = literalmente "el/la del mando" — quien se presenta a la sucesión del mando, no todavía en ejercicio de él. Desde la v3.97 (§47) no hereda: es el candidato que la Corona mide y confirma.
 - Esta reutilización deliberada de morfología ya existente es consistente con el principio de economía del Kravkhel (§13.4): el idioma no crea una raíz nueva donde una composición ya disponible resuelve el concepto sin ambigüedad.
 
 ---
@@ -4032,7 +4137,7 @@ No todo nombre necesita raíz reconocible — igual que en cualquier idioma vivo
 | **Renthal** | Onset vibrante simple, registro de nombre |
 | **Kelis** | CV.CVC simple, sin colisión |
 | **Ostrev** | Inicio vocálico — variante estilística aceptada en registro de nombre propio |
-| **Malkorn** | Ecoa deliberadamente el registro de Malrik, ya establecido |
+| **Malkorn** | Ecoa deliberadamente el registro de Malrik, ya canon |
 | **Silrath** | Onset sil- ya atestiguado (Silnek) |
 | **Vrelkin** | Onset vr- válido, sin colisión |
 | **Kelvosk** | CV.CVCC, registro de nombre |
@@ -4053,7 +4158,7 @@ Arcaicos, opacos, de origen pre-unificación. No se derivan por regla — se doc
 
 **Varkhan** — apellido de la primera dinastía, Calian I y su linaje. Verificado contra la fonotaxis de §17: *Var* (V + a + r, coda simple válida) + *khan* (kh-, onset ya establecido en el inventario junto a th-; a + n, coda simple válida). **No requiere modificación** — encaja de forma natural con la estructura silábica moderna, lo cual es consistente con la explicación histórica: los clanes guerreros fundadores ya hablaban una variante de la misma familia ancestral que dio origen al Kravkhel estandarizado, de ahí que su apellido, sin haber pasado por el Archivo, resulte igualmente válido.
 
-Otros apellidos dinásticos ya establecidos en el Archivo (Drahmor, Veldaris, D'Ormont, Qem'Zareph) siguen el mismo patrón: opacos en significado, pero fonotácticamente compatibles con el sistema silábico del idioma en su mayoría — consistente con venir de la misma raíz dialectal ancestral.
+Otros apellidos dinásticos ya establecidos en el canon (Drahmor, Veldaris, D'Ormont, Qem'Zareph) siguen el mismo patrón: opacos en significado, pero fonotácticamente compatibles con el sistema silábico del idioma en su mayoría — consistente con venir de la misma raíz dialectal ancestral.
 
 **Nuevos apellidos dinásticos propuestos** (para casas nobiliarias futuras, mismo registro arcaico):
 
@@ -4124,7 +4229,7 @@ Los nombres de ciudad siguen §4: composición transparente de raíces vigentes 
 | IV | **Drakvar** | drak (extraer) + -var | Minería y fundición, ~45.000 hab. «La ciudad de la extracción.» |
 | IV | **Skathrelvar** | skathrel (asignar recursos) + -var | Valle agrícola y base logística de alimentación, ~60.000 hab. «La ciudad de la distribución.» Se evitó *vros-* (ya ocupado por *Vrosvar* y *vros-orv*, comedor) |
 
-**Anillos de Threlvar** (de dentro afuera, según el registro): **Skornvar**, **Thakvelorn**, **Threlskorn**, **Vrosvar**, **Vruthvar**. Dos cambios respecto del registro anterior: el anillo *Threlvar* pasa a **Threlskorn** («el registro en altura») para no repetir el nombre de la capital, y *Vrethvar* pasa a **Vruthvar** tras el renombre *vreth*→*vruth* (§10). *Vruthvar* queda a un segmento de *vruthar* («duelo», §23.3); se acepta porque el sufijo de clase -var separa un topónimo de un sustantivo común.
+**Anillos de Threlvar** (de dentro afuera, según el canon): **Skornvar**, **Thakvelorn**, **Threlskorn**, **Vrosvar**, **Vruthvar**. Dos cambios respecto al canon anterior: el anillo *Threlvar* pasa a **Threlskorn** («el registro en altura») para no repetir el nombre de la capital, y *Vrethvar* pasa a **Vruthvar** tras el renombre *vreth*→*vruth* (§10). *Vruthvar* queda a un segmento de *vruthar* («duelo», §23.3); se acepta porque el sufijo de clase -var separa un topónimo de un sustantivo común.
 
 **Puertas de Threlvar.** Cardinal (§24.3) + -thak: **Tralthak** (norte), **Trernthak** (este), **Troskthak** (oeste), **Trulvthak** (sur). Sustituyen a *Krelthak*, *Stevthak* y *Vruskthak* tras los renombres de §10.
 
@@ -4148,23 +4253,23 @@ Se comprobó cada nombre de la Cronología de Kravenor contra la fonotaxis de §
 | **Velaran** | válido (*ve-laran*); sustituye a *Velara*, que no cerraba en consonante | fonético (§36): *ve.la.ran*, porque el registro está lleno |
 | **Liavoran** | no se comprueba: pertenece al otro reino, Liavar, que todavía no se marca | — |
 
-- **Velara → Velaran.** *Velara* terminaba en vocal y §17.4 exige cerrar con consonante. Se sustituye por *Velaran* (*ve.la.ran*), que cumple la regla con una *n* final y cambia lo mínimo.
-- **Mervakh → Mervakh.** El ataque *mr-* (nasal + vibrante) no está entre los grupos de §17.5. Se sustituye por *Mervakh* (*mer.vakh*, coda *rv* descendente), que cumple la fonotaxis. El código del registro (051023) no cambia: el glifo es el mismo y solo cambia la romanización. Ya no hay excepciones de fonotaxis en los nombres de la cronología.
+- **Velara → Velaran.** *Velara* terminaba en vocal y §17.4 exige cerrar con consonante. El autor lo sustituye por *Velaran* (*ve.la.ran*), que cumple la regla con una *n* final y cambia lo mínimo.
+- **Mervakh → Mervakh.** El ataque *mr-* (nasal + vibrante) no está entre los grupos de §17.5. El autor lo sustituye por *Mervakh* (*mer.vakh*, coda *rv* descendente), que cumple la fonotaxis. El código del registro (051023) no cambia: el glifo es el mismo y solo cambia la romanización. Ya no hay excepciones de fonotaxis en los nombres de la cronología.
 - **Registro lleno.** El registro de §9 se llenó con estos nombres; por eso *Athvaron*, *Velaran* y los que vengan se escriben en fonético.
 
 ---
 
-### 25.10 Nota etimológica: Dravaskor
+### 25.10 Nota etimológica: Dravaskor (v3.126)
 
-**Propuesta etimológica:** *Dravaskor* es un nombre arcaico fosilizado, **«hijo de la colina»**, formado por tres fragmentos que la lengua actual ya no usa sueltos:
+Idea del autor: *Dravaskor* es un nombre arcaico fosilizado, **«hijo de la colina»**, formado por tres fragmentos que la lengua actual ya no usa sueltos:
 
 | Fragmento | Valor arcaico | Eco moderno |
 |---|---|---|
 | drav | descendiente, linaje | la familia del parentesco de §20: *dravik* (hijo), *dravun* (hermano), *dravunik* |
-| as | pertenencia, «de» (función de *-ath*) | la conjunción *as* («y») podría ser su resto, como lectura etimológica |
+| as | pertenencia, «de» (función de *-ath*) | la conjunción *as* («y») podría ser su resto, como lectura de lore |
 | kor | lugar alto | *skorn* (elevación, §15) |
 
-- **Sigue siendo un nombre opaco.** Se escribe con el glifo asignado 051135 (§9) y no se analiza en la lengua actual; la etimología pertenece al registro, no a la morfología productiva. No crea sufijos ni raíces.
+- **Sigue siendo un nombre opaco.** Se escribe con el glifo asignado 051135 (§9) y no se analiza en la lengua actual; la etimología es lore, no morfología productiva. No crea sufijos ni raíces.
 - **Procedimiento:** es el mismo recurso que *tek* (forma fosilizada de *emk*, §12) y *-khel* (sufijo arcaico de glosónimos, §3): una forma arcaica que sobrevive soldada.
 - **Traducción moderna transparente:** *skorn-ath dravik* («el hijo de la colina»), con el orden poseedor + *-ath* + poseído de §9.
 - **No se extiende a *Kravenor*.** Aunque ambos terminan en *-or*, ese final no se analiza como sufijo de lugar, para no competir con el *-or* de los ordinales (§14.9).
@@ -4477,7 +4582,7 @@ _Registro del Archivo Central de Threlvar, Sección de Lengua y Documentación I
 | Ignorar | *ek-nalk* | negación del verbo (§5) |
 | Olvidar | *ek-thrast-s* | negación del puntual, como *ek-krosvorl-s* (§30.2) |
 | Creer, suponer | *nalk-vor-* o *skrulk-vor-* | evidencial inferido *-vor-* (§12.3): se sabe sin observar |
-| Mentir | *groth thosk* | «decir lo falso» (§60.1); en vez de *thosk ek-mek* |
+| Mentir | *groth thosk* | «decir lo falso» (§60.1); desde v3.124, en vez de *thosk ek-mek* |
 | Encender, avivar | *krumk drilv* | dar fuego |
 | Apagar | *krumk thar* | cesar el fuego (*thar*, §15.1) |
 
@@ -4708,7 +4813,7 @@ La flora de relevancia práctica ya tiene nombre kravkhel integrado en §15, §1
 
 - **Felinos, grandes herbívoros singulares, fauna de calor y de cristal.** Quedan sin nombre propio: se dicen con *khorn* o *thelk* más el rasgo (*khorn krumk*, criatura de fuego) hasta que un texto los pida con precisión.
 - **Lobo lunar y lobo de tránsito.** El catálogo no da su rasgo distintivo en términos de efecto; no se nombran.
-- **Cuervos simbólicos.** *Dravaskor* es un nombre propio y no se analiza. Sí tiene una etimología registrada (§25.10). El «cuervo oficial» (agente encubierto) es una metáfora del habla, sin forma propia.
+- **Cuervos simbólicos.** *Dravaskor* es un nombre propio y no se analiza. Sí tiene una etimología de lore (v3.126, §25.10). El «cuervo oficial» (agente encubierto) es una metáfora del habla, sin forma propia.
 - **Cadena ecológica.** Se dice con frases ordinarias (*khulk … khorn*), sin términos especializados.
 
 ### 35.5 Glifos
@@ -4748,7 +4853,7 @@ Validadas con *kravkhel_glifos_validar.py* («Sin errores»). La lámina es *atl
 El texto 7, «Informe de campo: bosque negro», pone a prueba el vocabulario en 14 líneas y 95 bloques con 21 marcas. Resultados:
 
 - **Madera muerta.** La primera versión decía *khulk thar maskorn*, que se lee como cláusula («el insecto cesó la madera»). Se corrige a *maskorn thar* como sustantivo con modificador pospuesto, y la frase queda *khulk maskorn thar-an* («insecto en la madera muerta»). Regla práctica: tres sustantivos seguidos solo valen si el segundo es el núcleo del primero y el tercero su rasgo.
-- **Nombres sin registro.** *Mervakh* y *Vruthon* no tenían código asignado: se añaden al registro (códigos corregidos en el registro de §9: *Mervakh* 051023, *Vruthon* 053025).
+- **Nombres sin registro.** *Mervakh* y *Vruthon* no tenían código asignado: se añaden al registro (códigos corregidos en v3.92 en el registro de §9: *Mervakh* 051023, *Vruthon* 053025).
 - **Sin otras lagunas.** El resto de las formas se escribe con las raíces existentes, y los cinco grupos de fauna bastan para un informe de campo. *tek-s* («empezó a existir») sirve para el hongo que aparece sobre la madera.
 - Láminas: *texto7.png* y *texto7.svg*.
 
@@ -4885,7 +4990,7 @@ Las dos formas se pronuncian como siempre (*thasrath*, *irath*); lo que cambia e
 - *ek-nalk-r-m* («no lo sé») funciona como la respuesta de ignorancia habitual; no hace falta fórmula nueva.
 - **Sin otras lagunas.** El resto de las líneas se escribe con las formas existentes.
 
-Láminas: *texto8.png* y *texto8.svg*. Tabla con traducción: *referencia/TEXTO8_En_el_puesto.md*.
+Láminas: *texto8.png* y *texto8.svg*. Tabla con traducción: *Kravkhel_Texto8_En_el_puesto.md*.
 
 ---
 
@@ -4928,7 +5033,7 @@ Las armas se designan técnicamente en §39 (acción, configuración y grado de 
 | Armadura | *stulkorn thak* | prenda defensiva (*stulkorn*, §34) |
 
 - Se descartó *thakakh* para el escudo por quedar a un segmento de *thakav*.
-- *maskornakh* («lanza») se retira: una lanza no es «arma de madera» (puede ser toda de hierro). Se sustituye por la designación de §39.
+- *maskornakh* («lanza»), que figuraba en la v3.80, se retira: una lanza no es «arma de madera» (puede ser toda de hierro). Se sustituye por la designación de §39.
 
 ### 38.4 Herramientas, transporte y mobiliario
 
@@ -4946,13 +5051,13 @@ Las armas se designan técnicamente en §39 (acción, configuración y grado de 
 
 ### 38.5 Lo que se deja al reino
 
-Las armas y los metales propios de Kravenor no se inventan aquí: se registran cuando se definan. Se nombran por plantilla, sin raíces nuevas:
+Las armas y los metales propios de Kravenor no se inventan aquí: se registran cuando el autor las diseñe. Se nombran por plantilla, sin raíces nuevas:
 
 - **Tipo de arma + nombre propio.** *skethakh Nombre*: el nombre propio (transparente, de registro o fonético, §25 y §36) va tras el tipo, como cualquier especie con nombre (§35.2).
 - **Aleación propia.** *trelk Nombre*, con el nombre propio pospuesto, o una frase de rasgo (*trelk tharn vruth*, acero oscuro) si no merece nombre.
 - **Técnica de forja.** Si la metalurgia del reino tiene procesos con nombre, se dicen con *krunnel* + nombre propio.
 
-Así la gramática no se adelanta a la Corona: el vocabulario general funciona hoy, y cuando existan los nombres reales entran por el registro de nombres.
+Así la gramática no decide por el autor: el vocabulario general funciona hoy, y cuando existan los nombres reales entran por el registro de nombres.
 
 ### 38.6 Prueba de texto (texto 9)
 
@@ -4982,7 +5087,7 @@ El texto 9, «Inventario del puesto», usa las formas anteriores en 8 líneas, 4
 ## 39. Designación técnica de armas
 
 _Sección oficial integrada a la Gramática Base_
-_Registro del Archivo Central de Threlvar, Sección de Lengua y Documentación Institucional. Corrige el criterio de §38.3: un nombre como «espada» o «lanza» no basta para traducir con precisión, porque una lanza puede ser toda de hierro, una espada puede ser de madera y un hacha lleva madera y metal. El Archivo no designa un arma por su material ni por su aspecto, sino por lo que hace, cómo está montada y qué alcance tiene._
+_Registro del Archivo Central de Threlvar, Sección de Lengua y Documentación Institucional. Corrige el criterio de §38.3 de la v3.80: un nombre como «espada» o «lanza» no basta para traducir con precisión, porque una lanza puede ser toda de hierro, una espada puede ser de madera y un hacha lleva madera y metal. El Archivo no designa un arma por su material ni por su aspecto, sino por lo que hace, cómo está montada y qué alcance tiene._
 
 ---
 
@@ -5062,7 +5167,7 @@ Las armas insignia o propias del reino se registran como **modelo**: el nombre p
 | Material estándar | *trelk tharn-sk* (acero) |
 | Uso | por asignar |
 
-El nombre es una propuesta que la Corona puede cambiar: al ser transparente, cambiarlo no toca ningún glifo del registro. El material estándar, el uso y las unidades del reino se anotan en el registro de modelos del Archivo.
+El nombre es una propuesta que el autor puede cambiar: al ser transparente, cambiarlo no toca ningún glifo del registro. El material estándar, el uso y las unidades del reino se anotan en el registro de modelos del Archivo.
 
 ### 39.7 Prueba
 
@@ -5076,7 +5181,7 @@ El texto 9 («Inventario del puesto») se rehízo con designaciones técnicas (1
 ## 40. Calendario y sistema horario
 
 _Sección oficial integrada a la Gramática Base_
-_Registro del Archivo Central de Threlvar, Sección de Lengua y Documentación Institucional. Décimo lote. El Archivo fecha todo lo que registra, así que el calendario se construye con lo que ya hay: *nrath* («ciclo», §15.5) y el sistema numérico de base 5 (§14). No crea ninguna raíz nueva. Las cifras (cuántos días tiene un mes, cuántos meses un año) son una **propuesta** que la Corona puede cambiar sin tocar la gramática, porque los nombres siguen el mismo patrón para cualquier número._
+_Registro del Archivo Central de Threlvar, Sección de Lengua y Documentación Institucional. Décimo lote. El Archivo fecha todo lo que registra, así que el calendario se construye con lo que ya hay: *nrath* («ciclo», §15.5) y el sistema numérico de base 5 (§14). No crea ninguna raíz nueva. Las cifras (cuántos días tiene un mes, cuántos meses un año) son una **propuesta** que el autor puede cambiar sin tocar la gramática, porque los nombres siguen el mismo patrón para cualquier número._
 
 ---
 
@@ -5141,7 +5246,7 @@ El texto 11 («Registro fechado») usa fecha completa, hora, guardia, duración 
 
 El texto 12 («Fechas de la cronología») escribe cuatro fechas de la Cronología de Kravenor: la Proclamación (año 0), la entrada en Threlvar (año −4), Kalthen I (año −112) y una fecha completa del presente (año 12, mes 4, día 8). 4 líneas, 43 bloques, 11 marcas. No hizo falta ninguna raíz ni marca nueva. Láminas: *texto12.png* y *texto12.svg*.
 
-Hallazgo: el código que había salido para *Kravenor* caía a una cifra de *Throkos*; se registraron *Kravenor*, *Dravaskor* y *Kalthen*. Los códigos que se dieron entonces incumplían la paridad del registro y se corrigieron (§9, registro de nombres): *Kravenor* 050325, *Dravaskor* 051135, *Kalthen* 051012.
+Hallazgo: el código que había salido para *Kravenor* caía a una cifra de *Throkos*; se registraron *Kravenor*, *Dravaskor* y *Kalthen*. Los códigos que se dieron entonces incumplían la paridad del registro y se corrigieron en v3.92 (§9, registro de nombres): *Kravenor* 050325, *Dravaskor* 051135, *Kalthen* 051012.
 
 ### 40.8 La era de Kravenor
 
@@ -5158,7 +5263,7 @@ Parte de la Cronología de Kravenor (Archivo Central de Threlvar): el **Año 0**
 ### 40.9 Qué falta
 
 - **Fiestas y calendario ritual.** Resueltos en §42 (tres días señalados).
-- **Estaciones concretas de Kravenor.** Se proponen en §42.2; quedan abiertas.
+- **Estaciones concretas de Kravenor.** Se proponen en §42.2; dependen del autor.
 - **Husos o relojes.** No se tratan.
 
 ---
@@ -5219,7 +5324,7 @@ Los textos 2 a 12 se dibujaron en cursiva con una herramienta que parte de los m
 
 - Con el tamaño de marca de las láminas de prueba, la altura de fila baja de 380 a 123 px y la lámina ocupa unas 2,4 veces menos superficie (texto 11: 6,0 → 2,5 megapíxeles; texto 8: 13,2 → 5,7). A esa escala caben casi los mismos bloques por fila que en estampa (unos 8 a 9): lo que se gana es altura, no anchura.
 - Con la romanización por palabra bajo cada bloque, los textos se leen en fila como una línea de texto.
-- **Tamaño de la cursiva.** No hay todavía una regla mínima propia para la cursiva: rige la de §9 (no escribir con el trazo más fino que se vea cómodo).
+- **Medido solo con el autor (v3.90).** Las láminas de cursiva se leen con facilidad incluso sin lentes; no hay todavía una regla de tamaño mínimo para la cursiva. Mientras tanto vale la de §9: no escribir con el trazo más fino que se vea cómodo (las marcas de ranura miden unos 22 px en las láminas de prueba, y las rayitas de tiempo y los puntos de modal son lo más pequeño).
 - **Riesgo conocido.** El rol ⊢ de entrada y la barra vertical de la primera ranura se parecen; los separa la posición (la entrada va antes del ancho de las ranuras).
 
 Láminas: *cursiva_clave.png* (clave), *cursiva2.png* a *cursiva12.png* (textos) y sus SVG.
@@ -5236,7 +5341,7 @@ Láminas: *cursiva_clave.png* (clave), *cursiva2.png* a *cursiva12.png* (textos)
 ## 42. Días señalados del año
 
 _Sección oficial integrada a la Gramática Base_
-_Registro del Archivo Central de Threlvar, Sección de Lengua y Documentación Institucional. Duodécimo lote. El Archivo no tiene festividades en abundancia: tiene **tres días señalados**, los que la Cronología de Kravenor ya menciona o que se deducen del propio reino. No crea ninguna raíz: cada nombre es *nrath* y una frase nominal de raíces existentes. Las fechas y los ritos son una **propuesta** que la Corona puede cambiar._
+_Registro del Archivo Central de Threlvar, Sección de Lengua y Documentación Institucional. Duodécimo lote. El Archivo no tiene festividades en abundancia: tiene **tres días señalados**, los que la Cronología de Kravenor ya menciona o que se deducen del propio reino. No crea ninguna raíz: cada nombre es *nrath* y una frase nominal de raíces existentes. Las fechas y los ritos son una **propuesta** que el autor puede cambiar._
 
 ---
 
@@ -5331,11 +5436,12 @@ _Registro del Archivo Central de Threlvar, Sección de Lengua y Documentación I
 
 La página de muestra (*pagina_demo.png*) compone en una sola página: título con el sello Varkhan, dos cabeceras, dos párrafos con sangrado, fin de documento y número de página (*il*, página 1). Cabe todo en 8 bloques por fila; las reglas de rayo se leen bien frente a los bloques.
 
+- **Lectura del autor (v3.90):** el autor probó la página de muestra y las demás láminas en pantalla: se leen con facilidad incluso sin lentes, y se mantienen el sello, las reglas, la cursiva y la banda ampliada tal como están. Es un único lector.
 - **Pendiente por documento real:** cómo se numeran los documentos de varias secciones largas (por ejemplo, numeración por sección) se resolverá cuando haya uno.
 
 ### 43.7 Qué falta
 
-- **Regla de tamaño con más lectores.** Las cifras de pantalla (§9), las de la cursiva (§41) y las de esta sección son provisionales hasta confirmarlas con más lectores.
+- **Regla de tamaño con más lectores.** Las cifras de pantalla (§9, regla de tamaño), las de la cursiva (§41) y las de §43 están medidas solo con el autor.
 - **Sellos de las otras casas.** Se componen con la regla de §43.5 cuando haga falta una.
 
 ---
@@ -5343,7 +5449,7 @@ La página de muestra (*pagina_demo.png*) compone en una sola página: título c
 ## 44. Períodos de la cronología
 
 _Sección oficial integrada a la Gramática Base_
-_Registro del Archivo Central de Threlvar, Sección de Lengua y Documentación Institucional. Decimocuarto lote. Da nombre kravkhel a los seis períodos de la Cronología de Kravenor. Todos se forman igual que las estaciones (§40.2): ***nrath*** («ciclo temporal, período definido», §15) más una raíz que ya existe y que resume el carácter del período. No hay raíces nuevas. Los nombres son una **propuesta** del Archivo, que la Corona puede cambiar._
+_Registro del Archivo Central de Threlvar, Sección de Lengua y Documentación Institucional. Decimocuarto lote. Da nombre kravkhel a los seis períodos de la Cronología de Kravenor. Todos se forman igual que las estaciones (§40.2): ***nrath*** («ciclo temporal, período definido», §15) más una raíz que ya existe y que resume el carácter del período. No hay raíces nuevas. Los nombres son una **propuesta** del Archivo; el autor puede cambiarlos._
 
 ---
 
@@ -5371,7 +5477,7 @@ _Registro del Archivo Central de Threlvar, Sección de Lengua y Documentación I
 
 ### 44.3 El Viejo Imperio
 
-La Cronología lo llama así «por convención»: no se conserva su nombre. En kravkhel se propone ***thut ek-tolv*** («el viejo no identificado», *tolv* §25.7): no es un nombre propio y no lleva arco. Queda sujeto a que la Corona prefiera otro.
+La Cronología lo llama así «por convención»: no se conserva su nombre. En kravkhel se propone ***thut ek-tolv*** («el viejo no identificado», *tolv* §25.7): no es un nombre propio y no lleva arco. Queda sujeto a que el autor quiera otro.
 
 ### 44.4 Prueba (texto 14)
 
@@ -5380,18 +5486,18 @@ El texto 14 («Los períodos de la cronología») escribe una línea por períod
 ### 44.5 Qué falta
 
 - **Nombres de las dinastías y de los soberanos por período.** Los personajes de la cronología ya están comprobados y asignados en §25.9 (*Velaran* y *Mervakh* ya son definitivos).
-- **El imperio y el reino vecino.** *Liavar* no tiene forma en kravkhel; se resolverá como un exónimo (§20.9) cuando haga falta.
+- **El imperio y el reino vecino.** *Liavar* se nombra *Khomvros* (§72).
 
 ## 45. Nobleza, cargos y regencia
 
-Lote corto de léxico político. La distinción de fondo es entre **sangre** y **cargo**: ser noble es un estado que se hereda y consta en el Archivo; administrar una región es un cargo que se confiere y se puede retirar. Una misma persona puede tener ambos, uno o ninguno. Casi todo sale por composición de *threl*, *dreth*, *krun*, *krolv* y de los sufijos *-val*, *-ath* y *-av*; solo los dos títulos supremos reciben raíz propia (*vrakh* y *torm*, §45.3), porque derivarlos de *krun* o *skrun* los hacía parecer el mismo oficio con distinto papel.
+Lote corto de léxico político. La distinción de fondo, que propuso el autor, es entre **sangre** y **cargo**: ser noble es un estado que se hereda y consta en el Archivo; administrar una región es un cargo que se confiere y se puede retirar. Una misma persona puede tener ambos, uno o ninguno. Casi todo sale por composición de *threl*, *dreth*, *krun*, *krolv* y de los sufijos *-val*, *-ath* y *-av*; solo los dos títulos supremos reciben raíz propia (*vrakh* y *torm*, §45.3), porque derivarlos de *krun* o *skrun* los hacía parecer el mismo oficio con distinto papel.
 
 ### 45.1 Sangre: el noble
 
 **threlvalath** | _sustantivo_ | Noble de sangre: persona de un linaje registrado
 - threl + -val + -ath: «el/la del linaje registrado» (*threlval*, §20.5, más *-ath*, «el/la de», como en *krun-ath*, §20.5).
 - Es un estado, no un cargo: se tiene por nacimiento y no se ejerce. No lleva *-av*.
-- **Regla confirmada:** ser *threlvalath* exige que el linaje conste en el Archivo (que sea un *threlval*). Un *drethval* sin registro es una familia, no una casa noble. Ser noble de sangre no da derecho a la tierra ni al título (§47).
+- Confirmado por el autor: ser *threlvalath* exige que el linaje conste en el Archivo (que sea un *threlval*). Un *drethval* sin registro es una familia, no una casa noble. Ser noble de sangre no da derecho a la tierra ni al título (§47).
 
 ### 45.2 Territorio: el señor y el funcionario
 
@@ -5401,7 +5507,7 @@ Lote corto de léxico político. La distinción de fondo es entre **sangre** y *
 
 **krolvav** | _sustantivo_ | Funcionario civil de una unidad territorial (distrito, ciudad)
 - krolv (lugar de pertenencia, unidad organizativa, §26) + -av (cargo con autoridad, §18). Se nombra con un documento (*skrun*), se registra (*threl*) y no lleva deber de defensa. La región se dice *krolv vralv* («unidad grande»); su jurisdicción, *vralvnel* (§15).
-- **Rectificación:** *krolvav* no es el administrador de región; esa función es de *thakethrel*. Queda como el funcionario civil de rango menor.
+- Rectificación (v3.96): en la v3.94 *krolvav* se presentó como el administrador de región; se solapaba con *thakethrel*, que ya existía, así que queda como el funcionario civil de rango menor.
 
 ### 45.3 Soberano, heredero y regente
 
@@ -5421,7 +5527,7 @@ Lote corto de léxico político. La distinción de fondo es entre **sangre** y *
 **krunathav** | _sustantivo_ | Regente del Trono (gobierno interino)
 - krun-ath + -av: «quien ejerce (-av) el mando que otro porta (krun-ath)». Es transparente: el regente ejerce lo que el heredero tiene.
 - Es un cargo temporal por definición: termina cuando el *krun-ath* pasa a ejercer.
-- **Regente del Trono, no «Regente» a secas** (terminología registrada): en la documentación del reino, el *Regente* normal es un gobernador territorial; quien gobierna en una minoría o un interregno es el *Regente del Trono*. En el idioma las dos cosas quedan separadas por la propia forma: *thakethrel* (§15.2, señor territorial: lo que esa documentación llama Regente) y *krunathav* (el Regente del Trono). La **Regencia**, como período interino, se dice como los demás períodos (§44): ***nrath krunathav***, «el ciclo del regente del trono». **Regla confirmada.**
+- **Regente del Trono, no «Regente» a secas** (terminología de la documentación del autor): en el vault el *Regente* normal es un gobernador territorial; quien gobierna en una minoría o un interregno es el *Regente del Trono*. En el idioma las dos cosas quedan separadas por la propia forma: *thakethrel* (§15.2, señor territorial: lo que el vault llama Regente) y *krunathav* (el Regente del Trono). La **Regencia**, como período interino, se dice como los demás períodos (§44): ***nrath krunathav***, «el ciclo del regente del trono». Confirmada por el autor.
 
 ### 45.4 Resumen
 
@@ -5446,11 +5552,11 @@ El texto 16 («Decreto de regencia») tiene 7 líneas y 43 bloques. *vrakh* y *t
 
 - Confirmar si *threlvalath* exige registro (45.1).
 - Rangos intermedios entre *thakethrel* y los cargos de unidad: por ahora el tamaño de la *krolv* los distingue.
-- Nombres de los soberanos y dinastías concretos, a medida que se fijen.
+- Nombres de los soberanos y dinastías concretos, a medida que el autor los fije.
 
 ## 46. Servicio militar y rangos
 
-Kravenor es un reino de tamaño medio (como Polonia), con un ejército permanente reducido pero formado solo por élites, y con servicio militar obligatorio para todos. Para no inflar la infantería, el idioma distingue la población obligada del ejército que cuenta como tal. Todo sale por composición; no hay raíces ni glifos nuevos.
+Decisiones del autor: Kravenor es un reino de tamaño medio (como Polonia), con un ejército permanente reducido pero formado solo por élites, y con servicio militar obligatorio para todos. Para no inflar la infantería, el idioma distingue la población obligada del ejército que cuenta como tal. Todo sale por composición; no hay raíces ni glifos nuevos.
 
 ### 46.1 El servicio y sus tres estados
 
@@ -5463,7 +5569,7 @@ Kravenor es un reino de tamaño medio (como Polonia), con un ejército permanent
 
 - *thaketh* hace pareja con *thakethrel* (§15.2): el servicio tiene término; el título territorial, con *-rel*, no. La diferencia está dentro de las palabras.
 - Cuando un texto dice *thakav* se entiende de élite. La población movilizable aparece como *thakethis* o *thakethsilk*, no como *thakav*.
-- Tiempo de servicio: sin fijar.
+- Tiempo de servicio: sin fijar (queda a criterio del autor).
 
 ### 46.2 La escalera de rangos
 
@@ -5480,12 +5586,12 @@ Kravenor cuenta en base 5 (§14): *vrek* 5, *skolv* 25, *thurk* 125, *dralesk* 6
 | Comandante Supremo (mando operativo) | ***krunav vralv*** | «gran comandante»: el mando en campo de todo el ejército, bajo el *torm* |
 | General (legión o campaña, temporal) | *krunav* | la función de mandar en campo, sin rango fijo |
 
-- **Equivalencias con los términos de la documentación del reino** (propuesta: esa documentación no tiene escala coherente de rangos): cabo ≈ *vrekav* (5), sargento ≈ *skolvav* (25), capitán ≈ *thurkav* (125), coronel ≈ *draleskav* (625). Por encima, *krunav vralv* (Comandante Supremo) y *torm* (Mariscal). Los oficios con nombre propio (Arquimagos de Guerra, Maestre de Acero, Centinela de Espionaje, Capitán del Ala Negra) son cargos, no escalones; no se les da rango numérico.
+- **Equivalencias con los términos de la documentación del autor** (propuesta: el vault no tiene escala coherente de rangos): cabo ≈ *vrekav* (5), sargento ≈ *skolvav* (25), capitán ≈ *thurkav* (125), coronel ≈ *draleskav* (625). Por encima, *krunav vralv* (Comandante Supremo) y *torm* (Mariscal). Los oficios con nombre propio (Arquimagos de Guerra, Maestre de Acero, Centinela de Espionaje, Capitán del Ala Negra) son cargos, no escalones; no se les da rango numérico.
 - La misma escala por unidad sirve para caballería, marina y cuerpos especiales: el rango es el número de personas que se manda, y la unidad se cuenta por jinetes, tripulación o miembros. La doctrina naval y los puertos siguen sin existir en la documentación y no se inventan aquí.
 - El rango se deduce de la propia palabra; no hay una escalera de nombres arbitrarios que memorizar.
 - ***krunav*** sigue siendo la función de mandar en campo (comandante), con independencia del rango; no se pisa con la escalera.
 - Los oficios de apoyo conservan su cargo: *nathrekav* (médico), *threlkav* (escriba), *thakorn* (muralla).
-- El tamaño total del ejército queda sin fijar. Con 625 como unidad mayor basta para un ejército permanente reducido (por ejemplo 25 × 625 = 15 625). Si el ejército se amplía, se añade un nivel (*e-dralesk*, 3125) sin tocar lo demás.
+- El tamaño total del ejército queda sin fijar. Con 625 como unidad mayor basta para un ejército permanente reducido (por ejemplo 25 × 625 = 15 625). Si el autor lo amplía, se añade un nivel (*e-dralesk*, 3125) sin tocar lo demás.
 
 ### 46.3 Prueba (texto 17)
 
@@ -5493,7 +5599,7 @@ El texto 17 («Organización militar») tiene 6 líneas y 42 bloques. Las bandas
 
 ### 46.4 Qué falta
 
-- Duración del servicio militar y edad de ingreso, a decidir por la Corona.
+- Duración del servicio militar y edad de ingreso, a decidir por el autor.
 - Rangos y títulos de la caballería, la marina y los cuerpos especiales, si existen.
 - Insignias de rango (el sello de casa de §43 no aplica a la milicia).
 
@@ -5515,7 +5621,7 @@ El texto 17 («Organización militar») tiene 6 líneas y 42 bloques. Las bandas
 
 ## 47. Sucesión por confirmación
 
-**Un hijo puede suceder a su padre si la Corona lo confirma tras medirlo; no puede heredar de él.** Si el reino decide que el hijo no sirve, la casa conserva el apellido y pierde la tierra. Una casa estable da más incentivos para la reinscripción, pero no es un derecho. Es coherente con el resto del idioma: solo se nombra lo que tiene consecuencia operativa (§23.1), y aquí lo operativo es el registro, no la sangre.
+Regla del autor: **un hijo puede suceder a su padre si la Corona lo confirma tras medirlo; no puede heredar de él.** Si el reino decide que el hijo no sirve, la casa conserva el apellido y pierde la tierra. Una casa estable da más incentivos para la reinscripción, pero no es un derecho. Es coherente con el resto del idioma: solo se nombra lo que tiene consecuencia operativa (§23.1), y aquí lo operativo es el registro, no la sangre.
 
 ### 47.1 Qué se hereda y qué no
 
@@ -5536,21 +5642,21 @@ El texto 17 («Organización militar») tiene 6 líneas y 42 bloques. Las bandas
 
 ### 47.3 Efectos sobre lo ya definido
 
-- *threlval* y *krun-ath* quedan con la glosa de §20.5: registro del nombre, no derecho de sucesión.
+- *threlval* y *krun-ath* quedan con la glosa de la v3.97 (§20.5): registro del nombre, no derecho de sucesión.
 - *emkkrunath* (§20.5) se lee ahora «candidatura fracturada»: sucesión rota o no confirmada.
 - *krunathav* (regente, §45.3): sin cambios en su forma. Su glosa sigue siendo «ejerce el mando que otro porta», con *krun-ath* como candidato aún no confirmado.
 
 ### 47.4 La Corona también se mide
 
-**La misma regla rige para la Corona.** El soberano no manda por sangre, sino mientras el sistema funcione («nadie ejerce poder para el que no ha sido medido; la sangre no sustituye al examen», Carta del Reino). No lo mide otro rey ni lo mide el Consejo votando: lo mide **el sistema**, formado por el Registro, el Alto Tribunal, los Veedores, la Sombra y la Carta. El Consejo solo aporta la información con la que se mide (§48). Al rey lo sostiene que nadie haya demostrado poder hacerlo mejor.
+Regla del autor: **la misma regla rige para la Corona.** El soberano no manda por sangre, sino mientras el sistema funcione («nadie ejerce poder para el que no ha sido medido; la sangre no sustituye al examen», Carta del Reino). No lo mide otro rey ni lo mide el Consejo votando: lo mide **el sistema**, formado por el Registro, el Alto Tribunal, los Veedores, la Sombra y la Carta. El Consejo solo aporta la información con la que se mide (§48). Al rey lo sostiene que nadie haya demostrado poder hacerlo mejor.
 
 - El heredero (*krun-ath*) se elige por mérito, se entrena y el soberano saliente lo confirma; la Corona confirma al heredero.
 - En el idioma se dice con las mismas piezas: *vrakh vrek-r-t* («el soberano es medido de continuo»). El agente no hace falta; el sistema es el que mide.
-- **Rectificación:** el Registro mide a la Corona; el Consejo no mide, asesora.
+- Rectificación (v3.99): en la v3.98 se dijo que el Registro y el Consejo medían a la Corona; el Consejo no mide, asesora.
 
 ### 47.5 Quién lleva la tierra mientras tanto
 
-Al morir el titular, **la tierra vuelve al Estado**: *krolv vrakh-el drilv-s-t* («la tierra fue transferida a la Corona»; *drilv*, §26, con destino en *-el*). El Registro debería inscribir quién la lleva hasta la confirmación. **Este intervalo es un vacío declarado:** no está fijado si lo cubre un intendente, un regente interino o un familiar, y el idioma no lo decide por su cuenta. Hay una forma ya disponible si se elige un regente: *krunathav* (§45.3).
+Al morir el titular, **la tierra vuelve al Estado**: *krolv vrakh-el drilv-s-t* («la tierra fue transferida a la Corona»; *drilv*, §26, con destino en *-el*). El Registro debería inscribir quién la lleva hasta la confirmación. **Este intervalo es un vacío declarado:** el autor no ha fijado si lo cubre un intendente, un regente interino o un familiar, y el idioma no lo decide por él. Hay una forma ya disponible si se elige un regente: *krunathav* (§45.3).
 
 ### 47.6 Las tres vías de la medición
 
@@ -5571,7 +5677,7 @@ Al morir el titular, **la tierra vuelve al Estado**: *krolv vrakh-el drilv-s-t* 
 
 El texto 19 («Medición y Corona») tiene 4 líneas y 18 bloques: las tres vías, la Corona medida y la tierra que vuelve al Estado. El texto 18 («Sucesión por confirmación») sigue como prueba del caso del hijo confirmado y del no confirmado.
 
-Pendientes (decisiones de trama, no huecos de vocabulario; no se llenan con palabras):
+Pendientes (decisiones de trama del autor, no huecos de vocabulario; no se llenan con palabras):
 - Quién administra la tierra entre la muerte del titular y la confirmación del sucesor.
 - Quién convoca y administra el EGTR y cómo el resultado se convierte en cargo.
 - Duración y métricas de la observación en la Cámara del Umbral; quién escribe la Lista de Eficiencia.
@@ -5581,7 +5687,7 @@ Pendientes (decisiones de trama, no huecos de vocabulario; no se llenan con pala
 
 ## 48. Instituciones del reino
 
-**Decisión del Archivo:** las instituciones, cuerpos y cargos del reino sí tienen nombre en el idioma. Todo sale por composición con raíces existentes; la única raíz nueva es **thrulk** (magia). Las instituciones y su funcionamiento se definen en la documentación del reino; aquí solo se fija cómo se llaman. «Alto» se omite (el cargo supremo ya es el único de su clase) y, si hace falta marcarlo, se añade *vralv*.
+Decisión del autor: las instituciones, cuerpos y cargos del reino sí tienen nombre en el idioma. Todo sale por composición con raíces existentes; la única raíz nueva es **thrulk** (magia). Las instituciones y su funcionamiento los define el autor en su propia documentación; aquí solo se fija cómo se llaman. «Alto» se omite (el cargo supremo ya es el único de su clase) y, si hace falta marcarlo, se añade *vralv*.
 
 ### 48.1 Tabla de instituciones
 
@@ -5605,8 +5711,8 @@ Pendientes (decisiones de trama, no huecos de vocabulario; no se llenan con pala
 ### 48.2 El Consejo y los consejeros
 
 **tolval** | _sustantivo_ | Consejo: cuerpo asesor que informa y recomienda, sin decidir
-- tolv (señalar, §15.2) + -val. Funciones que le asigna la Corona: informar, analizar, proyectar, recomendar, proponer, recibir informes, archivar, convocar. **No** vota, gobierna, legisla, ejecuta ni decide; la decisión es del rey. Se dice *tolval ek-krun*.
-- **tolvalath** es el consejero («el del Consejo»), y el ámbito se pone detrás: ***tolvalath thak*** (Guerra), ***tolvalath graskon*** (Finanzas), ***tolvalath kraneth*** (Judicial), ***tolvalath thrulk*** (Arcano). El Alto Consejo de Eficiencia es *tolval mek* («el consejo de lo operativo»). El **Consejo Militar** es ***tolval thakav*** («el consejo de los guerreros»): distinto del Alto Consejo, donde el Consejero de Guerra (*tolvalath thak*) solo asesora. Nombre por composición, sin raíz nueva; queda disponible aunque no se use todavía.
+- tolv (señalar, §15.2) + -val. Funciones que le da el autor: informar, analizar, proyectar, recomendar, proponer, recibir informes, archivar, convocar. **No** vota, gobierna, legisla, ejecuta ni decide; la decisión es del rey. Se dice *tolval ek-krun*.
+- **tolvalath** es el consejero («el del Consejo»), y el ámbito se pone detrás: ***tolvalath thak*** (Guerra), ***tolvalath graskon*** (Finanzas), ***tolvalath kraneth*** (Judicial), ***tolvalath thrulk*** (Arcano). El Alto Consejo de Eficiencia es *tolval mek* («el consejo de lo operativo»). El **Consejo Militar** es ***tolval thakav*** («el consejo de los guerreros»): distinto del Alto Consejo, donde el Consejero de Guerra (*tolvalath thak*) solo asesora. Nombre por composición, sin raíz nueva; el autor lo pidió aunque no se use todavía.
 
 **thrulk** | _sustantivo_ | Magia, fuerza que opera fuera de lo verificable
 - Raíz nueva (familia *thr-*, glifo 124304). Ataque *thr-* válido, coda *lk* descendente; distancia ≥2 de toda raíz existente (las más cercanas: *khulk*, *skrulk*).
@@ -5633,7 +5739,7 @@ Distancias de seguridad: *vrekath* y *vrekav* (jefe de cinco, §46) quedan a dos
 
 La Carta del Reino como ley fundamental distinta del *Threleth*, y el interregno como institución (el Regente del Trono ya es *krunathav* y la Regencia como período, *nrath krunathav*, §45.3). Los pendientes de trama del §47.7 no se tocan.
 
-**A largo plazo (decisión de la Corona; dependen de la organización del reino, no de la lengua):** la marina (doctrina, rangos, puertos), la duración del servicio militar (*thaketh*) y el ciclo de alistamiento. Las insignias de rango se definirán más adelante. Hasta entonces no se crea ninguna forma para ellos.
+**A largo plazo (decisión del autor; dependen del worldbuilding, no de la lengua):** la marina (doctrina, rangos, puertos), la duración del servicio militar (*thaketh*) y el ciclo de alistamiento. Las insignias de rango las hará el autor más adelante. Hasta entonces no se crea ninguna forma para ellos.
 
 ### 48.5 Prueba (texto 21) y entradas
 
@@ -5667,7 +5773,7 @@ El texto 21 («Instituciones») tiene 5 líneas y 29 bloques. Las bandas de tres
 
 ## 49. Monturas del reino
 
-Tres monturas ya descritas en las láminas, nombradas ahora en kravkhel. Se ignoran las menciones antiguas a *Ashencrest* y los nombres en español de las láminas. Todas son *thelk* (gran herbívoro, §35) con un calificativo, sin raíces nuevas: el nombre dice el rasgo que distingue a cada una.
+Tres monturas que el autor tenía ideadas (con láminas), nombradas ahora en kravkhel. Se ignoran las menciones antiguas a *Ashencrest* y los nombres en español de las láminas. Todas son *thelk* (gran herbívoro, §35) con un calificativo, sin raíces nuevas: el nombre dice el rasgo que distingue a cada una.
 
 | Montura | Forma | Composición | Rasgos de la lámina |
 |---|---|---|---|
@@ -5678,7 +5784,7 @@ Tres monturas ya descritas en las láminas, nombradas ahora en kravkhel. Se igno
 - La elección de la raíz refleja el resto del vocabulario del reino: *skok-* es el de *Skokthak* (la vigía de señales), *vrurn-* el de *Vrurnthak* (asedio y herrería pesada) y *krumk* es «fuego, llama» (§31), por las venas de brasa.
 - Se escriben como cadena de dos raíces, como *vrakhtorm* o *skulnath*; no reciben glifo propio.
 - **thelkath** («el del *thelk*»): jinete, guerrero montado. *thelk* + *-ath*, como *krun-ath*. No se usa *thelkav* porque quedaría a un solo segmento de *threlkav* (escriba médico).
-- Resuelve una contradicción de la documentación del reino: la caballería de choque puede ser **pesada** (jinetes de *vrurnthelk*, la montura acorazada) y a la vez haber una **ligera y muy móvil** (jinetes de *skokthelk*). El *krumkthelk* queda para mensajeros y comandantes reales. Los *Midnight Dragons* son guerreros montados, no dragones, y encajan sobre todo como *thelkath* de *vrurnthelk*.
+- Resuelve una contradicción de la documentación del autor: la caballería de choque puede ser **pesada** (jinetes de *vrurnthelk*, la montura acorazada) y a la vez haber una **ligera y muy móvil** (jinetes de *skokthelk*). El *krumkthelk* queda para mensajeros y comandantes reales. Los *Midnight Dragons* son guerreros montados, no dragones, y encajan sobre todo como *thelkath* de *vrurnthelk*.
 - Texto 22 («Monturas»): 2 líneas y 13 bloques.
 
 **thelkath** | _sustantivo_ | Jinete, guerrero montado
@@ -5691,7 +5797,7 @@ Tres monturas ya descritas en las láminas, nombradas ahora en kravkhel. Se igno
 
 ## 50. Matices regionales de las estaciones
 
-Las tres estaciones de §40.7 (Deshielo, Reseca, Frío) valen para todo el reino; las regiones las modifican. Los matices son regionales; aquí se fija cómo se dicen, sin raíces nuevas y sin crear estaciones nuevas. El calendario sigue siendo uno solo (§40): el matiz describe cómo se vive la estación, no cuándo empieza.
+Las tres estaciones de §40.7 (Deshielo, Reseca, Frío) valen para todo el reino; las regiones las modifican. Los matices son del autor; aquí se fija cómo se dicen, sin raíces nuevas y sin crear estaciones nuevas. El calendario sigue siendo uno solo (§40): el matiz describe cómo se vive la estación, no cuándo empieza.
 
 ### 50.1 Cómo se dice
 
@@ -5699,7 +5805,7 @@ El patrón es **[región]-an nrath [estación] [modificador]**: «en [región], 
 
 ### 50.2 Tres regiones
 
-Nombres kravkhel propuestos para las regiones, pendientes de confirmación:
+Nombres kravkhel propuestos para las regiones, pendientes de confirmación del autor:
 
 | Región | Forma | Composición |
 |---|---|---|
@@ -5709,7 +5815,7 @@ Nombres kravkhel propuestos para las regiones, pendientes de confirmación:
 
 ### 50.3 Los matices
 
-| Región | Matiz regional | Se dice |
+| Región | Matiz del autor | Se dice |
 |---|---|---|
 | **Páramos** | Frío más duro | *tholorn-an nrath thulv vralv* |
 | | Reseca más polvorienta | *tholorn-an nrath ek-veldrev skerkgrask* |
@@ -5730,7 +5836,7 @@ El texto 23 («Matices regionales») tiene 3 líneas y 37 bloques.
 
 ## 51. Informar (raíz thresk)
 
-La prueba del texto 24 (orden de movilización) mostró que *thosk* («decir») cargaba con demasiado: decir, informar a la autoridad y ordenar de viva voz. El Consejo necesitaba un verbo propio, porque su función es informar sin decidir (§48). **Decisión:** crear una raíz.
+La prueba del texto 24 (orden de movilización) mostró que *thosk* («decir») cargaba con demasiado: decir, informar a la autoridad y ordenar de viva voz. El Consejo necesitaba un verbo propio, porque su función es informar sin decidir (§48). Decisión del autor: crear una raíz.
 
 ### 51.1 La raíz
 
@@ -5755,7 +5861,7 @@ Texto 24 actualizado: las dos líneas del Consejo usan *thresk* y la entrega de 
 
 ## 52. Verbos cotidianos y oficios (por composición)
 
-La revisión de huecos tras el texto 24 mostró que el idioma cubre bien lo militar y lo institucional, pero le faltaban verbos de la vida diaria y nombres de oficios civiles. **Decisión:** hacer ambos lotes. **Casi todo sale de raíces y mecanismos ya definidos**: las seis formas nominales de §52.2 son derivadas, con glifos por composición. Las únicas raíces nuevas son *grelv* y *stis* (§52.5), añadidas para ello.
+La revisión de huecos tras el texto 24 mostró que el idioma cubre bien lo militar y lo institucional, pero le faltaban verbos de la vida diaria y nombres de oficios civiles. Decisión del autor: hacer ambos lotes. **Casi todo sale de raíces y mecanismos ya definidos**: las seis formas nominales de §52.2 son derivadas, con glifos por composición. Las únicas raíces nuevas son *grelv* y *stis* (§52.5), añadidas por decisión del autor.
 
 ### 52.1 Verbos cotidianos
 
@@ -5781,9 +5887,9 @@ La revisión de huecos tras el texto 24 mostró que el idioma cubre bien lo mili
 | decir en voz alta | *thosk vralv* | gradador pospuesto al verbo |
 | decir en voz baja | *thosk keth* | gradador pospuesto al verbo |
 
-**Regla que introduce este lote.** Los gradadores *vralv* («grande, más») y *keth* («poco») pospuestos a un verbo conjugado modulan su intensidad, igual que pospuestos al sustantivo (§11). Es la única regla gramatical nueva de este lote.
+**Regla que introduce este lote.** Los gradadores *vralv* («grande, más») y *keth* («poco») pospuestos a un verbo conjugado modulan su intensidad, igual que pospuestos al sustantivo (§11). Es la única regla gramatical nueva de esta versión, propuesta por el autor a su revisión.
 
-**Sin forma por ahora:** *lavar* (falta «limpio» y no hay raíz que lo sugiera) y *llorar* (pertenece al léxico del afecto, que se decide aparte).
+**Sin forma por ahora:** *lavar* (falta «limpio» y no hay raíz que lo sugiera) y *llorar* (pertenece al léxico del afecto, que el autor decide aparte).
 
 ### 52.2 Oficios
 
@@ -5807,17 +5913,17 @@ Sin palabras nuevas, con las que ya existían:
 
 ### 52.4 Qué sigue sin forma
 
-Préstamo, cazador, artesano en general. Para cazador queda *vamkav* en el uso militar (tirador). Quien quiera un nombre propio para estos oficios lo decide después.
+Préstamo y artesano en general (el cazador ya tiene forma: §69.1). Para cazador queda *vamkav* en el uso militar (tirador). Quien quiera un nombre propio para estos oficios lo decide después.
 
 ### 52.5 Dos raíces para la voz (grelv, stis)
 
-Se fija forma propia para *gritar* y *susurrar*, y *thosk vralv* / *thosk keth* quedan como «en voz alta» y «en voz baja». Razón: en campo, quien está lejos necesita una señal inequívoca para que alguien grite, y en operaciones una palabra corta basta para una conversación silenciosa; una frase de dos palabras con un gradador se pierde.
+El autor pidió que *gritar* y *susurrar* tengan forma propia y que *thosk vralv* / *thosk keth* queden como «en voz alta» y «en voz baja». Razón: en campo, quien está lejos necesita una señal inequívoca para que alguien grite, y en operaciones una palabra corta basta para una conversación silenciosa; una frase de dos palabras con un gradador se pierde.
 
 **grelv** | _verbo_ | Gritar: emitir la voz a plena fuerza para ser oído a distancia o dar la alarma
 **stis** | _verbo_ | Susurrar: hablar en voz apenas audible; comunicación silenciosa y breve
 
-- *grelv*: ataque *gr-* válido, coda *lv* descendente. A dos segmentos de *drev*, *drilv*, *grilk*, *krev* y *krolv*; a tres de *thresk* y a cinco de *thosk*, para que no se confunda con los verbos de decir. Glifo **133021**. Sustituye a *skremk*, descartado por sonar a la palabra inglesa *scream*.
-- *stis*: ataque *st-* (reservado), cierra en *s*. A dos segmentos de *sil*, *skir*, *skisk*, *stev* y *stirn*; a cuatro de *thosk* y *thresk*. Glifo **452213**. La forma sibilante imita el sonido.
+- *grelv*: ataque *gr-* válido, coda *lv* descendente. A dos segmentos de *drev*, *drilv*, *grilk*, *krev* y *krolv*; a tres de *thresk* y a cinco de *thosk*, para que no se confunda con los verbos de decir. Glifo **133021**. Sustituye a *skremk* (v3.110), que se descartó por sonar a la palabra inglesa *scream*.
+- *stis*: ataque *st-* (reservado desde v3.66), cierra en *s*. A dos segmentos de *sil*, *skir*, *skisk*, *stev* y *stirn*; a cuatro de *thosk* y *thresk*. Glifo **452213**. La forma sibilante imita el sonido.
 - Validador de glifos sin errores (132 glifos).
 - *thosk vralv* y *thosk keth* siguen válidos como grado de volumen de una frase dicha («decirlo fuerte», «decirlo bajo»); *grelv* y *stis* son los verbos de la señal y del silencio.
 - Uso: *dravik grelv-s-v: krumk.* («el hijo gritó: ¡fuego!»); *thakav stis-s-v.* («el guerrero susurró»).
@@ -5874,7 +5980,7 @@ Segundo lote civil por derivación. **No hay raíces nuevas.** Sigue el criterio
 | Español | Forma | Lectura |
 |---|---|---|
 | Sano | *mek* | «operativo» |
-| Enfermo | *dran* | «degradado», requiere intervención (§18.1); *groth* si es grave. En vez de *ek-mek* |
+| Enfermo | *dran* | «degradado», requiere intervención (§18.1); *groth* si es grave. Desde v3.124, en vez de *ek-mek* |
 | Enfermedad | *grothnel* | «proceso de fallo» (derivado) |
 | Fiebre | *krarn thakval* | «el calor del torso» |
 
@@ -5893,8 +5999,8 @@ Los cuatro pasan la fonotaxis de §17 y quedan a dos o más segmentos de cualqui
 
 - **Pan, carne, sopa, leche, cerveza:** el idioma no nombra alimentos por sustancia (§21.1). Se dicen por estado y origen: *vros tharn-s* («ración cocinada»), *vros-ir* («de caza»).
 - **Veneno, dolor, préstamo:** no hay forma limpia sin raíz nueva (*emk* + *-nel* da un grupo de tres consonantes). Quedan pendientes.
-- **Río, lago, mar, isla, puente, desierto:** resueltos en §54 con la geografía registrada del reino (no hay río, lago, isla ni desierto; sí mar y puentes).
-- **Afecto y arte, creencia:** queda abierto (§52). El crimen y el castigo se resolvieron en §55, en forma general.
+- **Río, lago, mar, isla, puente, desierto:** resueltos en §54 con el canon geográfico del vault (no hay río, lago, isla ni desierto; sí mar y puentes).
+- **Afecto y arte, creencia:** decisión del autor (§52). El crimen y el castigo se resolvieron en §55, en forma general.
 
 ### 53.7 Prueba (texto 26)
 
@@ -5902,11 +6008,11 @@ Texto 26, «La posada» (14 líneas): viaje, posada, lámpara, llave, pago, enfe
 
 ## 54. Geografía de Kravenor
 
-La geografía registrada del reino tiene cinco biomas, el agua casi siempre subterránea y varias categorías que **no existen** en Kravenor. Este apartado alinea la lengua con ese registro. **No hay raíces ni derivados nuevos**: todo son frases de núcleo y modificador, en el estilo de §38 y §53, con raíces ya definidas.
+El autor compartió el resumen geográfico de su vault: cinco biomas, el agua casi siempre subterránea y varias categorías que **no existen** en Kravenor. Este apartado alinea la lengua con ese canon. **No hay raíces ni derivados nuevos**: todo son frases de núcleo y modificador, en el estilo de §38 y §53, con raíces ya definidas.
 
 ### 54.1 Los cinco biomas
 
-| Bioma | Forma | Lectura | Forma completa |
+| Bioma (vault) | Forma | Lectura | Forma completa |
 |---|---|---|---|
 | I · Meseta Umbría | *skorn vruth* | «la altura negra» (colinas y terrazas de basalto) | — |
 | II · Páramos Cenicientos | *tholorn* (§50) | llanura abierta sin límite visible | *tholorn skrel*, «la llanura gris» |
@@ -5953,7 +6059,7 @@ Texto 27, «Informe de campo: Barrancos», recorre tres biomas y el agua subterr
 
 ## 55. Delito, culpa y castigo (capa general)
 
-Este vocabulario se fija en forma general, porque el sistema legal del reino aún no está cerrado. Por eso **no se define ningún procedimiento ni ninguna pena concreta**: solo los conceptos, de modo que valgan cualquiera que sea el sistema final (multa, prisión, destierro u otro). No hay raíces nuevas; salen de cinco ejes ya existentes: la norma (*kraneth*), la ruptura (*emk*), la deuda (*drilveth*), la confirmación (*mek*) y la restricción (*dran*).
+El autor pidió este vocabulario en forma general, porque aún no ha cerrado el sistema legal del reino. Por eso **no se define ningún procedimiento ni ninguna pena concreta**: solo los conceptos, de modo que valgan cualquiera que sea el sistema final (multa, prisión, destierro u otro). No hay raíces nuevas; salen de cinco ejes ya existentes: la norma (*kraneth*), la ruptura (*emk*), la deuda (*drilveth*), la confirmación (*mek*) y la restricción (*dran*).
 
 ### 55.1 Delito y estado de culpa
 
@@ -5992,9 +6098,9 @@ Este vocabulario se fija en forma general, porque el sistema legal del reino aú
 | Perdón, indulto | *drilveth thar-s* | «la deuda se cerró» |
 | Prisión | *dranorv* | «instalación de restricción» (derivado) |
 | Encarcelar | *dran-s-v-ev* | *dran*, restringir, con Agente y Paciente |
-| Liberar | *dran-sk vel-s-v-ev* | «hacer avanzar desde la restricción»; en vez de *ek-dran-s-v-ev* |
+| Liberar | *dran-sk vel-s-v-ev* | «hacer avanzar desde la restricción»; desde v3.124, en vez de *ek-dran-s-v-ev* |
 | Desterrar | *ek-krolv-s-ev* | «quedó sin adscripción» (*krolv*, §26.3) |
-| Robar | *grist* | raíz nueva: tomar lo ajeno sin derecho. En vez de *drilv ek-mek* y *drilv ek-skruneth*, que eran demasiado amplias: «sin norma» abarca cualquier infracción |
+| Robar | *grist* | raíz nueva (v3.124): tomar lo ajeno sin derecho. En vez de *drilv ek-mek* (v3.114) y *drilv ek-skruneth* (v3.124), que eran demasiado amplias: «sin norma» abarca cualquier infracción |
 | Ladrón | *gristav* | *grist* + *-av* |
 | Contrabando | *drilvnel vorl* | intercambio «a oscuras», no verificado (§32) |
 | Contrabandista | *drilvav vorl* | mercader a oscuras |
@@ -6008,11 +6114,11 @@ La lectura de «castigo» como **deuda** (*drilveth*) es deliberada: el Archivo 
 
 **gristav** | _sustantivo_ | Ladrón: grist + -av
 
-*grist* queda a dos o más segmentos de toda raíz existente (los más próximos son *grask*, *grusk*, *grilk*, *thist*, *thrast* y *drost*) y su glifo pasa el validador (136 glifos). Se descartaron *drilv ek-skruneth*, *drilv ek-mek* y *drilv vorl* por demasiado amplias. El robo con violencia se dice *grist* + *skev* en frase, sin forma nueva. Se fija *grist* y se propone *drilv vorl* para el contrabando y el soborno: *vorl* es lo no verificado, y un intercambio o un pago a oscuras es justo eso. Sin raíces nuevas.
+*grist* queda a dos o más segmentos de toda raíz existente (los más próximos son *grask*, *grusk*, *grilk*, *thist*, *thrast* y *drost*) y su glifo pasa el validador (136 glifos). Se descartaron *drilv ek-skruneth*, *drilv ek-mek* y *drilv vorl* por demasiado amplias. El robo con violencia se dice *grist* + *skev* en frase, sin forma nueva. El autor aceptó *grist* (v3.124) y propuso *drilv vorl* para el contrabando y el soborno: *vorl* es lo no verificado, y un intercambio o un pago a oscuras es justo eso. Sin raíces nuevas.
 
 ### 55.4 Lo que se deja abierto
 
-El sistema legal lo decide la Corona. Quedan sin forma, a propósito: qué penas existen, quién juzga cada clase de delito, cómo se apela, la pena capital, los plazos y la jerarquía de tribunales. Cuando el sistema esté cerrado, este vocabulario sirve de base y se amplía por composición.
+El autor decide el sistema legal. Quedan sin forma, a propósito: qué penas existen, quién juzga cada clase de delito, cómo se apela, la pena capital, los plazos y la jerarquía de tribunales. Cuando el sistema esté cerrado, este vocabulario sirve de base y se amplía por composición.
 
 ### 55.5 Derivados nuevos
 
@@ -6029,7 +6135,7 @@ Texto 28, «Acta de juicio» (11 líneas): un caso de infracción y otro de inoc
 
 ## 56. Lo divino y el culto (capa general)
 
-Se fijan palabras básicas para dios, dioses, iglesia y similares; las creencias concretas se deciden aparte. Esta sección da solo el vocabulario mínimo, **sin fijar ninguna teología**: cuántos dioses hay, qué hacen, qué se cree sobre el alma o la muerte, y cómo se organiza el clero quedan abiertos. Hay **una raíz nueva** (*khom*) y cuatro derivados.
+El autor pidió palabras básicas para dios, dioses, iglesia y similares, aunque las creencias concretas las decide él después. Esta sección da solo el vocabulario mínimo, **sin fijar ninguna teología**: cuántos dioses hay, qué hacen, qué se cree sobre el alma o la muerte, y cómo se organiza el clero quedan abiertos. Hay **una raíz nueva** (*khom*) y cuatro derivados.
 
 ### 56.1 La raíz khom
 
@@ -6068,7 +6174,7 @@ Se fijan palabras básicas para dios, dioses, iglesia y similares; las creencias
 
 ### 56.4 Lo que se deja abierto
 
-Quedan sin forma, a propósito: alma o espíritu, más allá, milagro, bendición y maldición, herejía y ateo, jerarquía clerical, panteón y órdenes religiosas, fe como virtud, y la relación entre *khom* y *thrulk*. Cuando se cierren las creencias, esto se amplía por composición. *tharkrolv* y los ritos funerarios de §33 siguen siendo neutros.
+Quedan sin forma, a propósito: alma o espíritu, más allá, milagro, bendición y maldición, herejía y ateo, jerarquía clerical, panteón y órdenes religiosas, fe como virtud, y la relación entre *khom* y *thrulk*. Cuando el autor cierre las creencias, esto se amplía por composición. *tharkrolv* y los ritos funerarios de §33 siguen siendo neutros.
 
 ### 56.5 Prueba (texto 29)
 
@@ -6192,7 +6298,7 @@ Con las posposiciones de §7: *-sk* «desde» y *-el* «hasta, hacia». *nrath t
 
 ### 58.3 Frecuencia: la raíz nruv («vez»)
 
-Para contar veces y decir «siempre» y «nunca» hacía falta un nombre de «vez, ocasión». Se probó *vran* («ahora») con ese uso y se descartó: «todos los ahoras» no funciona como siempre o nunca. Por eso hay una **raíz nueva**:
+Para contar veces y decir «siempre» y «nunca» hacía falta un nombre de «vez, ocasión». En v3.124 se probó *vran* («ahora») con ese uso y el autor lo descartó: «todos los ahoras» no funciona como siempre o nunca. Por eso hay una **raíz nueva**:
 
 **nruv** | _sustantivo_ | Vez, ocasión: cada ocurrencia de un hecho (glifo 343031)
 
@@ -6227,7 +6333,7 @@ Texto 30, «Relevo de guardia» (9 líneas): ayer, anteayer, hoy, mañana y la p
 
 ## 59. Conflicto: combate, victoria, rendición (capa general)
 
-Este lote de conflicto sigue al de tiempo relativo. Sale **sin raíces nuevas**, de ocho ejes que ya existían: atacar (*skev*), defender (*thak*), amenaza y enemigo (*krork*, *krorkav*), repliegue (*dravel*), brecha (*nrak*), la escala mek/dran/groth (§18.1), transferir (*drilv*) y desplazarse rápido (*skok*). No se define ninguna doctrina ni ningún tipo de guerra concreto, porque eso depende de la organización del reino.
+El autor pidió el lote de conflicto tras el de tiempo relativo. Sale **sin raíces nuevas**, de ocho ejes que ya existían: atacar (*skev*), defender (*thak*), amenaza y enemigo (*krork*, *krorkav*), repliegue (*dravel*), brecha (*nrak*), la escala mek/dran/groth (§18.1), transferir (*drilv*) y desplazarse rápido (*skok*). No se define ninguna doctrina ni ningún tipo de guerra concreto, porque eso depende de su worldbuilding.
 
 ### 59.1 Combate, batalla, guerra, paz
 
@@ -6278,7 +6384,7 @@ La distinción entre retirarse y huir es la que ya marcaba §15: el repliegue es
 
 ### 59.5 Lo que se deja abierto
 
-Sin forma por ahora: asedio, emboscada, refuerzo, espía, tratado de paz, prisionero de guerra, tipos de unidad en combate, botín. Se resuelven por frase cuando un texto los pida. La **doctrina** (qué se considera victoria, cuándo se rinde un ejército, cómo se trata a los capturados) es de la Corona; esta sección solo da la lengua.
+Sin forma por ahora: asedio, emboscada, refuerzo, espía, tipos de unidad en combate, botín. Se resuelven por frase cuando un texto los pida. El tratado de paz y el prisionero de guerra ya tienen forma (§70). La **doctrina** (qué se considera victoria, cuándo se rinde un ejército, cómo se trata a los capturados) es del autor; esta sección solo da la lengua.
 
 ### 59.6 Prueba (texto 31)
 
@@ -6302,7 +6408,7 @@ Un enunciado se mide como cualquier otra cosa en el idioma: confirmado, degradad
 | Incierto, no sabido | *vorl* | ya existía (§7) |
 | Enunciado verdadero / dudoso / falso | *thosk mek* / *thosk dran* / *thosk groth* | decir + estado |
 | Mentira | *thoskorn groth* | lo dicho, falso (§52.1) |
-| Mentir | *groth thosk* | «decir lo falso». Sustituye a *thosk ek-mek* de §31.2, porque §18.2 prefiere clasificar con la escala y no negar |
+| Mentir | *groth thosk* | «decir lo falso». Sustituye a *thosk ek-mek* de §31.2 (v3.124), porque §18.2 prefiere clasificar con la escala y no negar |
 | Mentir a sabiendas | *groth thosk-s-m, nalk-r-m* | se declara aparte que se sabía |
 | Engañar | *groth thosk-s-v-ev* | decir lo falso a alguien |
 | Persona de fiar | *evnath mek* | |
@@ -6316,7 +6422,7 @@ Un enunciado se mide como cualquier otra cosa en el idioma: confirmado, degradad
 
 ### 60.2 Vida
 
-La vida se dice con la cópula de §12.5, que ya abre y sigue la existencia: nacer es *tek-s* (§30.1) y vivir es su curso, *tek-r*. La muerte sigue siendo *thar* (§22.7). La vida no se dice con *ek-thar*: *thar* ya tiene tres lecturas (detenerse, cerrar o bloquear, cese final) y *ek-thar* sumaba «no cerrado»; se descartó.
+La vida se dice con la cópula de §12.5, que ya abre y sigue la existencia: nacer es *tek-s* (§30.1) y vivir es su curso, *tek-r*. La muerte sigue siendo *thar* (§22.7). Antes (v3.119) la vida era *ek-thar*, pero *thar* ya tiene tres lecturas (detenerse, cerrar o bloquear, cese final) y *ek-thar* sumaba «no cerrado»; el autor lo descartó.
 
 | Español | Forma | Nota |
 |---|---|---|
@@ -6344,7 +6450,7 @@ El idioma nombra por función, así que la suciedad es un estado degradado.
 | Lavar | *vel-ir mek-s-v-ev* | «con agua» (*-ir*, mediante) |
 | Ropa sucia | *stulkorn dran* | |
 
-Esto cierra el «lavar», que estaba pendiente. *mek-s-v-ev* también puede leerse «confirmar a alguien»: el contexto y el objeto lo distinguen (un objeto material, «limpiar»; un documento o una persona, «confirmar»).
+Esto cierra el «lavar» que estaba abierto desde v3.109. *mek-s-v-ev* también puede leerse «confirmar a alguien»: el contexto y el objeto lo distinguen (un objeto material, «limpiar»; un documento o una persona, «confirmar»).
 
 ### 60.4 Rico y pobre
 
@@ -6358,7 +6464,7 @@ Esto cierra el «lavar», que estaba pendiente. *mek-s-v-ev* también puede leer
 
 ### 60.5 Lo que se deja abierto
 
-Sin forma por ahora: honor y deshonra, secreto, espía, culpa y vergüenza (afecto, que se decide aparte), arte y belleza (idem), salud mental, y el nombre de las clases sociales como tales.
+Sin forma por ahora: honor y deshonra, secreto, espía, culpa y vergüenza (afecto, que decide el autor), arte y belleza (idem), salud mental, y el nombre de las clases sociales como tales.
 
 ### 60.6 Prueba (texto 32)
 
@@ -6368,7 +6474,7 @@ Texto 32, «En el mercado, otra vez» (8 líneas): una declaración, su contradi
 
 ## 61. Arte: música, imagen y estilos
 
-Se fijan conceptos de arte con alcance amplio: música, pintura, dibujo, cuadros, estilos (clásica, groove, jazz, noir, callejera), himnos y propaganda. Sale con **dos raíces nuevas** y el resto por derivación y por frase. Lo que el idioma ya decía de sí mismo ayuda: *stirn* es «la actividad sin informe» (§34), y el arte cae del mismo lado, el de lo no operativo. Por eso las dos raíces están en la familia *st-*, la reservada para ocio y objetos cotidianos (§17.9). La definición del arte como concepto, y la belleza, quedan abiertas.
+El autor pidió conceptos de arte con alcance amplio: música, pintura, dibujo, cuadros, estilos (clásica, groove, jazz, noir, callejera), himnos y propaganda. Sale con **dos raíces nuevas** y el resto por derivación y por frase. Lo que el idioma ya decía de sí mismo ayuda: *stirn* es «la actividad sin informe» (§34), y el arte cae del mismo lado, el de lo no operativo. Por eso las dos raíces están en la familia *st-*, la reservada para ocio y objetos cotidianos (§17.9). La definición del arte como concepto, y la belleza, quedan abiertas.
 
 ### 61.1 Las dos raíces
 
@@ -6403,7 +6509,7 @@ Se fijan conceptos de arte con alcance amplio: música, pintura, dibujo, cuadros
 | Marcha | *strelv vel* | música de avance |
 | Conjunto, banda | *strelvav drol* | |
 
-*strelv* y *grelv* (gritar, §52.5) comparten *-elv* a dos segmentos. Se aceptan como están: sus contextos de uso están lo bastante lejos para que no se oigan confundidas.
+*strelv* y *grelv* (gritar, §52.5) comparten *-elv* a dos segmentos. El autor las acepta como están: sus contextos de uso están lo bastante lejos para que no se oigan confundidas.
 
 ### 61.3 Estilos de música
 
@@ -6448,11 +6554,11 @@ Son ejemplos de la regla, no una lista cerrada: cualquier modificador de funció
 | Cartel | *stoth threskorn* | imagen informativa |
 | Consigna, lema | *thoskorn keth* | mensaje corto |
 
-*threskorn dran* clasifica el mensaje como degradado, no como mentira: es la forma que §18.2 prefiere para lo no operativo. Si se quiere una versión más mordaz, *threskorn groth* (informe fallido) la da, y en registro operacional también sirve *threskorn ek-mek* (alarma sin clasificar). Un reino no llamaría así a su propio mensaje; el uso natural es el del ciudadano o el enemigo. La alternativa neutra, si prefieres otra, es *threskorn krun*, «informe que ordena».
+*threskorn dran* clasifica el mensaje como degradado, no como mentira: es la forma que §18.2 prefiere para lo no operativo. Si el autor quiere una versión más mordaz, *threskorn groth* (informe fallido) la da, y en registro operacional también sirve *threskorn ek-mek* (alarma sin clasificar). Un reino no llamaría así a su propio mensaje; el uso natural es el del ciudadano o el enemigo. La alternativa neutra, si prefieres otra, es *threskorn krun*, «informe que ordena».
 
 ### 61.6 Lo que se deja abierto
 
-Sin forma por ahora: arte como concepto general, belleza, gusto y estética, teatro, poesía y literatura, danza como disciplina, pigmentos y materiales, y los nombres de instrumentos concretos más allá de *vel-vel* y *vrek-vel*. El **afecto** (gusto, amor, tristeza) sigue pendiente.
+Sin forma por ahora: arte como concepto general, belleza, gusto y estética, teatro, poesía y literatura, danza como disciplina, pigmentos y materiales, y los nombres de instrumentos concretos más allá de *vel-vel* y *vrek-vel*. El **afecto** (gusto, amor, tristeza) sigue siendo decisión del autor.
 
 ### 61.7 Prueba (texto 33)
 
@@ -6462,7 +6568,7 @@ Texto 33, «Noche de música» (9 líneas): jazz noir, groove, baile, canto, him
 
 ## 62. Verbos físicos básicos (por derivación)
 
-Revisión de huecos tras §61: faltaban verbos de movimiento, fuerza y estado de las cosas. **Decisión:** hacerlos por derivación. **No entra ninguna raíz nueva.** Casi todo sale de la escala *mek / dran / groth* (§18.2), de los verbos de sujeto-paciente (§16.3) y de las frases con *-el* y *-an* (§12).
+Revisión de huecos tras §61: faltaban verbos de movimiento, fuerza y estado de las cosas. Decisión del autor: hacerlos por derivación. **No entra ninguna raíz nueva.** Casi todo sale de la escala *mek / dran / groth* (§18.2), de los verbos de sujeto-paciente (§16.3) y de las frases con *-el* y *-an* (§12).
 
 ### 62.1 Tabla
 
@@ -6502,7 +6608,7 @@ Revisión de huecos tras §61: faltaban verbos de movimiento, fuerza y estado de
 
 ### 62.3 Sigue sin forma
 
-Esconder, soltar, lanzar al agua, hundirse, flotar, trepar, arrastrarse; y los objetos (cuerda, barco; cerradura en §65). Se resuelven por frase cuando un texto los pida.
+Esconder, soltar, lanzar al agua, hundirse, flotar, trepar, arrastrarse; y los objetos (cuerda; barco en §66, cerradura en §65). Se resuelven por frase cuando un texto los pida.
 
 ### 62.4 Prueba (texto 34)
 
@@ -6512,7 +6618,7 @@ Texto 34, «Cruce del río» (9 líneas): destruir, ordenar y obedecer, nadar, p
 
 ## 63. Personas: edad, ánimo, estado y condición (por derivación)
 
-Lote 2 de huecos: nombres de persona que no dependen de cómo sea la sociedad (quedan fuera esclavo, siervo y plebeyo). **No entra ninguna raíz nueva.** Casi todo aplica la lógica de §20.9: el Archivo clasifica a las personas por lo que consta de ellas, con *ev* como término de persona.
+Lote 2 de huecos: nombres de persona que no dependen de cómo sea la sociedad del autor (esclavo, siervo y plebeyo, en §67). **No entra ninguna raíz nueva.** Casi todo aplica la lógica de §20.9: el Archivo clasifica a las personas por lo que consta de ellas, con *ev* como término de persona.
 
 ### 63.1 Regla que extiende §20.9
 
@@ -6557,7 +6663,7 @@ Lote 2 de huecos: nombres de persona que no dependen de cómo sea la sociedad (q
 
 ### 63.4 Sigue sin forma
 
-Esclavo, siervo, plebeyo y las clases de tu sociedad; huérfano de guerra (*emkdreth*, §20) y desheredado (*emkkrunath*) ya existen. Tampoco hay forma para «niño» ni «adulto» (se dice *dravik* para el hijo en relación, y por edad con *evnork* y *evthut*).
+Esclavo, siervo y plebeyo se resolvieron en §67; las demás clases de tu sociedad; huérfano de guerra (*emkdreth*, §20) y desheredado (*emkkrunath*) ya existen. Tampoco hay forma para «niño» ni «adulto» (se dice *dravik* para el hijo en relación, y por edad con *evnork* y *evthut*).
 
 ### 63.5 Prueba (texto 35)
 
@@ -6567,7 +6673,7 @@ Texto 35, «Gente del paso» (9 líneas): viajero, anciano viudo, peregrino, sab
 
 ## 64. Asentamientos por nivel (por derivación)
 
-Los asentamientos del reino se clasifican en cinco niveles **por categoría, no por importancia**: I Capital, II Ciudadelas y Academias, III Bastiones Fronterizos, IV Enclaves Logísticos y de Producción, V Puestos Avanzados y Fortines. §25.8 ya nombraba las ciudades de los niveles I a IV con sus sufijos de clase (§4); esta sección añade el nivel V y los **nombres comunes** de cada categoría. **No entra ninguna raíz nueva** y se mantiene la regla de que el nivel lo da la función, no el tamaño.
+El autor clasifica los asentamientos del reino en cinco niveles **por categoría, no por importancia**: I Capital, II Ciudadelas y Academias, III Bastiones Fronterizos, IV Enclaves Logísticos y de Producción, V Puestos Avanzados y Fortines. §25.8 ya nombraba las ciudades de los niveles I a IV con sus sufijos de clase (§4); esta sección añade el nivel V y los **nombres comunes** de cada categoría. **No entra ninguna raíz nueva** y se mantiene la regla de que el nivel lo da la función, no el tamaño.
 
 ### 64.1 Cinco niveles, sin sexta categoría
 
@@ -6599,7 +6705,7 @@ Para mina o cantera como instalación, ya existe *draknel* (§15, «operación d
 
 ### 64.4 Nivel como número
 
-«Nivel I–V» es una clasificación administrativa. En el idioma, el nivel lo dicen la función y el sufijo. Si hiciera falta decirlo con cifra, se usa el ordinal de §14.9 ante *krolv* (unidad organizativa): *lask-or krolv* («tercera adscripción»). Es opcional y no está en ningún texto.
+«Nivel I–V» es clasificación del autor. En el idioma, el nivel lo dicen la función y el sufijo. Si hiciera falta decirlo con cifra, se usa el ordinal de §14.9 ante *krolv* (unidad organizativa): *lask-or krolv* («tercera adscripción»). Es opcional y no está en ningún texto.
 
 ### 64.5 Reglas que aplica
 
@@ -6615,7 +6721,7 @@ Texto 36, «Del Registro a la frontera» (9 líneas): capital, ciudadela, basti�
 
 ## 65. Cueva, mapa y cerradura (por frase)
 
-Últimos tres huecos de lugares y objetos menores. **No entra ninguna raíz ni derivado nuevo.** Sigue el criterio de §57: primero la frase de núcleo y modificador pospuesto.
+Últimos tres huecos de lugares y objetos menores, por decisión del autor. **No entra ninguna raíz ni derivado nuevo.** Sigue el criterio de §57: primero la frase de núcleo y modificador pospuesto.
 
 | Español | Forma | Lectura |
 |---|---|---|
@@ -6633,9 +6739,536 @@ Texto 37, «La cueva del viajero» (7 líneas): mapa, cueva, puerta, cerradura, 
 
 ---
 
+## 66. Conceptos náuticos básicos (por derivación)
+
+Decisión del autor: integrar barco, marina y conceptos vecinos **solo en lo básico**, como base para ampliar más adelante. Se mantiene lo ya fijado en §54: el mar es *vel vralv*, la costa *drev vel*, y Kravenor no tiene río, lago ni isla (la lengua no los nombra). **No entra ninguna raíz nueva** y hay cuatro derivados.
+
+### 66.1 Tabla
+
+| Español | Forma | Lectura |
+|---|---|---|
+| Barco | *maskorn vel-an* | «madera en el agua» (*maskorn*, §38; *vel*, agua, §54; *-an*, «en», §7) |
+| Bote | *maskorn vel-an keth* | barco pequeño (gradador pospuesto, §52.1) |
+| Nave grande | *maskorn vel-an vralv* | |
+| Barco de guerra | *maskorn vel-an thak* | «barco defensivo» (*thak*, §4) |
+| Flota | *maskorn vel-an drol* | barcos en número (*drol*, varios, §56) |
+| Navegar | *maskorn-ir vel-an vel-r-v* | nadar (§62) con el barco como medio (*-ir*, «mediante») |
+| Marinero | *velav* | *vel* + *-av* (oficio, §52): «el oficio del agua» |
+| Capitán de barco | *krunav velav* | «comandante marinero» |
+| Pescador | *neskav* | *nesk* (pez, §35) + *-av* |
+| Pescar | *nesk drak* | «sacar peces» (*drak*, extraer, §15) |
+| Puerto | *velorv* | *vel* + *-orv* (instalación no militar, §4) |
+| Base naval | *thak vel* | «bastión del agua»; nivel III si está en la costa (§64) |
+| Ciudad portuaria | *krolvis vel* | enclave (§64) |
+| Marina (cuerpo) | *thaketh vel-an* | el servicio militar (§46) en el agua |
+| Marino de guerra | *thakav vel-an* | |
+| Ancla | *krevanorn* | *krevan* (fijar posición) + *-orn* |
+| Anclar | *krevan* | con *vel-an* si hace falta |
+| Vela | *stulk skerk* | «tela del viento» (§34, §28) |
+| Remo | *throk maskorn* | «brazo de madera» (*throk*, brazo, §22) |
+| Hundirse, naufragar | *vel-an drev-el groth-s-ev* | caer (§62) en el agua; barco hundido: *maskorn vel-an drev-el groth-s-ev* |
+
+**velav** | _sustantivo_ | Marinero: vel + -av (§66)
+
+**velorv** | _sustantivo_ | Puerto: vel + -orv, instalación del agua (§66)
+
+**neskav** | _sustantivo_ | Pescador: nesk + -av (§66)
+
+**krevanorn** | _sustantivo_ | Ancla: krevan + -orn (§66)
+
+Derivados nuevos: *velav*, *velorv*, *neskav* y *krevanorn*. Todos quedan a dos segmentos o más del léxico existente (§17.9).
+
+### 66.2 Reglas que aplica
+
+1. **El mar sin raíz propia** (§54). *vel* sigue siendo agua; *maskorn vel-an* es «lo de madera que está en el agua».
+2. **Frase antes que raíz** (§57): barco, flota, vela, remo y marina son frases núcleo + modificador.
+3. **Marina como servicio, no como cuerpo.** *thaketh* ya es el servicio militar (§46); *thaketh vel-an* es su rama naval. No se usa *thakval*, que es «torso» (§22).
+4. **Escala de unidad.** La unidad naval se cuenta por tripulación (*velav drol*), como dice §46; los rangos no se definen aquí.
+
+### 66.3 Sigue abierto (decisión del autor)
+
+Doctrina naval, rangos y títulos de la marina, puertos concretos del reino y sus nombres, tipos de barco más allá de bote, nave grande y barco de guerra, partes del barco aparte de ancla, vela y remo, y vocabulario de mareas y oleaje. Si la marina llegara a ser central, se podría crear una raíz propia para mar o barco (§54).
+
+### 66.4 Prueba (texto 38)
+
+Texto 38, «En el puerto» (8 líneas): barco, puerto, ancla, vela, pesca, flota, hundimiento y marina.
+
 ---
 
-_Documento relacionado: Gramática del Kravkhel — Sistema Base (§1–18) · Vocabulario Cromático (§19) · Parentesco y Relaciones Sociales (§20) · Vocabulario Alimentario (§21) · Cuerpo, Salud y Estado Corporal (§22) · Emociones y Estados Internos (§23) · Direcciones Cardinales (§24) · Nombres Propios (§25) · Habla, Transferencia y Pertenencia (§26) · Día, Noche y sus Tránsitos (§27) · Clima y Estado del Aire (§28) · Adjetivos (§29)_
+## 67. Plebeyo, siervo y esclavo (por derivación)
+
+El autor pidió los tres nombres sin dar canon de clases, así que se diseñan con la lógica del propio Archivo: lo que consta de una persona. §45 ya distingue el linaje corriente (*drethval*) del linaje registrado (*threlval*); §26 y §32 dan la adscripción (*krolv*) y la obligación hecha objeto (*-eth*). **No entra ninguna raíz nueva** y hay un derivado.
+
+| Español | Forma | Lectura |
+|---|---|---|
+| Plebeyo | *drethvalath* | «el de un linaje corriente»: *drethval* (§20.5) + *-ath*, frente a *threlvalath*, noble de sangre (§45) |
+| Plebeyo, registro formal | *ek-threlvalath* | «no noble de sangre»: la forma exacta para el Registro |
+| Siervo | *evkrolveth* | *ev* (§63) + *krolveth*: persona de adscripción obligada |
+| Servidumbre | *krolveth* | *krolv* + *-eth*: la adscripción convertida en obligación |
+| Esclavo | *evdrilveth* | *ev* (§63) + *drilveth* (§32): persona con precio |
+
+- **Plebeyo no es un estado jurídico.** *drethvalath* describe a quien no tiene linaje en el Registro; no dice nada de sus derechos, que quedan en manos del autor.
+- **Siervo y esclavo se distinguen por la obligación.** El siervo está atado a un lugar (*krolv*); el esclavo tiene precio y se da y se recibe (*drilv*, §26). Es la misma lógica que *thaketh*, *drilveth* y *vrutheth*: lo obligado se nombra con *-eth*.
+- **Liberar** ya existe (§55): *evdrilveth dran-sk vel-s-v-ev*. Pagar el precio es *drilveth drilv* (§53.3).
+- **Qué no se define.** Quién puede ser siervo o esclavo, cómo se llega a serlo (deuda, castigo, nacimiento), qué derechos tiene y si Kravenor lo permite siguen siendo decisiones del autor (vacíos de trama, no se llenan con palabras).
+- **Distancia.** *krolveth* queda a dos segmentos de *drilveth* y *krolv*, y *evdrilveth* a dos de *drilveth*; al ser derivados, no aplica la regla 5 de §17.9.
+
+**krolveth** | _sustantivo_ | Servidumbre: krolv + -eth, adscripción obligada (§67)
+
+**evkrolveth** | _sustantivo_ | Siervo: ev + krolveth (§67)
+
+**evdrilveth** | _sustantivo_ | Esclavo: ev + drilveth, persona con precio (§67)
+
+**drethvalath** | _sustantivo_ | Plebeyo: drethval + -ath, de linaje corriente (§67)
+
+### 67.1 Prueba (texto 39)
+
+Texto 39, «Condición» (7 líneas): noble y plebeyo, siervo, esclavo vendido, pagado y liberado.
+
+---
+
+## 68. Percepción y sentidos
+
+Primer campo semántico de la revisión de huecos: hasta aquí solo existía *nath* («ver con claridad, percibir», §15.2). Decisión del autor: un **sentido mágico** que mantenga la fantasía, sin limitarse a los cinco clásicos, con libertad de sumar o restar uno. Se eligen **cinco canales** en lugar de los cinco clásicos: **vista, oído, contacto, sentido químico (olfato y gusto juntos) y *thrulk***. Tres raíces nuevas.
+
+### 68.1 Los cinco canales
+
+| Canal | Palabra | Qué percibe |
+|---|---|---|
+| Vista | *nath* | luz, forma, color (raíz existente, §15.2) |
+| Oído | **kirn** | sonido |
+| Contacto | **molk** | presión, textura, temperatura, dolor |
+| Químico | **nurn** | olor y sabor: lo que el aire o el alimento traen |
+| Magia | *thrulk* | lo que opera fuera de lo verificable (§48.2) |
+
+**kirn** | _sustantivo_ | Sonido, lo que se oye (glifo 250443)
+
+**molk** | _sustantivo_ | Contacto, lo que se siente en el cuerpo: presión, textura, calor, dolor (glifo 140155)
+
+**nurn** | _sustantivo_ | Sustancia percibida: olor y sabor, lo químico (glifo 340312)
+
+- **Por qué cinco y no seis.** Olfato y gusto detectan lo mismo (sustancias); separarlos añade una raíz sin ganar función. Se distinguen por la vía, no por una raíz distinta (§68.2). El resultado es uno menos que el esquema clásico, con la magia como canal propio.
+- **Sin órganos.** Coherente con §22: el cuerpo se nombra por función. No hay «ojo», «oreja» ni «nariz»; la cabeza, *skorn*, es «la posición de ventaja sensorial» (§22.2).
+- **Por qué nuevas raíces.** No hay palabra existente para sonido, olor ni contacto, y componerlas con *vorl* o *strelv* las mezclaba con otras cosas (*strelv* es música, §61). Las tres están a dos segmentos o más de todo el léxico (§17.9) y sus glifos pasan el validador (139 glifos, «Sin errores»).
+
+### 68.2 Verbos de percepción
+
+El verbo es *nath* («percibir con claridad», §15.2) con el canal como objeto. El aspecto cambia la lectura: *-s* punctual («notar») y *-r* continuo («escuchar, vigilar»).
+
+| Español | Forma | Lectura |
+|---|---|---|
+| Ver, mirar | *nath* / *nath-r* | notar / observar |
+| Oír | *nath kirn* | percibir sonido; escuchar atento: *nath-r kirn* |
+| Oler | *nath nurn* | percibir sustancia por el aire |
+| Probar, saborear | *nath nurn thrun-ir* | percibir sustancia *mediante ingerir* (*thrun*, §21.5) |
+| Tocar, sentir | *nath molk* | percibir contacto |
+| Sentir magia | *nath thrulk* | percibir lo que no se verifica |
+
+### 68.3 El sentido de *thrulk* y la evidencia
+
+Lo percibido por *thrulk* no se puede verificar por otro canal. **Decisión del autor (confirmada en v3.134):** esa percepción se marca con el evidencial inferido *-vor-* (§12.3), nunca con el directo, que sigue reservado a vista, oído, contacto y químico. Así el idioma ya tiene dicho que sentir magia es saber con certeza propia, pero sin pruebas que el Archivo pueda aceptar. Si el autor prefiere que sea evidencia directa, se quita la regla sin tocar nada más.
+
+- *nath-s-vor-m thrulk* — «inferí [sentí] magia»
+- *nath-s-m kirn* — «oí un sonido» (directo, sin marca)
+
+### 68.4 Calidades por la escala
+
+Siguiendo §18.2, las calidades salen de *mek / dran / groth* y de las raíces ya existentes; no hay adjetivos nuevos.
+
+| Español | Forma | Lectura |
+|---|---|---|
+| Agradable (olor, sabor, sonido) | *nurn mek* / *kirn mek* | canal en estado operativo |
+| Rancio, pasado | *nurn dran* | canal degradado |
+| Podrido, tóxico | *nurn groth* | canal fallido (*-akh*, §3, para la forma intensa) |
+| Dolor | *molk groth* | el contacto en estado crítico |
+| Suave, leve | *molk keth* | poco contacto |
+| Fuerte | *molk vralv* | mucho contacto |
+| Blando | *tharn keth* | poco duro (*tharn*, duro, §29) |
+| Calor, frío | *krarn*, *thulv* | ya existían (§28) |
+| Mojado | *molk vel* | «contacto de agua» |
+| Seco | *ek-vel* | sin agua, como *ek-threv* (§21.8) |
+| Ruido | *kirn vralv* | sonido grande |
+| Silencio | *ek-kirn* | sin sonido |
+
+*Dulce*, *amargo* y *salado* no tienen palabra: el sabor se nombra por la cosa (la sal es *graskvros*, §34) o por la escala de arriba.
+
+### 68.5 Reglas que aplica
+
+1. **El cuerpo por función** (§22.1): sin órganos, sin vocabulario médico aparte.
+2. **Ver y verificar son el mismo acto** (§15.2): *nath* sirve de verbo único; el canal lo da el objeto.
+3. **Escala antes que adjetivo** (§18.2): agradable, rancio y podrido salen de *mek*, *dran* y *groth*, sin *ek-* sobre ellos.
+4. **Lo no verificable es inferido** (§12.3): la regla de §68.3 (confirmada por el autor); la magia medida, §69.3, es la excepción y usa el directo.
+
+### 68.6 Sigue abierto
+
+Ceguera y sordera (por frase cuando haga falta: *ek-nath*), equilibrio y orientación, hambre y sed ya existen (*ek-vros*, *ek-threv*, §21.8), y cualquier canal extra que el autor quiera añadir a *thrulk* (por ejemplo, un sentido de los muertos o de la tierra).
+
+### 68.7 Prueba (texto 40)
+
+Texto 40, «Los cinco canales» (9 líneas): oído, olor, sabor, contacto, dolor, silencio, magia y evidencia.
+
+---
+
+## 69. Oficio, método y alquimia
+
+Segundo campo semántico de la revisión de huecos. Decisión del autor: los procesos de oficio se dicen con la **lógica regimentada del reino** (todo se extrae, se mide, se registra y se verifica), y la **alquimia** es la magia estándar del reino, «magia medible». Casi todo sale por derivación; solo hay tres formas derivadas nuevas (*krevanav*, *meknathorv* y *evthrulk*) y ninguna raíz.
+
+### 69.1 Procesos de oficio
+
+El verbo de extracción es *drak* (§15: sacar con proceso lento y deliberado), el de fijar es *krevan* y el de hacer surgir es *tek-s-v-ev*. El objeto va delante, como en *nesk drak* (§52).
+
+| Español | Forma | Mecanismo |
+|---|---|---|
+| Cazar | *khorn drak* | «extraer criatura», paralelo a *nesk drak* (pescar) |
+| Cazador | *drakav khorn* | *drakav* (§52.2) con objeto: quien extrae criaturas |
+| Cosechar | *mask drak* | «extraer planta» |
+| Sembrar, plantar | *mask krevan-s-v-ev* | «fijar la planta en su punto» |
+| Cultivar | *mask tek-r-v-ev* | «hacer surgir la planta, de continuo» |
+| Criar (animales) | *khorn tek-r-v-ev* | el mismo molde |
+| Coser | *stulk krevan-s-v-ev* | «fijar la tela» (como *vestirse*, §52.1) |
+| Tejer | *stulk tek-s-v-ev* | «hacer surgir tela» |
+| Moler | *mask nrak-r-v-ev keth* | «romper en pequeño, de continuo» |
+| Fundir, forjar | *trelk krun-s-v-ev* | *krun* ya es «fundir» (§15); el herrero es *tharnav* |
+| Templar | *tharn-s-v-ev* | *tharn* ya es «endurecer» (§15) |
+| Construir | *krevan-s-v-ev* | «fijar una obra en un punto» |
+| Constructor, obrero | ***krevanav*** | *krevan* + *-av* |
+| Crear, fabricar | *tek-s-v-ev* | causativo de *tek-s* (§30) |
+| Crecer | *vralv tek-s* | incoativo con gradador (§30) |
+| Envejecer | *thut tek-s* | el mismo molde |
+
+**La plantilla de oficio.** Lo que distingue al Kravkhel de un léxico de oficios suelto es que cada proceso lleva sus tres compañeros, todos ya existentes: la **medida** (*vrekon*, §15), el **registro** (*threl*, *threlnak*) y la **verificación** (*meknath*). Así, *vrekon drak* es el **cupo** de extracción, *threlnak drak* es el registro de lo extraído y *meknath drak* su comprobación. Cazar no es solo cazar: es cazar dentro de un cupo, con registro y con comprobación. Este patrón sirve para cualquier proceso (*vrekon mask drak*, el cupo de cosecha).
+
+### 69.2 Método
+
+| Español | Forma | Mecanismo |
+|---|---|---|
+| Ponderar | *skrulk vrek-ir* | «considerar mediante medida»; *skrulk* solo es pensar o sopesar (§31) |
+| Planificar | *skath* | ya existía (§15) |
+| Diseñar | *skath vrek-ir threl-s-v-ev* | «planear con medida y dejar registro» |
+| Plano de obra | *stoth skrath* | la misma forma del mapa (§65) |
+| Ingeniero | *krevanav skath* | «constructor del plan» |
+| Ingenierizar (diseñar y construir con método) | *skath vrek-ir krevan-s-v-ev* | planear con medida y fijar la obra |
+| Estándar, norma | *kraneth* | ya existía (§15) |
+| Estandarizar, normalizar | *kraneth tek-s-v-ev* | «hacer norma» |
+| Calibrar | *vrekon mek-s-v-ev* | «confirmar la unidad» |
+| Ensayo, prueba de funcionamiento | *meknath* | ya existía (§15): «verificación cruzada de funcionamiento» |
+| Ensayar | *nath-s-v-ev vrek-ir* | «observar midiendo» |
+| Ensayo fallido | *meknath groth* | escala (§18.2) |
+| Laboratorio, sala de ensayo | ***meknathorv*** | *meknath* + *-orv* (instalación no militar, §3) |
+| Optimizar | *mek vralv tek-s-v-ev* | «hacer más operativo» |
+| Tolerancia, margen de error | *vrek groth keth* | «medida con fallo menor» |
+
+*Skrulk* sigue siendo el pensar libre; *skrulk vrek-ir* es el pensar con rigor, el que entra en un informe. Ninguna de las formas de esta tabla es raíz nueva.
+
+### 69.3 Alquimia
+
+La magia cruda, *thrulk*, es «fuerza que opera fuera de lo verificable» (§48.2), y se percibe con el evidencial inferido *-vor-* (§68.3, confirmado por el autor). La **alquimia** es esa misma fuerza llevada al régimen del reino: *thrulk* **medida**.
+
+| Español | Forma | Mecanismo |
+|---|---|---|
+| Magia cruda, salvaje | *thrulk ek-vrek* | «magia sin medir» |
+| Alquimia (magia estándar del reino) | *thrulk vrek* | «magia medida»; mismo molde que *stomk vrek* (§48.3) |
+| Alquimista | ***evthrulk*** *vrek* | *ev-* (§63): persona de la magia; *vrek* la hace medida |
+| Mago (sin medir) | ***evthrulk*** | solo *ev-* + *thrulk* |
+| Unidad de magia, carga | *thrulk vrekon* | unidad estándar (§15) aplicada a la magia |
+| Fórmula alquímica | *kraneth thrulk vrek* | «norma de la magia medida» |
+| Laboratorio alquímico | *meknathorv thrulk vrek* | sala de ensayo con objeto |
+| Consejero arcano | *tolvalath thrulk* | ya existía (§48.2) |
+
+**Evidencial.** Lo que se mide se ve: la alquimia se dice con evidencial directo (sin marca), igual que cualquier proceso verificado. Lo que no se midió vuelve a *thrulk* con *-vor-*. Así la lengua marca la frontera entre lo que el reino acepta como conocimiento y lo que solo infiere: *thrulk vrek nath-s-m* («vi la magia medida») frente a *thrulk ek-vrek nath-s-vor-m* («percibí, sin medir, magia»).
+
+**Por qué no *thrulknel*.** La forma natural, *thrulk* + *-nel* («proceso mágico»), quedaba a dos segmentos de *threlnel*, lexicalizado como «lealtad» (§23.3), y las dos terminan igual. Se descartó para que ninguna oreja confunda la magia con la lealtad. Tampoco se usó *thrulkav*, que quedaba a un segmento de *threlkav* (escriba médico).
+
+### 69.4 Formas derivadas nuevas y reglas
+
+**krevanav** | _sustantivo_ | Constructor, obrero de obra: krevan + -av (§69.1)
+**meknathorv** | _sustantivo_ | Laboratorio, sala de ensayo: meknath + -orv (§69.2)
+**evthrulk** | _sustantivo_ | Mago, persona de la magia: ev- + thrulk (§63, §69.3); el alquimista es *evthrulk vrek*
+
+**Reglas que aplica.**
+
+1. **Sin raíces nuevas** (§17.4, regla 5): tres formas derivadas, todas a dos o más segmentos de cualquier palabra existente.
+2. **Objeto delante** (§52): *khorn drak*, *mask krevan-s-v-ev*.
+3. **El verbo causativo hace el oficio** (§16.3): *tek-s-v-ev*, *krevan-s-v-ev*, *mek-s-v-ev*.
+4. **Medida, registro, verificación** (§15): *vrekon*, *threl*, *meknath* acompañan a cada proceso.
+5. **Escala antes que adjetivo** (§18.2): *mek vralv* y *groth keth* para optimizar y tolerar; sin *ek-* sobre *mek*, *dran* ni *groth*.
+
+### 69.5 Sigue abierto
+
+**Escritura de *nathnek*.** *nathnek* («protocolo de verificación institucional», §15) se conserva para el sentido institucional, pero no se puede escribir todavía: su *-nek* no tiene marca en la banda de derivación (§9) y la lengua no necesita añadir una por ahora. Para ensayo y laboratorio se usa *meknath*, que sí se escribe por sus dos raíces.
+
+Préstamo y artesano en general; qué procesos alquímicos existen, qué materiales usan y dónde están sus límites (lo define el autor); el nombre de cada grado o rango de alquimista; y el vocabulario de materiales (cuero, lana, vidrio, barro), que es el siguiente campo de la revisión.
+
+### 69.6 Prueba (texto 41)
+
+Texto 41, «El taller del reino» (10 líneas): cupo, caza, registro, siembra, forja, ingeniería, calibre, ensayo, alquimia y magia sin medir.
+
+## 70. Diplomacia
+
+Tercer campo semántico de la revisión de huecos. Casi todo ya estaba en el idioma: *thoskav* (portavoz, §37), *vrakhval* (Corona, §48), *drilveth* (obligación, §32), *nathorn* (documento validado, §15), *mekorn* (sello, §48.3), *krolv* (adscripción, §26) y *skevnel* (§59). La única forma nueva es ***evmekorn***, y sale por el patrón *ev-* de §63. Lo que el reino piense de sus vecinos (quién es aliado, qué se acepta como tributo, qué cabe en un tratado) es del autor; aquí solo se fija cómo se dice.
+
+### 70.1 Tabla
+
+| Español | Forma | Mecanismo |
+|---|---|---|
+| Diplomacia | *thosk thol vrakhval* | «la palabra de todas las coronas» |
+| Embajador, enviado | *thoskav vrakhval* | el portavoz (§37) de la Corona |
+| Negociar | *thosk-r-vr-evr* | clíticos plurales coincidentes = recíproco (§16.3), como *luchar* en §59.1 |
+| Tratado | *drilveth vrakhval thol* | «obligación de todas las coronas firmantes»; el documento firmado es *nathorn* |
+| Tratado de paz | *drilveth vrakhval thol ek-skevnel* | el mismo, con el contenido pospuesto |
+| Alianza | *drilveth vrakhval thol thak* | «obligación común de defender» |
+| Romper un tratado | *drilveth vrakhval thol emk-s-v-ev* | *emk*, como romper una norma (§55); el infractor es *emkav* |
+| Declarar la guerra | *skevnel vralv thosk-s-v krorkav-el* | «dijo la gran contienda al enemigo» |
+| Garantía, prenda | *mekorn* | la cosa que confirma (§48.3) |
+| Rehén | ***evmekorn*** | *ev-* + *mekorn*: la persona que es la garantía |
+| Salvoconducto, inmunidad de paso | *nathorn krath* | «documento validado de paso» (*krath*, §15) |
+| Tributo | *drilveth vrakhval vorl-el* | como el impuesto de §52.3, pero hacia una Corona no verificada, es decir, extranjera |
+| Exilio | *ek-krolv* | «sin adscripción»; desterrar sigue siendo *ek-krolv-s-ev* (§55) |
+| Exiliado, refugiado | *evek-krolv* | *ev-* + *ek-krolv*: persona sin adscripción |
+| Conceder asilo | *krolv drilv-s-v-ev* | «dar adscripción»; es el reverso exacto de desterrar |
+| Prisionero de guerra | *krorkav dran-s-ev* | «enemigo restringido» (*dran*, §55) |
+| Tregua, neutral, aliado, extranjero | ya existían | §59 y §20.9 |
+
+### 70.2 Por qué así
+
+1. **Asilo y destierro son el mismo eje.** El Archivo adscribe (*krolv*) a las personas: quitar la adscripción es desterrar, darla es dar asilo. Ninguna de las dos necesita palabra propia.
+2. **El tratado es un documento, y la obligación es lo que importa.** Por eso el tratado se dice con *drilveth* y el papel firmado con *nathorn*; el idioma no distingue «tratado» de «contrato» por una palabra, sino por quién obliga (*vrakhval thol*, todas las coronas).
+3. **El rehén es el sello.** *mekorn* es «la cosa que confirma»; *evmekorn* es la persona que hace de cosa que confirma. Si un tratado se rompe, el rehén es lo que el Archivo puede reclamar.
+4. **Negociar es hablar entre sí.** El recíproco de §16.3 basta; no hace falta un verbo propio.
+
+### 70.3 Sigue abierto
+
+Quién concede asilo y con qué condiciones; cómo se trata a un rehén; qué es un vasallo y cuánto tributo es normal; las reglas del salvoconducto; la neutralidad como política (la palabra *neutral* de §59.4 describe a una persona, no a un Estado); y el nombre de los reinos vecinos, que se resuelve con exónimos (§20.9) cuando haga falta. *Embajada* (el edificio) queda por frase, porque *thoskorv* quedaba a un segmento de *thoskorn* (carta).
+
+### 70.4 Forma derivada nueva
+
+**evmekorn** | _sustantivo_ | Rehén: ev- + mekorn, la persona que hace de garantía (§70.1)
+
+### 70.5 Prueba (texto 42)
+
+Texto 42, «La embajada» (10 líneas): salvoconducto, viaje del embajador, negociación, tratado de paz, rehén, tributo, asilo, prisionero de guerra, declaración de guerra y ruptura del tratado.
+
+## 71. Forma y medida: el Patrón del Registro
+
+Cuarto campo semántico de la revisión de huecos. Decisión del autor: un sistema de medidas **propio de esta cultura**, lo más eficiente y científico posible dentro de lo medieval, que se pueda **medir de verdad** y no dependa del cuerpo de nadie (ni centímetros ni pies ni yardas). El diseño parte de una sola constante, el **día**, y todo lo demás sale de ella en base 5 (§14).
+
+### 71.1 La cadena
+
+1. El **día** (*nrath*) se divide en 25 horas (§40.3) y la hora en 3125 pulsos: el día tiene 78 125 pulsos (5⁷).
+2. Un **pulso** (***kril***) es medio vaivén de un péndulo. Dura 1,106 segundos de los nuestros: cerca de un latido en reposo, para que la medida se pueda contar a oído.
+3. La **longitud patrón** (***krilon***) es el largo del péndulo cuyo medio vaivén es exactamente un pulso.
+4. La **masa patrón** es el agua de deshielo que cabe en un cubo cuyo lado es la veinticinco-ava parte de *krilon*: ***threv vrekon***. Sirve también de capacidad, porque para el agua masa y volumen son la misma cifra.
+
+Así el tiempo fija la longitud, la longitud fija el volumen y el volumen fija la masa. Una sola constante, ninguna parte del cuerpo y ningún objeto único que se pueda perder: si el Archivo quemara su patrón, lo reconstruiría con una cuerda, un peso y un reloj de agua.
+
+### 71.2 Las tres palabras
+
+| Español | Forma | Mecanismo |
+|---|---|---|
+| Pulso, latido de patrón; oscilar | ***kril*** | raíz nueva: sustantivo y verbo (*kril-r*, «oscila») |
+| Longitud patrón («vara») | ***krilon*** | *kril* + *-on* (unidad fija, como *nrathon*, *vrekon*, §3) |
+| Masa o capacidad patrón | *threv vrekon* | «agua de medida» (*threv*, agua, §15; *vrekon*, §15.4) |
+| Péndulo patrón, el original del Registro | *stomk kril* | «la vara que late» (*stomk*, §38) |
+| Medir | *vrek* | ya existía; medir con el patrón: *krilon-ir vrek* |
+
+*kril* es de la familia *kr-* («punto fijo, referencia», §13.5), glifo **221342**, a dos segmentos de *drilv*, *drim* y *drol*, y a tres o más de lo demás. *krilon* queda a tres de *drevon*, *drilv* y *drirn*. Se descartaron *velon* («agua», a un segmento de *veln*), *threvon* (a uno de *drevon*, el peso) y *krilnak* (a dos de *threlnak*): el péndulo del Registro se dice por frase para no acercar dos palabras del Archivo.
+
+### 71.3 Longitud
+
+Valores con gravedad terrestre normal (9,807 m/s²); ver §71.8. Las fracciones salen de dividir por cinco, como en todo el sistema.
+
+| Medida | Forma | Valor aproximado |
+|---|---|---|
+| 1/125 | *il skir e-thurk krilon* | 9,7 mm |
+| 1/25 | *il skir a-skolv krilon* | 4,86 cm |
+| 1/5 | *il skir vrek krilon* | 24,3 cm |
+| 1 | *krilon* | 1,215 m |
+| 5 | *vrek krilon* | 6,08 m |
+| 25 | *a-skolv krilon* | 30,4 m |
+| 125 | *e-thurk krilon* | 152 m |
+| 625 | *u-dralesk krilon* | 760 m |
+| 2500 | *sern-u-dralesk krilon* | 3,04 km |
+
+Como orientación, y sin que ninguna sea parte del cuerpo por definición: 1/25 mide casi cinco centímetros, 1/5 casi un cuarto de metro y 25 *krilon* son un tiro de cuerda de obra. Las fracciones no tienen nombre propio; si el gremio las quiere, es decisión del autor.
+
+### 71.4 Masa y capacidad
+
+| Medida | Forma | Valor aproximado |
+|---|---|---|
+| 1/125 | *il skir e-thurk threv vrekon* | 0,92 g (cubo de 1/125 *krilon* de lado) |
+| 1 | *threv vrekon* | 115 g, 115 ml (cubo de 1/25 *krilon* de lado) |
+| 5 | *vrek threv vrekon* | 0,57 kg |
+| 25 | *a-skolv threv vrekon* | 2,87 kg |
+| 125 | *e-thurk threv vrekon* | 14,4 kg (el cubo de 1/5 *krilon*: un cubo de agua) |
+| 625 | *u-dralesk threv vrekon* | 71,8 kg (una persona adulta) |
+
+- **El estándar es agua de deshielo**: el agua del hielo que se funde, a la temperatura en que el hielo cede. Se reproduce en cualquier parte sin termómetro y en el clima de Kravenor se tiene medio año a mano. Es el único «instrumento» natural del sistema.
+- **Un cubo a la vez.** Dividir el lado por cinco divide el volumen por 125: el cubo de lado 1/5 *krilon* pesa 125 de estas unidades, y el de lado *krilon*, 15 625 (unas 1,8 toneladas, fuera de la escala numérica de §14).
+- **Pesar y medir capacidad** usan la misma unidad: *drevon* es el peso en general (§62) y *threv vrekon* la unidad. *lask threv vrekon* son tres de ellas, de agua o de grano.
+
+### 71.5 Tiempo
+
+| Medida | Forma | Valor |
+|---|---|---|
+| Pulso | *kril* | 1,106 s |
+| 5 pulsos | *vrek kril* | 5,5 s |
+| 25 pulsos | *a-skolv kril* | 27,6 s |
+| 125 pulsos | *e-thurk kril* | 2,3 min |
+| 625 pulsos | *u-dralesk kril* | 11,5 min |
+| 3125 pulsos | *nrathon* | 57,6 min (la hora de §40.3) |
+
+La hora no cambia; ahora tiene un divisor natural. Ningún texto anterior se modifica.
+
+### 71.6 Cómo se dice una medida
+
+- **Medida de un objeto:** cifra + unidad + eje. Los ejes salen de las raíces de §24: largo *vrark*, ancho *drev*, alto *skorn*. «Tres varas de largo» es *lask krilon vrark*; «hondo» se dice con *drev-el* (hacia abajo, §52).
+- **Magnitud sin cifra:** con *vralv* y *keth* sobre el eje: *skorn vralv* (alto), *drev keth* (angosto).
+- **Fracción:** *[num] skir [den] + unidad* (§14): *il skir vrek krilon*.
+- **Con el patrón:** *krilon-ir vrek* («medir con la vara»), igual que *maskorn-ir vel-an* (§66).
+- **Varias medidas** en la misma frase se separan con pausa: *lask krilon vrark, il krilon drev* («tres de largo, una de ancho»).
+
+### 71.7 Formas
+
+Para las figuras se usa *stoth* («figura hecha para verse», §61) más la cifra de lados:
+
+| Español | Forma |
+|---|---|
+| Punto | *stoth il* |
+| Recta, segmento | *stoth dok* (dos extremos) |
+| Triángulo | *stoth lask* |
+| Cuadrado, rectángulo | *stoth sern* |
+| Pentágono | *stoth vrek* |
+| Círculo | *stoth nrath* («figura de ciclo»: la que vuelve a su comienzo) |
+
+La cifra tras *stoth* cuenta lados; una medida con unidad lleva siempre *krilon* detrás, así que no se confunden (*stoth lask* es un triángulo, *lask krilon* son tres varas).
+
+### 71.8 Reproducir el patrón
+
+1. Con un reloj de agua calibrado en horas del Archivo, se cuentan 3125 vaivenes de una cuerda con peso; se acorta o alarga hasta que cierren la hora.
+2. El largo de esa cuerda, medido hasta el centro del peso, es *krilon*. El Registro guarda el original (*stomk kril*) en Threlvar y envía copias selladas (*mekorn*) a cada ciudad.
+3. De *krilon* se hace un cubo de 1/25 de lado, se llena de agua de deshielo y se pesa: eso es *threv vrekon*.
+
+**Exactitud.** La longitud del péndulo sale del cuadrado del tiempo, así que un error de 0,5 % en el reloj de agua da un 1 % de error en la vara, unos 12 mm en 1,2 m. Un pie, una yarda o una vara de cuerpo varían un 10 % entre una persona y otra. La gravedad cambia de un lugar a otro menos de medio por ciento, que cabe dentro de esa tolerancia.
+
+**Los números son de nuestro mundo.** Todas las cifras en metros y gramos suponen gravedad terrestre. Si la del mundo del autor fuera distinta, la longitud y los pesos se escalan en proporción, y el sistema (dos varas, cinco quintos, etc.) sigue intacto.
+
+### 71.9 Sigue abierto
+
+Unidades de superficie de campo (propuesta no tomada: 125 *krilon* por 25 *krilon*, unos 4600 m², cerca de una fanega de arado); la velocidad (*krilon* por pulso, sin nombre propio); la temperatura; las distancias largas: **§14 no tiene magnitud por encima de 625**, así que el máximo que se dice es *sern-u-dralesk krilon* (3,04 km) y una marcha de varios días se diría por horas de camino (*nrathon*) hasta que el autor decida ampliar la escala numérica; y los nombres de las fracciones de la vara, si el gremio los quiere.
+
+### 71.10 Formas nuevas
+
+**kril** | _sustantivo/verbo_ | Pulso: medio vaivén del péndulo patrón, 1/78125 del día; oscilar regularmente (§71)
+**krilon** | _sustantivo_ | Vara patrón: longitud del péndulo cuyo medio vaivén es un *kril* (§71)
+
+### 71.11 Prueba (texto 43)
+
+Texto 43, «La medida del Registro» (9 líneas): péndulo, vara, tela, viga, agua, marcha, figuras, altura y comprobación.
+
+## 72. Exónimos: cómo nombra Kravenor a los otros reinos
+
+Decisión del autor: ampliar los exónimos de §20.9, que eran genéricos (*Vorlvar*, *Nathvar*), con un nombre propio para cada vecino que diga cómo lo ve Kravenor. El criterio es la clase **funcional** de §20.9: el Archivo no usa el nombre que el lugar se da a sí mismo, sino lo que el lugar **hace**, con raíces ya existentes. Los nombres locales (*Thamunar*, *Taur Vahn*, *Ngülyïmi*, *Liavar*) siguen siendo los de cada pueblo y, cuando un texto los cite, se pueden escribir fonéticamente (§36). No hay raíces nuevas.
+
+### 72.1 Tabla
+
+| Lugar (nombre local) | Kravkhel | Composición | Lectura |
+|---|---|---|---|
+| Thamunar | ***Graskvar*** | *grask* + *-var* | «la ciudad del mineral en superficie»: el oro de las dunas y la moneda (*graskon*) |
+| Taur Vahn | ***Velkrath*** | *vel* + *krath* (§20.9, ya existía) | «el paso del flujo»: las rutas del agua |
+| Ngülyïmi (antes Frostspire) | ***Skornthulv*** | *skorn* + *thulv* | «la altura fría» |
+| Liavar | ***Khomvros*** | *khom* + *vros* | «la ración sagrada» |
+| La Torre | ***Thrulkorv*** | *thrulk* + *-orv* | «la instalación de la magia» |
+| Tierras de nadie | *ek-krolv* | *ek-* + *krolv* (§26) | «lo sin adscripción» |
+
+### 72.2 Por qué cada uno
+
+- **Graskvar.** Thamunar comercia con el mundo y vive del lujo y del azar, pero el Archivo no juzga en la forma, sino en el uso: *Graskvar vorl* («Graskvar sin verificar») es como lo escribe un informe cuando una cifra de allí no tiene sello. En el habla de la calle, *vrekon Graskvar-sk* («medida de Graskvar») es una medida falsa (§71).
+- **Velkrath.** Es el nombre más antiguo de la lista, y encaja sin tocarlo: Taur Vahn es la gente de las rutas del agua, con la mejor marina del continente. Su alianza defensiva con Kravenor se dice por su cuenta, *evnath-thak* (§59.4).
+- **Skornthulv.** Describe el lugar, no a su gente: picos helados. Que sea marcial y tenga un shogunato lo dicen los textos, no el nombre. La neutralidad defensiva que se le atribuye es la de §59.4 (*ek-krorkav ek-evnath*).
+- **Khomvros.** Liavar es el granero del mundo y es religioso: *khom* (lo divino) y *vros* (ración) los juntan en el humor seco del Archivo, que nombra lo que ve y no añade el elogio. El nombre es neutro; la historia común con Kravenor la fija el autor, no la forma.
+- **Thrulkorv.** La Torre es una institución, no una región, y la clase *-orv* es la de las instalaciones sin presencia armada (§3). Es aliada de Kravenor, así que *Thrulkorv evnath-thak* es la lectura natural; los alquimistas kravenorianos que enseñan allí son *evthrulk vrek* (§69.3).
+- **Tierras de nadie.** El Archivo adscribe todo a una unidad; lo que ninguna reclama es *ek-krolv*. Más allá del registro, lo que Kravenor ni siquiera conoce sigue siendo *vorl* (§15.3). La llanura sin dueño se dice *tholorn ek-krolv*.
+
+### 72.3 Gentilicios y uso
+
+- **Persona de un lugar:** *[Nombre]-ath* («el de»): *Graskvarath*, *Skornthulvath*, *Khomvrosath*, *Thrulkorvath*. Para Velkrath se usa *velav* (marinero, §66), que es lo que Kravenor ve de ellos.
+- **Origen:** con *-sk* (§7): *evvorl Khomvros-sk* («el extranjero de Khomvros»).
+- **Lengua:** *[nombre]-khel* (§20.9) cuando haga falta. No se fija ninguna porque varias chocarían en la escritura (*Graskkhel*) y los pueblos tienen su propio nombre de lengua (el de la Torre, *Siveth*, queda como es).
+- **Escritura.** Todos son transparentes, así que llevan los glifos de sus raíces (*threl* + *-var* como *Threlvar*); no consumen nombres asignados (§25.9). *Ngülyïmi* no se puede transcribir (tiene *ü* e *ï*, fuera de las cinco vocales de §17): otra razón para que Kravenor lo llame *Skornthulv*.
+
+### 72.4 Sigue abierto
+
+El nombre de la propia Kravenor visto desde fuera (cada pueblo la nombra a su manera); los reinos y pueblos menores; el nombre del continente y del mundo; qué se dice de las gentes de las tierras de nadie; y la historia concreta con Liavar (guerra, tratado, tributo), que se dice con §59 y §70 cuando el autor la fije.
+
+### 72.5 Formas nuevas
+
+**graskvar** | _sustantivo_ | Thamunar, la ciudad de la moneda: grask + -var (§72)
+**skornthulv** | _sustantivo_ | Ngülyïmi (antes Frostspire), la altura fría: skorn + thulv (§72)
+**khomvros** | _sustantivo_ | Liavar, la ración sagrada: khom + vros (§72)
+**thrulkorv** | _sustantivo_ | La Torre, la instalación de la magia: thrulk + -orv (§72)
+**velkrath** | _sustantivo_ | Taur Vahn, el paso del flujo: vel + krath (§20.9, §72)
+
+### 72.6 Prueba (texto 44)
+
+Texto 44, «Los vecinos del Registro» (8 líneas): flota, grano, medida falsa, frío, alianza, tierra sin dueño y comercio.
+
+## 73. Relato: lo que se dice y se guarda
+
+Quinto campo semántico de la revisión de huecos. No hay raíces ni derivados nuevos: todo sale de lo que el idioma ya sabe sobre **cómo se sabe algo**. El Archivo no distingue un rumor de un informe por el género, sino por tres cosas que la lengua ya marca: quién sostiene lo dicho (el evidencial de §12.3), en qué estado de verificación está (la escala de §60.1: *mek*, *dran*, *groth* y *vorl*) y cuánto hace que se dice (*nork* o *thut*). Un relato es un enunciado más, con su fuente a la vista.
+
+### 73.1 Tabla
+
+| Español | Forma | Lectura |
+|---|---|---|
+| Relato, narración | *thosk vel* | «lo dicho que avanza» (*thosk*, decir, §26; *vel*, avanzar) |
+| Narrar | *thosk vel-r* | decir avanzando |
+| Narrador | *thoskav vel* | el portavoz (§37) del relato |
+| Historia (el pasado registrado) | *threlnak thist* | «el registro de atrás»: para el Archivo la historia es lo que ya está inscrito (*thist*, §24) |
+| Crónica, anales | *threlnak nrath* | registro por ciclos (*nrath*, §40) |
+| Noticia | *thresk nork* | «lo nuevo informado» (*thresk*, §51) |
+| Testimonio | *thosk nath* | lo dicho por quien vio |
+| Rumor | *thosk vorl* | «dicho sin verificar» (*vorl*, §15.3) |
+| Leyenda, tradición oral | *thosk thut* | «dicho viejo», sin registro |
+| Cuento, ficción (provisional) | *thosk stoth* | «dicho que forma imagen» (*stoth*, §61) |
+| Proverbio | *thosk kraneth* | una norma dicha, que no está en el Registro |
+| Profecía | *thosk vrark thrulk* | «dicho del frente [futuro] por magia» (*vrark*, §58; *thrulk*, §48) |
+| Predicción medida | *skath vrek* | proyección con medida (§15, §69): lo contrario de la profecía |
+| Secreto | *nalk dran* | «saber restringido» (*dran*, §55) |
+| Revelar un secreto | *nalk dran-sk vel-s-v-ev* | como liberar a un preso (§55) |
+
+### 73.2 La escala de fiabilidad
+
+Lo mismo se puede ordenar de más a menos verificado. Cada paso baja de grado el evidencial que lleva el verbo:
+
+| Grado | Forma | Evidencial del verbo |
+|---|---|---|
+| Registro | *threlnak* | directo (sin marca): lo inscrito se afirma |
+| Testimonio | *thosk nath* | directo, del testigo (§55) |
+| Noticia | *thresk nork* | reportado, *-nat-*, con fuente |
+| Rumor | *thosk vorl* | reportado, *-nat-*, sin fuente |
+| Leyenda | *thosk thut* | reportado, *-nat-*, sin fecha |
+| Profecía | *thosk vrark thrulk* | inferido, *-vor-* (la regla de §68.3) |
+
+El Registro no afirma ni niega una leyenda o un rumor: los clasifica. Por eso a cada relato se le puede poner su estado de verificación detrás, igual que a cualquier enunciado (§60.1): *thosk vorl dran* («rumor dudoso»), *thosk thut groth* («leyenda desmentida»).
+
+### 73.3 Por qué así
+
+1. **El rumor es un dicho no verificado**, no un género. Es el estado de cualquier enunciado que nadie ha medido.
+2. **La historia es el Registro.** *threlnak thist* no es la «memoria» de nadie; es lo que se inscribió. Lo que no se inscribió, es leyenda, con la distancia que eso implica.
+3. **Profecía y predicción son opuestas.** *skath vrek* es proyección con medida (§69.2); la profecía es la misma mirada hacia el futuro, pero por magia sin medir (*thrulk ek-vrek*, §69.3), y por eso se dice con *-vor-*.
+4. **Un proverbio es una norma dicha.** Tiene la forma de *kraneth*, pero ninguna autoridad inscrita: vale lo que valga quien lo dice.
+
+### 73.4 Lo que se deja al autor
+
+*Poema*, *canción* y *teatro* (el arte y la belleza, §61, siguen siendo decisión suya, por eso no hay forma para ellos aquí); *mito* en sentido religioso, que depende de las creencias; qué relatos concretos existen (la historia de la Proclamación, las leyendas de cada región); qué se censura o se prohíbe contar; y los géneros que el reino reconozca por escrito. *Cuento* queda marcado como **provisional**: roza el arte y se puede quitar sin tocar nada más.
+
+### 73.5 Prueba (texto 45)
+
+Texto 45, «Lo que se dice en el paso» (9 líneas): rumor, testimonio, noticia, leyenda, historia, profecía, predicción, secreto y proverbio.
+
+---
+
+_Documento relacionado: Gramática del Kravkhel — Sistema Base (§1–18) y expansiones oficiales (§19–73)._
 
 ---
 

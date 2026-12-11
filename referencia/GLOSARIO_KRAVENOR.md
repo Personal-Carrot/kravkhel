@@ -403,6 +403,123 @@ Pueblo, aldea y ciudad corriente: *krolvis*, *krolvis keth*, *krolvis vralv*. Mi
 | Cerradura, cerrojo | *thar krath* |
 | (ya existían) Puerta, llave | *krath krolv*, *mekorn krath* |
 
+## 6p. Conceptos náuticos básicos (§66)
+
+| Español | Kravkhel |
+|---|---|
+| Barco / bote / nave grande | *maskorn vel-an* / *maskorn vel-an keth* / *maskorn vel-an vralv* |
+| Barco de guerra | *maskorn vel-an thak* |
+| Flota | *maskorn vel-an drol* |
+| Navegar | *maskorn-ir vel-an vel-r-v* |
+| Marinero / capitán de barco | *velav* / *krunav velav* |
+| Pescador / pescar | *neskav* / *nesk drak* |
+| Puerto / base naval / ciudad portuaria | *velorv* / *thak vel* / *krolvis vel* |
+| Marina / marino de guerra | *thaketh vel-an* / *thakav vel-an* |
+| Ancla / anclar | *krevanorn* / *krevan* |
+| Vela / remo | *stulk skerk* / *throk maskorn* |
+| Hundirse | *vel-an drev-el groth-s-ev* |
+
+## 6q. Plebeyo, siervo y esclavo (§67)
+
+| Español | Kravkhel |
+|---|---|
+| Plebeyo | *drethvalath* (registro formal: *ek-threlvalath*) |
+| Siervo / servidumbre | *evkrolveth* / *krolveth* |
+| Esclavo | *evdrilveth* |
+| Liberar | *dran-sk vel-s-v-ev* (§55) |
+
+## 6r. Percepción y sentidos (§68)
+
+| Español | Kravkhel |
+|---|---|
+| Ver | *nath* |
+| Oír | *nath kirn* (sonido: *kirn*) |
+| Oler | *nath nurn* (sustancia: *nurn*) |
+| Probar, saborear | *nath nurn thrun-ir* |
+| Tocar, sentir | *nath molk* (contacto: *molk*) |
+| Sentir magia | *nath thrulk* (con *-vor-*, §68.3) |
+| Dolor | *molk groth* |
+| Agradable / rancio / podrido | *nurn mek* / *nurn dran* / *nurn groth* |
+| Ruido / silencio | *kirn vralv* / *ek-kirn* |
+| Mojado / seco | *molk vel* / *ek-vel* |
+| Blando | *tharn keth* |
+
+## 6s. Oficio, método y alquimia (§69)
+
+| Español | Kravkhel |
+|---|---|
+| Cazar / cazador | *khorn drak* / *drakav khorn* |
+| Cosechar | *mask drak* |
+| Sembrar / cultivar / criar | *mask krevan-s-v-ev* / *mask tek-r-v-ev* / *khorn tek-r-v-ev* |
+| Coser / tejer / moler | *stulk krevan-s-v-ev* / *stulk tek-s-v-ev* / *mask nrak-r-v-ev keth* |
+| Fundir, forjar / templar | *trelk krun-s-v-ev* / *tharn-s-v-ev* |
+| Construir / constructor | *krevan-s-v-ev* / *krevanav* |
+| Cupo | *vrekon drak* |
+| Ponderar | *skrulk vrek-ir* |
+| Diseñar / ingeniero / ingenierizar | *skath vrek-ir threl-s-v-ev* / *krevanav skath* / *skath vrek-ir krevan-s-v-ev* |
+| Estandarizar / calibrar / optimizar | *kraneth tek-s-v-ev* / *vrekon mek-s-v-ev* / *mek vralv tek-s-v-ev* |
+| Ensayo / laboratorio | *meknath* / *meknathorv* |
+| Alquimia / alquimista | *thrulk vrek* / *evthrulk vrek* |
+| Magia cruda / mago | *thrulk ek-vrek* / *evthrulk* |
+| Unidad de magia / fórmula alquímica | *thrulk vrekon* / *kraneth thrulk vrek* |
+
+## 6t. Diplomacia (§70)
+
+| Español | Kravkhel |
+|---|---|
+| Embajador | *thoskav vrakhval* |
+| Negociar | *thosk-r-vr-evr* |
+| Tratado / de paz / alianza | *drilveth vrakhval thol* / *... ek-skevnel* / *... thak* |
+| Romper un tratado | *drilveth vrakhval thol emk-s-v-ev* |
+| Declarar la guerra | *skevnel vralv thosk-s-v krorkav-el* |
+| Rehén / garantía | *evmekorn* / *mekorn* |
+| Salvoconducto | *nathorn krath* |
+| Tributo | *drilveth vrakhval vorl-el* |
+| Exilio / exiliado | *ek-krolv* / *evek-krolv* |
+| Conceder asilo | *krolv drilv-s-v-ev* |
+| Prisionero de guerra | *krorkav dran-s-ev* |
+
+## 6u. Forma y medida (§71)
+
+| Español | Kravkhel |
+|---|---|
+| Pulso (1,1 s) | *kril* |
+| Vara patrón (1,215 m) | *krilon* |
+| Masa o capacidad patrón (115 g, 115 ml) | *threv vrekon* |
+| Péndulo patrón del Registro | *stomk kril* |
+| Medir con la vara | *krilon-ir vrek* |
+| Tres varas de largo | *lask krilon vrark* |
+| Un quinto de vara | *il skir vrek krilon* |
+| Punto / recta / triángulo / cuadrado / círculo | *stoth il* / *stoth dok* / *stoth lask* / *stoth sern* / *stoth nrath* |
+
+## 6v. Exónimos: los otros reinos (§72)
+
+| Español | Kravkhel |
+|---|---|
+| Thamunar | *Graskvar* (sin verificar: *Graskvar vorl*; medida falsa: *vrekon Graskvar-sk*) |
+| Taur Vahn | *Velkrath* (su gente: *velav*) |
+| Ngülyïmi (antes Frostspire) | *Skornthulv* |
+| Liavar | *Khomvros* |
+| La Torre | *Thrulkorv* |
+| Tierras de nadie | *ek-krolv* (llanura: *tholorn ek-krolv*) |
+| Persona de un lugar | *[Nombre]-ath* (*Graskvarath*) |
+| Extranjero de X | *evvorl X-sk* |
+
+## 6w. Relato (§73)
+
+| Español | Kravkhel |
+|---|---|
+| Relato / narrar | *thosk vel* / *thosk vel-r* |
+| Historia / crónica | *threlnak thist* / *threlnak nrath* |
+| Noticia | *thresk nork* |
+| Testimonio | *thosk nath* |
+| Rumor | *thosk vorl* (*-nat-* en el verbo) |
+| Leyenda | *thosk thut* |
+| Cuento (provisional) | *thosk stoth* |
+| Proverbio | *thosk kraneth* |
+| Profecía / predicción medida | *thosk vrark thrulk* (*-vor-*) / *skath vrek* |
+| Secreto / revelarlo | *nalk dran* / *nalk dran-sk vel-s-v-ev* |
+
 ## Nota de lore: Dravaskor (§25.10)
 
 Nombre opaco con etimología arcaica: *drav* (descendiente, como *dravik*, *dravun*) + *as* (pertenencia, como *-ath*) + *kor* (lugar alto, como *skorn*) = «hijo de la colina». Hoy: *skorn-ath dravik*.

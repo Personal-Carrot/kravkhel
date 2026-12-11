@@ -1,6 +1,6 @@
 # Diccionario Kravkhel — consolidado desde la gramática v3.138
 
-Generado de la gramática. Formas: 301. Entre corchetes, el código de glifo de raíz (§9); «—» = forma derivada o sin glifo propio. Las remisiones §N indican la sección donde se define.
+Generado de la gramática. Formas: 323. Entre corchetes, el código de glifo de raíz (§9); «—» = forma derivada o sin glifo propio. Las remisiones §N indican la sección donde se define.
 
 ## A
 
@@ -28,6 +28,7 @@ Generado de la gramática. Formas: 301. Entre corchetes, el código de glifo de 
 - **drenik** [444004] — Nieto/nieta, descendiente de segundo grado (§20) [sustantivo]; Nieto/a (§9)
 - **dreth** [442000] — Ascendiente directo, progenitor (madre o padre, sin distinción) (§20) [sustantivo]; Progenitor (§9)
 - **drethval** [—] — Linaje, estirpe (§20) [sustantivo]
+- **drethvalath** [—] — Plebeyo: drethval + -ath, de linaje corriente (§67) (§67) [sustantivo]
 - **drev** [440420] — Flanco, lateral, zona adyacente (§15) [sustantivo]; Descenso, ladera, zona de pendiente (§15) [sustantivo]; Flanco (§9)
 - **drevk** [445030] — Púrpura, vino (§9); Púrpura / vino (§19)
 - **drevon** [—] — Peso: drev + -on (propiedad constitutiva, §3); drevon vralv pesado, drevon keth ligero (§62) [sustantivo]
@@ -65,12 +66,16 @@ Generado de la gramática. Formas: 301. Entre corchetes, el código de glifo de 
 - **et** [552200] — 2.ª sg (§9)
 - **etr** [552244] — 2.ª pl (§9)
 - **ev** [553300] — 3.ª sg (§9)
+- **evdrilveth** [—] — Esclavo: ev + drilveth, persona con precio (§67) (§67) [sustantivo]
 - **evgraskon** [—] — Persona de moneda: con vralv rico, con keth pobre o mendigo (§63) (§63) [sustantivo]
 - **evkrath** [—] — Viajero/a: ev + krath, quien va por el paso (§63) (§63) [sustantivo]
+- **evkrolveth** [—] — Siervo: ev + krolveth (§67) (§67) [sustantivo]
+- **evmekorn** [—] — Rehén: ev- + mekorn, la persona que hace de garantía (§70.1) (§70) [sustantivo]
 - **evnath** [—] — Amigo/a, persona de confianza: alguien cuya fiabilidad consta (§20)
 - **evnork** [—] — Joven: ev + nork (§63) (§63) [sustantivo]
 - **evr** [553344] — 3.ª pl (§9)
 - **evskrulk** [—] — Persona que piensa: con mek sabio, con dran torpe, con groth loco (§63) (§63) [sustantivo]
+- **evthrulk** [—] — Mago, persona de la magia: ev- + thrulk (§63, §69.3); el alquimista es evthrulk vrek (§69) [sustantivo]
 - **evthut** [—] — Anciano/a: ev + thut (§63) (§63) [sustantivo]
 - **evvorl** [—] — Extranjero/a, forastero/a, desconocido/a: alguien no verificado (§20)
 
@@ -79,6 +84,7 @@ Generado de la gramática. Formas: 301. Entre corchetes, el código de glifo de 
 - **grask** [130300] — Mineral en superficie, depósito accesible sin excavación [E] (§15) [sustantivo]; Mineral en superficie (§9)
 - **grask-drusk** [—] — Ocre anaranjado de afloramiento mineral (§19)
 - **graskon** [—] — Moneda, pieza sólida de mineral usada como unidad (§32)
+- **graskvar** [—] — Thamunar, la ciudad de la moneda: grask + -var (§72) (§72) [sustantivo]
 - **graskvros** [—] — Sal: grask + vros (§34) [sustantivo]
 - **grelv** [133021] — Gritar: emitir la voz a plena fuerza para ser oído a distancia o dar la alarma (§52) [verbo]
 - **grilk** [133314] — Enganchar y tirar, ganchear; gancho (§39) [verbo]
@@ -96,6 +102,7 @@ Generado de la gramática. Formas: 301. Entre corchetes, el código de glifo de 
 - **keth** [250202] — Pequeño, escaso, en el límite mínimo [E] (§15) [adjetivo/cuantificador]; Pequeño (§9)
 - **kethnel** [—] — Sistema de gestión de escasez, logística mínima (§15) [sustantivo]; Sistema de gestión de escasez médica, triaje (§22) [sustantivo]
 - **kilv** [251521] — Roedor, lagomorfo, presa menor (§35) [sustantivo]
+- **kirn** [250443] — Sonido, lo que se oye (glifo 250443) (§68) [sustantivo]
 - **kralk** [220430] — Mismo (§9); Mismo, idéntico (§29)
 - **kraneth** [220300] — Norma, regla operacional de nivel medio (§15) [sustantivo]; Norma operacional (§9)
 - **kranethav** [—] — Juez, jurista (§48) [sustantivo]
@@ -106,8 +113,13 @@ Generado de la gramática. Formas: 301. Entre corchetes, el código de glifo de 
 - **krethav** [220003] — Tutor/a, guardián/a legal (§20) [sustantivo]; Tutor/a (§9)
 - **krev** [220104] — Ese (§9)
 - **krevan** [223040] — Fijar posición, establecerse en un punto (§15) [verbo]; Fijar posición (§9)
+- **krevanav** [—] — Constructor, obrero de obra: krevan + -av (§69.1) (§69) [sustantivo]
+- **krevanorn** [—] — Ancla: krevan + -orn (§66) (§66) [sustantivo]
+- **kril** [221342] — Pulso: medio vaivén del péndulo patrón, 1/78125 del día; oscilar regularmente (§71) (§71) [sustantivo/verbo]
+- **krilon** [—] — Vara patrón: longitud del péndulo cuyo medio vaivén es un kril (§71) (§71) [sustantivo]
 - **krolv** [220010] — Lugar de pertenencia: aquel al que alguien o algo está adscrito (§26) [sustantivo]; Lugar de pertenencia (§9)
 - **krolvav** [—] — Funcionario civil de una unidad territorial (distrito, ciudad) (§45) [sustantivo]
+- **krolveth** [—] — Servidumbre: krolv + -eth, adscripción obligada (§67) (§67) [sustantivo]
 - **krolvis** [—] — Asentamiento civil: krolv + -is (lugar común de pertenencia, §3, §26); con función pospuesta, enclave (§64) (§64) [sustantivo]
 - **krolvorn** [—] — Mueble: krolv + -orn (§38) [sustantivo]
 - **krork** [220024] — Amenaza, peligro activo [E] (§15) [sustantivo]; Amenaza (§9)
@@ -129,6 +141,7 @@ Generado de la gramática. Formas: 301. Entre corchetes, el código de glifo de 
 - **khomis** [—] — Iglesia, clero (institución): khom + -is (§56) [sustantivo]
 - **khomnel** [—] — Culto, rito, ceremonia: khom + -nel (§56) [sustantivo]
 - **khomorv** [—] — Templo, iglesia (edificio): khom + -orv (§56) [sustantivo]
+- **khomvros** [—] — Liavar, la ración sagrada: khom + vros (§72) (§72) [sustantivo]
 - **khorn** [155154] — Criatura, ser vivo que se mueve (§35) [sustantivo]
 - **khulk** [152525] — Insecto, artrópodo (§35) [sustantivo]
 
@@ -141,10 +154,12 @@ Generado de la gramática. Formas: 301. Entre corchetes, el código de glifo de 
 - **mek** [140310] — Confirmar, verificar, declarar operativo (§15) [verbo]; Funcionar, estar operativo, confirmar estado activo (§15) [verbo]; Operativo (§9); Suficiente: cubre la necesidad (§12)
 - **mek-keth** [—] — Prioridad baja, puede esperar (§22)
 - **meknathav** [—] — Veedor, auditor e inspector público (§48) [sustantivo]
+- **meknathorv** [—] — Laboratorio, sala de ensayo: meknath + -orv (§69.2) (§69) [sustantivo]
 - **mekorn** [—] — Sello: la cosa que confirma (mek + -orn, objeto concreto, §4) (§48) [sustantivo]
 - **mekthrel** [—] — Lista de Eficiencia, registro ordenado por resultados (§48) [sustantivo]
 - **mer** [143400] — Si (§9)
 - **mervakh-drevk** [—] — Vino con venas violeta del hongo bioluminiscente (§19)
+- **molk** [140155] — Contacto, lo que se siente en el cuerpo: presión, textura, calor, dolor (glifo 140155) (§68) [sustantivo]
 - **muth** [140230] — Algunos (§9)
 
 ## N
@@ -160,6 +175,7 @@ Generado de la gramática. Formas: 301. Entre corchetes, el código de glifo de 
 - **nathrekav** [—] — Médico, curandero de campo (§22) [sustantivo]
 - **nelv** [345000] — Verde oscuro (§9)
 - **nesk** [345214] — Pez (§35) [sustantivo]
+- **neskav** [—] — Pescador: nesk + -av (§66) (§66) [sustantivo]
 - **nork** [340220] — Nuevo (§9)
 - **nrak** [340002] — Brecha, fallo en la línea defensiva (§15) [sustantivo]; Brecha (§9)
 - **nrath** [340110] — Ciclo temporal, período definido [E] (§15) [sustantivo]; Ciclo (§9)
@@ -169,6 +185,7 @@ Generado de la gramática. Formas: 301. Entre corchetes, el código de glifo de 
 - **nrathvorl** [—] — Noche, período de oscuridad (§27)
 - **nrathvorl-silk** [—] — Anochecer, ocaso: el umbral de la noche (§27)
 - **nruv** [343031] — Vez, ocasión: cada ocurrencia de un hecho (glifo 343031) (§58) [sustantivo]
+- **nurn** [340312] — Sustancia percibida: olor y sabor, lo químico (glifo 340312) (§68) [sustantivo]
 
 ## S
 
@@ -196,6 +213,7 @@ Generado de la gramática. Formas: 301. Entre corchetes, el código de glifo de 
 - **skolvav** [—] — Jefe de veinticinco soldados (§46) [sustantivo]
 - **skorn** [330100] — Elevación, posición con ventaja de altura (ficha única, dos lecturas) (§15) [sustantivo]; Elevación (§9); Cabeza, posición de ventaja sensorial (§22)
 - **skorn-emk** [—] — Herida de cabeza (§22)
+- **skornthulv** [—] — Ngülyïmi (antes Frostspire), la altura fría: skorn + thulv (§72) (§72) [sustantivo]
 - **skrask** [330004] — Miedo — respuesta reflexiva de alerta ante amenaza percibida (§23) [sustantivo]; Miedo (§9)
 - **skrasknel** [—] — Fatiga de combate — desgaste crónico del sistema de respuesta al peligro (§23) [sustantivo]
 - **skrath** [331003] — Localizar, determinar posición en terreno [E] (§15) [verbo]; Localizar (§9)
@@ -287,6 +305,7 @@ Generado de la gramática. Formas: 301. Entre corchetes, el código de glifo de 
 - **throk** [125500] — Extremidad superior (§9); Extremidad superior, lo que sostiene y golpea (§22)
 - **throk-emk** [—] — Herida/fractura del brazo (§22)
 - **thrulk** [124304] — Magia, fuerza que opera fuera de lo verificable (§48) [sustantivo]; Magia (§48) [sustantivo]
+- **thrulkorv** [—] — La Torre, la instalación de la magia: thrulk + -orv (§72) (§72) [sustantivo]
 - **thrun** [120140] — Ingerir (§9)
 - **thulv** [120005] — Frío (§9); sustantivo / adjetivo (§28)
 - **thurk** [204444] — 125 (§14.3) [numeral]
@@ -307,7 +326,10 @@ Generado de la gramática. Formas: 301. Entre corchetes, el código de glifo de 
 - **vel** [230203] — Avanzar, moverse hacia adelante [E] (§15) [verbo]; Flujo, corriente, movimiento sostenido de agua [E] (§15) [sustantivo]; Avanzar (§9)
 - **vel-nelv** [—] — Verde agua translúcido, reflejo de corriente en sol (§19)
 - **vel-skam** [—] — Blanco de vapor, cálido y difuso (§19)
+- **velav** [—] — Marinero: vel + -av (§66) (§66) [sustantivo]
+- **velkrath** [—] — Taur Vahn, el paso del flujo: vel + krath (§20.9, §72) (§72) [sustantivo]
 - **veln** [234020] — Aquel (§9)
+- **velorv** [—] — Puerto: vel + -orv, instalación del agua (§66) (§66) [sustantivo]
 - **vilk** [234234] — Ave (§35) [sustantivo]
 - **vorl** [230102] — Perder de vista, perder información, operar en incertidumbre [E] (§15) [verbo]; Zona no verificada, terreno desconocido [E] (§15) [sustantivo]; No percibir, operar con información incompleta [E] (§15) [verbo]; Incierto (§9)
 - **vorl-skam** [—] — Blanco de niebla espesa, sin visibilidad (§19)

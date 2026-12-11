@@ -22,12 +22,12 @@ pensado para escribas, oficiales y administradores del reino.
 
 | Archivo / carpeta | Descripción |
 |---|---|
-| **[`GRAMATICA.md`](GRAMATICA.md)** | **Documento principal.** Gramática completa (§1–§65): fonología, morfología, sintaxis, léxico, escritura, calendario, instituciones y cultura material. |
+| **[`GRAMATICA.md`](GRAMATICA.md)** | **Documento principal.** Gramática completa (§1–§73): fonología, morfología, sintaxis, léxico, escritura, calendario, instituciones, cultura material, náutica, percepción, oficio, diplomacia, medida, exónimos y relato. |
 | [`referencia/DICCIONARIO.md`](referencia/DICCIONARIO.md) | Índice alfabético de formas con glifo y remisión a la sección correspondiente. |
 | [`referencia/GLOSARIO_KRAVENOR.md`](referencia/GLOSARIO_KRAVENOR.md) | Glosario español → kravkhel por temas (títulos, instituciones, milicia, calendario). |
 | [`referencia/TEXTO7_Informe_de_campo.md`](referencia/TEXTO7_Informe_de_campo.md) | Texto de muestra: informe de campo. |
 | [`referencia/TEXTO8_En_el_puesto.md`](referencia/TEXTO8_En_el_puesto.md) | Texto de muestra: en el puesto. |
-| `glifos/` | 136 glifos de raíz, 31 marcas de banda y el registro de nombres asignados. |
+| `glifos/` | 140 glifos de raíz, 24 marcas de banda (más 7 códigos reservados) y el registro de nombres asignados. |
 | `laminas/` | Láminas en PNG/SVG: atlas, nombres, números, banda, sellos y textos con puntuación. |
 | `herramientas/` | Scripts en Python: validadores, sello, dibujo en piel «estampa», transcriptor, generador del diccionario y escritura cursiva. |
 | `cambios/` | Registro de cambios de la v3.48 a la v3.138 y [`DECISIONES.md`](cambios/DECISIONES.md), historial consolidado de conflictos, enmiendas y aparato de revisión. |
@@ -43,7 +43,14 @@ pensado para escribas, oficiales y administradores del reino.
 
 ### Últimos cambios
 
-- **v3.138** — Actualización de versión y reestructuración de herramientas (v3.138).
+- **v3.138** — Relato (§73); Texto 45, «Lo que se dice en el paso».
+- **v3.137** — Exónimos: los otros reinos (§72); Texto 44, «Los vecinos del Registro».
+- **v3.136** — Forma y medida: el Patrón del Registro (§71); Texto 43, «La medida del Registro».
+- **v3.135** — Diplomacia (§70); Texto 42, «La embajada».
+- **v3.134** — Oficio, método y alquimia (§69); Texto 41, «El taller del reino».
+- **v3.133** — Percepción y sentidos (§68); Texto 40, «Los cinco canales».
+- **v3.132** — Plebeyo, siervo y esclavo (§67); Texto 39, «Condición».
+- **v3.131** — Conceptos náuticos básicos (§66); Texto 38, «En el puerto».
 - **v3.130** — Cueva, mapa y cerradura (§65); Texto 37, «La cueva del viajero».
 - **v3.129** — Asentamientos por nivel (§64); Texto 36, «Del Registro a la frontera».
 - **v3.128** — Corrección de *traidor* (§63) y actualización del Texto 35.

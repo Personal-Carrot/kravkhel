@@ -135,3 +135,9 @@ nruv 343031
 strelv 450401
 stoth 453530
 grist 133203
+
+# v3.133: sentidos (§68)
+kirn 250443
+nurn 340312
+molk 140155
+kril 221342

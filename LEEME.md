@@ -3,8 +3,8 @@
 - referencia/DICCIONARIO.md — índice alfabético de formas con glifo y remisión de sección.
 - referencia/GLOSARIO_KRAVENOR.md — glosario español → kravkhel por temas (títulos, instituciones, milicia, calendario).
 - referencia/TEXTO7_Informe_de_campo.md y referencia/TEXTO8_En_el_puesto.md — textos de muestra.
-- glifos/ — 136 glifos de raíz, 31 marcas de banda y registro de 30 nombres asignados.
-- laminas/ — atlas por lote (incluye v3.65), nombres, números, banda, informe y textos 2 a 6 con puntuación y la lámina de marcas.
+- glifos/ — 140 glifos de raíz, 24 marcas de banda (más 7 códigos reservados) y registro de 38 nombres asignados.
+- laminas/ — atlas por lote (incluye v3.65), nombres, números, banda, informe, textos 2 a 45 con puntuación, cursiva 2 a 45 y la lámina de marcas.
 - herramientas/ — validadores, sello, dibujo en piel estampa, transcriptor, registro de nombres y generador del diccionario.
   Las rutas se resuelven desde la raíz del repositorio mediante kravkhel_rutas.py; funcionan desde cualquier directorio.
   Uso: python3 kravkhel_glifos_validar.py [tabla.txt] ; python3 kravkhel_banda_validar.py [banda_derivacion.txt] [banda_reservas.txt]

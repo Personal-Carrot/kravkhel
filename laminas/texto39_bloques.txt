@@ -1,0 +1,39 @@
+threlvalath drethvalath-om thosk-s-v.
+  threl+val+ath        120012 sello=6
+  dreth+val+ath        442000 sello=2
+  -om                  000000 sello=5
+  thosk·s              120410 sello=1
+  -v                   553300 sello=5
+drethvalath maskav.
+  dreth+val+ath        442000 sello=2
+  mask+av              144242 sello=1
+evkrolveth krolv-an tek-r.
+  ev                   553300 sello=1
+  krolv+eth            220010 sello=3
+  krolv+an             220010 sello=6
+  tek·r                355020 sello=2
+drilvav evdrilveth drilv-s-v-ev.
+  drilv+av             440051 sello=4
+  ev                   553300 sello=1
+  drilv+eth            440051 sello=0
+  drilv·s              440051 sello=4
+  -v                   553300 sello=5
+  -ev                  553300 sello=2
+evdrilveth drilveth drilv-s-v.
+  ev                   553300 sello=1
+  drilv+eth            440051 sello=0
+  drilv+eth            440051 sello=0
+  drilv·s              440051 sello=4
+  -v                   553300 sello=5
+krunav evdrilveth dran-sk vel-s-v-ev.
+  krun+av              225050 sello=0
+  ev                   553300 sello=1
+  drilv+eth            440051 sello=0
+  dran+sk              440013 sello=4
+  vel·s                230203 sello=2
+  -v                   553300 sello=5
+  -ev                  553300 sello=2
+evdrilveth drethvalath.
+  ev                   553300 sello=1
+  drilv+eth            440051 sello=0
+  dreth+val+ath        442000 sello=2

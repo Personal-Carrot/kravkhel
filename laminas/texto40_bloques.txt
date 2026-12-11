@@ -1,0 +1,52 @@
+nath-s-m kirn.
+  nath·s               340504 sello=2
+  -m                   551100 sello=5
+  kirn                 250443 sello=3
+nath-s-m nurn. nurn groth.
+  nath·s               340504 sello=2
+  -m                   551100 sello=5
+  nurn                 340312 sello=5
+  nurn                 340312 sello=5
+  groth                132004 sello=2
+nath-s-m nurn thrun-ir. nurn mek.
+  nath·s               340504 sello=2
+  -m                   551100 sello=5
+  nurn                 340312 sello=5
+  thrun+ir             120140 sello=4
+  nurn                 340312 sello=5
+  mek                  140310 sello=5
+nath-s-m molk. molk keth.
+  nath·s               340504 sello=2
+  -m                   551100 sello=5
+  molk                 140155 sello=5
+  molk                 140155 sello=5
+  keth                 250202 sello=4
+molk groth. emk tek-r.
+  molk                 140155 sello=5
+  groth                132004 sello=2
+  emk                  550050 sello=5
+  tek·r                355020 sello=2
+kirn ek-tek. ek-kirn.
+  kirn                 250443 sello=3
+  ek-                  550504 sello=3
+  tek                  355020 sello=3
+  ek-                  550504 sello=3
+  kirn                 250443 sello=3
+nath-s-vor-m thrulk.
+  nath·s               340504 sello=2
+  -vor-                230102 sello=3
+  -m                   551100 sello=5
+  thrulk               124304 sello=4
+thrulk tek-r. ek-nath-s-m.
+  thrulk               124304 sello=4
+  tek·r                355020 sello=2
+  ek-                  550504 sello=3
+  nath·s               340504 sello=2
+  -m                   551100 sello=5
+evnath thrulk nath-s-vor-v.
+  ev                   553300 sello=1
+  nath                 340504 sello=6
+  thrulk               124304 sello=4
+  nath·s               340504 sello=2
+  -vor-                230102 sello=3
+  -v                   553300 sello=5

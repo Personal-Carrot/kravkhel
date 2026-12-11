@@ -1,0 +1,47 @@
+maskorn vel-an velorv-el vel-s.
+  mask+orn             144242 sello=6
+  vel+an               230203 sello=1
+  vel+orv              230203 sello=4
+  -el                  000000 sello=6
+  vel·s                230203 sello=2
+velav krevanorn vel-el drilv-s-v.
+  vel+av               230203 sello=2
+  krevan+orn           223040 sello=1
+  vel+el               230203 sello=5
+  drilv·s              440051 sello=4
+  -v                   553300 sello=5
+stulk skerk nrak-s-ev.
+  stulk                451324 sello=0
+  skerk                330050 sello=6
+  nrak·s               340002 sello=5
+  -ev                  553300 sello=2
+neskav nesk drak-s-v.
+  nesk+av              345214 sello=3
+  nesk                 345214 sello=0
+  drak·s               440150 sello=2
+  -v                   553300 sello=5
+maskorn vel-an thak velorv-an tek-r.
+  mask+orn             144242 sello=6
+  vel+an               230203 sello=1
+  thak                 121003 sello=5
+  vel+orv              230203 sello=4
+  -an                  000000 sello=2
+  tek·r                355020 sello=2
+maskorn vel-an drol velorv-an tek-r.
+  mask+orn             144242 sello=6
+  vel+an               230203 sello=1
+  drol                 440034 sello=2
+  vel+orv              230203 sello=4
+  -an                  000000 sello=2
+  tek·r                355020 sello=2
+maskorn vel-an vralv drev-el groth-s-ev.
+  mask+orn             144242 sello=6
+  vel+an               230203 sello=1
+  vralv                111400 sello=1
+  drev+el              440420 sello=2
+  groth·s              132004 sello=5
+  -ev                  553300 sello=2
+thaketh vel-an thak-r.
+  thak+eth             121003 sello=4
+  vel+an               230203 sello=1
+  thak·r               121003 sello=4

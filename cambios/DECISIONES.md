@@ -2,11 +2,12 @@
 
 Registro consolidado de las enmiendas del estándar kravkhel. Cada entrada documenta un conflicto entre formas, raíces o reglas, y la resolución que quedó vigente.
 
-Este archivo es el historial editorial de [`GRAMATICA.md`](../GRAMATICA.md): §10 y §11 remiten aquí. **La forma vigente es siempre la resuelta**; las entradas se conservan para explicar el cambio, no para autorizar las formas sustituidas. Al final se reúne el aparato de revisión extraído de la gramática (auditorías, pruebas y mediciones).
+Este archivo es el historial editorial de [`GRAMATICA.md`](../GRAMATICA.md): reproduce el registro de conflictos de §10 y la lista de §11, y reúne el material de proceso que no forma parte del estándar vigente. **La forma vigente es siempre la resuelta**; las entradas se conservan para explicar el cambio, no para autorizar las formas sustituidas.
 
 - **Versión del estándar:** v3.138
 - **Conflictos resueltos:** 69
-- **Origen:** tabla de §10 y lista de §11 de la gramática, más el aparato de revisión de §9, §18, §41 y §43, trasladados sin cambios en lo sustantivo.
+- **Vacíos trasladados:** 28
+- **Origen:** tabla de §10 y lista de §11 de la gramática; aparato de revisión de §9, §18, §41 y §43; y apartados de estado («Qué falta», «Sigue abierto», «Lo que se deja abierto» y equivalentes) trasladados de la gramática en la limpieza editorial de v3.138 (2026-12-11).
 
 ---
 
@@ -88,7 +89,7 @@ Este archivo es el historial editorial de [`GRAMATICA.md`](../GRAMATICA.md): §1
 
 ## Pendientes declarados
 
-> **Nota de consolidación:** varios de los pendientes listados originalmente aquí ya fueron resueltos por §12, §13 y §14, y se marcan como tal. El resto sigue abierto, junto con las áreas que §13.4 deja explícitamente pendientes de resolución por uso.
+> **Nota de consolidación:** varios de los pendientes listados originalmente aquí ya fueron resueltos por §12, §13 y §14, y se marcan como tal. El resto queda declarado aquí, junto con las áreas que §13.4 deja explícitamente pendientes de resolución por uso.
 
 - ~~Vocabulario de raíces semánticas fundamentales~~ — **resuelto.** Ver Vocabulario Base del Kravkhel, integrado a este documento.
 - ~~Renombrado de ciudades y topónimos del reino~~ — **resuelto** con la lista de ciudades vigente. Ver §25.8. Las ciudades futuras se nombran con la misma regla.
@@ -97,6 +98,213 @@ Este archivo es el historial editorial de [`GRAMATICA.md`](../GRAMATICA.md): §1
 - ~~Morfología de derivación productiva (más allá de -nel y -av)~~ — **resuelto parcialmente.** Ver especialización instrumental de clases semánticas en §3. La banda de derivación de §9 es ahora un conjunto cerrado de 23 sufijos; un sufijo nuevo necesita un código libre de la banda (queda uno: 342) o la ampliación a siete formas.
 - ~~Diseño visual del sistema cuadrantal~~ — **resuelto en lo estructural.** Núcleo, geometría de NW, marcas de familia, distancia, 107 glifos de raíz, numerales (§14.7), banda de derivación (24 marcas), cadena verbal, ejemplo de frase, escritura por estampado, tamaño de lectura y los cinco textos de ejemplo están en §9. **Cerrado en v3.61** (auditoría final, §9 «Auditoría del plan de logogramas»); el repaso estético de v3.58 (sello de dado, rayo, ligaduras) lo sustituyó.
 - Áreas adicionales dejadas abiertas deliberadamente por principio de emergencia: posesión predicativa más allá de -ath, profundidad de incorporación nominal, reduplicación, numerales ordinales más allá del sistema ya derivado en §14.9 (ver §13.4 para el detalle completo de cada punto; el vocativo quedó resuelto allí: tópico inicial sin marca). La distinción alienable/inalienable, antes listada aquí como pendiente, quedó resuelta — ver §13.4.
+
+---
+
+## Vacíos y decisiones pendientes por capítulo
+
+> Material trasladado de [`GRAMATICA.md`](../GRAMATICA.md) en la limpieza editorial de v3.138 (2026-12-11). Reúne los apartados «Qué falta», «Sigue abierto», «Lo que se deja abierto» y equivalentes que antes cerraban cada capítulo. La gramática describe solo la lengua vigente; aquí se conserva lo que aún no tiene forma, lo que se deja al autor y las razones de los límites. No son reglas.
+
+### §38. Cultura material
+
+**Antes §38.5 — Lo que se deja al reino.**
+
+Las armas y los metales propios de Kravenor no se inventan aquí: se registran cuando el autor las diseñe. Se nombran por plantilla, sin raíces nuevas:
+
+- **Tipo de arma + nombre propio.** *skethakh Nombre*: el nombre propio (transparente, de registro o fonético, §25 y §36) va tras el tipo, como cualquier especie con nombre (§35.2).
+- **Aleación propia.** *trelk Nombre*, con el nombre propio pospuesto, o una frase de rasgo (*trelk tharn vruth*, acero oscuro) si no merece nombre.
+- **Técnica de forja.** Si la metalurgia del reino tiene procesos con nombre, se dicen con *krunnel* + nombre propio.
+
+Así la gramática no decide por el autor: el vocabulario general funciona hoy, y cuando existan los nombres reales entran por el registro de nombres.
+
+### §40. Calendario y sistema horario
+
+**Antes §40.9 — Qué falta.**
+
+- **Fiestas y calendario ritual.** Resueltos en §42 (tres días señalados).
+- **Estaciones concretas de Kravenor.** Se proponen en §42.2; dependen del autor.
+- **Husos o relojes.** No se tratan.
+
+### §41. Escritura cursiva
+
+**Antes §41.7 — Qué falta.**
+
+- **Regla de tamaño y prueba con lectores** de la cursiva.
+- **Cursiva de nombres fonéticos** (§36): se escriben igual, con sus bloques de familia (0,1).
+- **Paso de cursiva a estampa para documentos certificados:** la herramienta hace estampa → cursiva; el camino inverso está definido pero no automatizado.
+- **Variantes de mano.** Una forma aún más rápida (ligar hilo y marcas en un solo trazo) queda para un lote futuro si la prueba con lectores lo pide.
+
+### §42. Días señalados del año
+
+**Antes §42.6 — Qué falta.**
+
+- **Otras fiestas.** Se dejan fuera a propósito: tres bastan. Si hacen falta fiestas de ciudad o de institución, se nombrarían igual (*nrath* + tema).
+- **Contenido de los ritos.** Solo se fijan lo que ya sale de la Cronología y de §33.
+- **Estaciones por región.** El calendario es único para todo el reino; los matices regionales no tienen nombre propio.
+
+### §43. Formato de documento y sello de casa
+
+**Antes §43.7 — Qué falta.**
+
+- **Regla de tamaño con más lectores.** Las cifras de pantalla (§9, regla de tamaño), las de la cursiva (§41) y las de §43 están medidas con un solo lector.
+- **Sellos de las otras casas.** Se componen con la regla de §43.5 cuando haga falta una.
+- **Numeración de documentos largos.** Cómo se numeran los documentos de varias secciones largas (por ejemplo, numeración por sección) se resolverá cuando haya uno real.
+
+### §44. Períodos de la cronología
+
+**Antes §44.5 — Qué falta.**
+
+- **Nombres de las dinastías y de los soberanos por período.** Los personajes de la cronología ya están comprobados y asignados en §25.9 (*Velaran* y *Mervakh* ya son definitivos).
+- **El imperio y el reino vecino.** *Liavar* se nombra *Khomvros* (§72).
+
+### §45. Nobleza, cargos y regencia
+
+**Antes §45.6 — Qué falta.**
+
+- Confirmar si *threlvalath* exige registro (45.1).
+- Rangos intermedios entre *thakethrel* y los cargos de unidad: por ahora el tamaño de la *krolv* los distingue.
+- Nombres de los soberanos y dinastías concretos, a medida que el autor los fije.
+
+### §46. Servicio militar y rangos
+
+**Antes §46.4 — Qué falta.**
+
+- Duración del servicio militar y edad de ingreso, a decidir por el autor.
+- Rangos y títulos de la caballería, la marina y los cuerpos especiales, si existen.
+- Insignias de rango (el sello de casa de §43 no aplica a la milicia).
+
+### §47. Sucesión por confirmación
+
+**Antes §47.7 — Pendientes.**
+
+Pendientes (decisiones de trama del autor, no huecos de vocabulario; no se llenan con palabras):
+
+- Quién administra la tierra entre la muerte del titular y la confirmación del sucesor.
+- Quién convoca y administra el EGTR y cómo el resultado se convierte en cargo.
+- Duración y métricas de la observación en la Cámara del Umbral; quién escribe la Lista de Eficiencia.
+- Plazos, validación e inscripción del aval.
+
+### §48. Instituciones del reino
+
+**Antes §48.4 — Qué sigue sin forma (a propósito).**
+
+La Carta del Reino como ley fundamental distinta del *Threleth*, y el interregno como institución (el Regente del Trono ya es *krunathav* y la Regencia como período, *nrath krunathav*, §45.3). Los pendientes de trama de §47 no se tocan.
+
+**A largo plazo (decisión del autor; dependen del worldbuilding, no de la lengua):** la marina (doctrina, rangos, puertos), la duración del servicio militar (*thaketh*) y el ciclo de alistamiento. Las insignias de rango las hará el autor más adelante. Hasta entonces no se crea ninguna forma para ellos.
+
+### §52. Verbos cotidianos y oficios
+
+**Antes §52.4 — Qué sigue sin forma.**
+
+Préstamo y artesano en general (el cazador ya tiene forma: §69.1). Para cazador queda *vamkav* en el uso militar (tirador). Quien quiera un nombre propio para estos oficios lo decide después.
+
+### §53. Casa, saber, viaje y salud
+
+**Antes §53.6 — Lo que no se hizo, y por qué.**
+
+- **Pan, carne, sopa, leche, cerveza:** el idioma no nombra alimentos por sustancia (§21.1). Se dicen por estado y origen: *vros tharn-s* («ración cocinada»), *vros-ir* («de caza»).
+- **Veneno, dolor, préstamo:** no hay forma limpia sin raíz nueva (*emk* + *-nel* da un grupo de tres consonantes). Quedan pendientes.
+- **Río, lago, mar, isla, puente, desierto:** resueltos en §54 con el canon geográfico del vault (no hay río, lago, isla ni desierto; sí mar y puentes).
+- **Afecto y arte, creencia:** decisión del autor (§52). El crimen y el castigo se resolvieron en §55, en forma general.
+
+### §55. Delito, culpa y castigo
+
+**Antes §55.4 — Lo que se deja abierto.**
+
+El autor decide el sistema legal. Quedan sin forma, a propósito: qué penas existen, quién juzga cada clase de delito, cómo se apela, la pena capital, los plazos y la jerarquía de tribunales. Cuando el sistema esté cerrado, este vocabulario sirve de base y se amplía por composición.
+
+### §56. Lo divino y el culto
+
+**Antes §56.4 — Lo que se deja abierto.**
+
+Quedan sin forma, a propósito: alma o espíritu, más allá, milagro, bendición y maldición, herejía y ateo, jerarquía clerical, panteón y órdenes religiosas, fe como virtud, y la relación entre *khom* y *thrulk*. Cuando el autor cierre las creencias, esto se amplía por composición. *tharkrolv* y los ritos funerarios de §33 siguen siendo neutros.
+
+### §58. Tiempo relativo
+
+**Antes §58.5 — Lo que se deja abierto.**
+
+Sin forma por ahora: tarde y temprano, *mientras* entre dos cláusulas (*durante* sí existe: *nrath [evento]-an*, §44), partes del día más finas que día y noche (mañana, mediodía, tarde), estaciones como ancla («el Deshielo pasado») y la edad («hace años» sin cifra). Se resuelven por frase cuando un texto los pida.
+
+### §59. Combate, victoria y rendición
+
+**Antes §59.5 — Lo que se deja abierto.**
+
+Sin forma por ahora: asedio, emboscada, refuerzo, espía, tipos de unidad en combate, botín. Se resuelven por frase cuando un texto los pida. El tratado de paz y el prisionero de guerra ya tienen forma (§70). La **doctrina** (qué se considera victoria, cuándo se rinde un ejército, cómo se trata a los capturados) es del autor; esta sección solo da la lengua.
+
+### §60. Verdad, vida, limpieza y riqueza
+
+**Antes §60.5 — Lo que se deja abierto.**
+
+Sin forma por ahora: honor y deshonra, secreto, espía, culpa y vergüenza (afecto, que decide el autor), arte y belleza (idem), salud mental, y el nombre de las clases sociales como tales.
+
+### §61. Arte, música y estilos
+
+**Antes §61.6 — Lo que se deja abierto.**
+
+Sin forma por ahora: arte como concepto general, belleza, gusto y estética, teatro, poesía y literatura, danza como disciplina, pigmentos y materiales, y los nombres de instrumentos concretos más allá de *vel-vel* y *vrek-vel*. El **afecto** (gusto, amor, tristeza) sigue siendo decisión del autor.
+
+### §62. Verbos físicos básicos
+
+**Antes §62.3 — Sigue sin forma.**
+
+Esconder, soltar, lanzar al agua, hundirse, flotar, trepar, arrastrarse; y los objetos (cuerda; barco en §66, cerradura en §65). Se resuelven por frase cuando un texto los pida.
+
+### §63. Personas
+
+**Antes §63.4 — Sigue sin forma.**
+
+Esclavo, siervo y plebeyo se resolvieron en §67; las demás clases sociales; huérfano de guerra (*emkdreth*, §20) y desheredado (*emkkrunath*) ya existen. Tampoco hay forma para «niño» ni «adulto» (se dice *dravik* para el hijo en relación, y por edad con *evnork* y *evthut*).
+
+### §66. Conceptos náuticos básicos
+
+**Antes §66.3 — Sigue abierto (decisión del autor).**
+
+Doctrina naval, rangos y títulos de la marina, puertos concretos del reino y sus nombres, tipos de barco más allá de bote, nave grande y barco de guerra, partes del barco aparte de ancla, vela y remo, y vocabulario de mareas y oleaje. Si la marina llegara a ser central, se podría crear una raíz propia para mar o barco (§54).
+
+### §67. Plebeyo, siervo y esclavo
+
+**Vacío de trama.**
+
+- **Derechos del plebeyo.** *drethvalath* describe a quien no tiene linaje en el Registro; sus derechos no se definen.
+- **Qué no se define.** Quién puede ser siervo o esclavo, cómo se llega a serlo (deuda, castigo, nacimiento), qué derechos tiene y si Kravenor lo permite siguen siendo decisiones del autor (vacíos de trama, no se llenan con palabras).
+
+### §68. Percepción y sentidos
+
+**Antes §68.6 — Sigue abierto.**
+
+Ceguera y sordera (por frase cuando haga falta: *ek-nath*), equilibrio y orientación, hambre y sed ya existen (*ek-vros*, *ek-threv*, §21.8), y cualquier canal extra que el autor quiera añadir a *thrulk* (por ejemplo, un sentido de los muertos o de la tierra).
+
+### §69. Oficio, método y alquimia
+
+**Antes §69.5 — Sigue abierto.**
+
+**Escritura de *nathnek*.** *nathnek* («protocolo de verificación institucional», §15) se conserva para el sentido institucional, pero no se puede escribir todavía: su *-nek* no tiene marca en la banda de derivación (§9) y la lengua no necesita añadir una por ahora. Para ensayo y laboratorio se usa *meknath*, que sí se escribe por sus dos raíces.
+
+Préstamo y artesano en general; qué procesos alquímicos existen, qué materiales usan y dónde están sus límites (lo define el autor); el nombre de cada grado o rango de alquimista; y el vocabulario de materiales (cuero, lana, vidrio, barro), que es el siguiente campo de la revisión.
+
+### §70. Diplomacia
+
+**Antes §70.3 — Sigue abierto.**
+
+Quién concede asilo y con qué condiciones; cómo se trata a un rehén; qué es un vasallo y cuánto tributo es normal; las reglas del salvoconducto; la neutralidad como política (la palabra *neutral* de §59.4 describe a una persona, no a un Estado); y el nombre de los reinos vecinos, que se resuelve con exónimos (§20.9) cuando haga falta. *Embajada* (el edificio) queda por frase, porque *thoskorv* quedaba a un segmento de *thoskorn* (carta).
+
+### §71. Forma y medida
+
+**Antes §71.9 — Sigue abierto.**
+
+Unidades de superficie de campo (propuesta no tomada: 125 *krilon* por 25 *krilon*, unos 4600 m², cerca de una fanega de arado); la velocidad (*krilon* por pulso, sin nombre propio); la temperatura; las distancias largas: **§14 no tiene magnitud por encima de 625**, así que el máximo que se dice es *sern-u-dralesk krilon* (3,04 km) y una marcha de varios días se diría por horas de camino (*nrathon*) hasta que el autor decida ampliar la escala numérica; y los nombres de las fracciones de la vara, si el gremio los quiere.
+
+### §72. Exónimos: cómo nombra Kravenor a los otros reinos
+
+**Antes §72.4 — Sigue abierto.**
+
+El nombre de la propia Kravenor visto desde fuera (cada pueblo la nombra a su manera); los reinos y pueblos menores; el nombre del continente y del mundo; qué se dice de las gentes de las tierras de nadie; y la historia concreta con Liavar (guerra, tratado, tributo), que se dice con §59 y §70 cuando el autor la fije.
+
+### §73. Relato
+
+**Antes §73.4 — Lo que se deja al autor.**
+
+*Poema*, *canción* y *teatro* (el arte y la belleza, §61, siguen siendo decisión suya, por eso no hay forma para ellos aquí); *mito* en sentido religioso, que depende de las creencias; qué relatos concretos existen (la historia de la Proclamación, las leyendas de cada región); qué se censura o se prohíbe contar; y los géneros que el reino reconozca por escrito. *Cuento* rozaba el arte; se dejó sin marca de provisionalidad.
 
 ---
 

@@ -11,8 +11,8 @@ y lo ilustra. El corpus está concebido como el registro del *Archivo Central de
 Sección de Lengua y Documentación Institucional*: ficticio, pero internamente coherente,
 pensado para escribas, oficiales y administradores del reino.
 
-- **Versión:** v3.138
-- **Fecha de revisión:** 2026-12-11
+- **Versión:** v3.140
+- **Fecha de revisión:** 2026-12-12
 - **Autor:** Personal-Carrot (alias VDcaldran · JustAWriter)
 - **Estado:** documento consolidado; todas las secciones tienen el mismo estatus normativo.
 
@@ -22,7 +22,7 @@ pensado para escribas, oficiales y administradores del reino.
 
 | Archivo / carpeta | Descripción |
 |---|---|
-| **[`GRAMATICA.md`](GRAMATICA.md)** | **Documento principal.** Gramática completa (§1–§73): fonología, morfología, sintaxis, léxico, escritura, calendario, instituciones, cultura material, náutica, percepción, oficio, diplomacia, medida, exónimos y relato. |
+| **[`GRAMATICA.md`](GRAMATICA.md)** | **Documento principal.** Gramática completa (§1–§75): fonología, morfología, sintaxis, léxico, escritura, calendario, instituciones, cultura material, náutica, percepción, oficio, diplomacia, medida, exónimos, relato, cuerpo y subordinadas. |
 | [`referencia/DICCIONARIO.md`](referencia/DICCIONARIO.md) | Índice alfabético de formas con glifo y remisión a la sección correspondiente. |
 | [`referencia/GLOSARIO_KRAVENOR.md`](referencia/GLOSARIO_KRAVENOR.md) | Glosario español → kravkhel por temas (títulos, instituciones, milicia, calendario). |
 | [`referencia/TEXTO7_Informe_de_campo.md`](referencia/TEXTO7_Informe_de_campo.md) | Texto de muestra: informe de campo. |
@@ -30,7 +30,7 @@ pensado para escribas, oficiales y administradores del reino.
 | `glifos/` | 140 glifos de raíz, 24 marcas de banda (más 7 códigos reservados) y el registro de nombres asignados. |
 | `laminas/` | Láminas en PNG/SVG: atlas, nombres, números, banda, sellos y textos con puntuación. |
 | `herramientas/` | Scripts en Python: validadores, sello, dibujo en piel «estampa», transcriptor, generador del diccionario y escritura cursiva. |
-| `cambios/` | Registro de cambios de la v3.48 a la v3.138 y [`DECISIONES.md`](cambios/DECISIONES.md), historial consolidado de conflictos, enmiendas y aparato de revisión. |
+| `cambios/` | Registro de cambios de la v3.48 a la v3.140 y [`DECISIONES.md`](cambios/DECISIONES.md), historial consolidado de conflictos, enmiendas y aparato de revisión. |
 | [`LEEME.md`](LEEME.md) | Notas originales del paquete de distribución. |
 
 ## Por dónde empezar
@@ -39,10 +39,12 @@ pensado para escribas, oficiales y administradores del reino.
 2. Consulta el **[diccionario](referencia/DICCIONARIO.md)** para localizar una forma y su glifo.
 3. Para el sistema de escritura, revisa §9 (escritura cuadrantal), §14.7 y §41 (cursiva),
    y las láminas correspondientes en `laminas/`.
-4. El historial de decisiones y correcciones está en `cambios/`; la v3.138 es la más reciente.
+4. El historial de decisiones y correcciones está en `cambios/`; la v3.140 es la más reciente.
 
 ### Últimos cambios
 
+- **v3.140** — Subordinadas: mientras, aunque y para que (§75); Texto 47, «Frente a la muralla».
+- **v3.139** — Cuerpo: lo físico básico (§74); «cuento, fábula, poema, ficción» en §73; Texto 46, «La enfermería».
 - **v3.138** — Relato (§73); Texto 45, «Lo que se dice en el paso».
 - **v3.137** — Exónimos: los otros reinos (§72); Texto 44, «Los vecinos del Registro».
 - **v3.136** — Forma y medida: el Patrón del Registro (§71); Texto 43, «La medida del Registro».
